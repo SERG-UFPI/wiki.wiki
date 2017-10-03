@@ -24,36 +24,36 @@
 
 # Inglês
 
-# Evitar contrações, como don't, doesn't, won't => do not, does not, will not.
-# cannot vs can not vs can't: prefira cannot.
-# Evite repetir palavras, use um [http://thesaurus.com/ Thesaurus] para procurar por sinônimos.
-# Use "linking words" para conectar frases (however, moreover, additionally, besides, etc). Uma boa lista pode ser encontrada em [http://www.essayzone.co.uk/blog/how-to-begin-a-new-paragraph-useful-linking-words-and-phrases/ this link].
-# Siglas tem plural => APIs, SPLs, BPMSs  --- veja que tem "s" mesmo quando a sigla termina em "s".
-# Software não tem plural; nunca escreva, portanto, "softwares". Uma alternativa é escrever "software systems".
-# et al. significa "e outros", logo verbo depois vem no plural => Smith et al.~show ...  --- veja que é "show" e não "shows"; veja também o ~ no lugar do espaço
-# Since vs Because: “Since” refers to time. “Because” refers to causation => Since I quit drinking I’ve married and had two children. Because I quit drinking I no longer wake up in my own vomit.
-# that (se retirado, muda o sentido da frase) e which (pode ser retirado sem mudar o sentido, normalmente fica entre vírgulas) => The house that is painted pink has just been sold. The house, which is painted pink, has just been sold. (nessa segunda frase o leitor já sabe qual é a casa).
-# Quando inicia uma frase "This" sempre pede um substantivo depois (ou seja, "this" tem que ser traduzido sempre para "esse/essa" e nunca para "isso") => This is an indicative ... (errado). This difference is an indicative ... (certo)
-# "The" (artigo definido, refere-se a uma instância bem específica de alguma coisa); "a/an" (artigo indefinido, refere-se a qualquer instância de uma coisa) =>  "Let's read the book," (i.e., a specific book). "Let's read a book," (i.e., any book)
-# Em related work, usar "simple past" em vez de "past participle". Exemplo: Di Lucca et al.~investigated the use of .... Weib developed a technique for ... Runeson and colleagues used a natural language approach ...
+* Evitar contrações, como don't, doesn't, won't => do not, does not, will not.
+* cannot vs can not vs can't: prefira cannot.
+* Evite repetir palavras, use um [http://thesaurus.com/ Thesaurus] para procurar por sinônimos.
+* Use "linking words" para conectar frases (however, moreover, additionally, besides, etc). Uma boa lista pode ser encontrada em [http://www.essayzone.co.uk/blog/how-to-begin-a-new-paragraph-useful-linking-words-and-phrases/ this link].
+* Siglas tem plural => APIs, SPLs, BPMSs  --- veja que tem "s" mesmo quando a sigla termina em "s".
+* Software não tem plural; nunca escreva, portanto, "softwares". Uma alternativa é escrever "software systems".
+* et al. significa "e outros", logo verbo depois vem no plural => Smith et al.~show ...  --- veja que é "show" e não "shows"; veja também o ~ no lugar do espaço
+* Since vs Because: “Since” refers to time. “Because” refers to causation => Since I quit drinking I’ve married and had two children. Because I quit drinking I no longer wake up in my own vomit.
+* that (se retirado, muda o sentido da frase) e which (pode ser retirado sem mudar o sentido, normalmente fica entre vírgulas) => The house that is painted pink has just been sold. The house, which is painted pink, has just been sold. (nessa segunda frase o leitor já sabe qual é a casa).
+* Quando inicia uma frase "This" sempre pede um substantivo depois (ou seja, "this" tem que ser traduzido sempre para "esse/essa" e nunca para "isso") => This is an indicative ... (errado). This difference is an indicative ... (certo)
+* "The" (artigo definido, refere-se a uma instância bem específica de alguma coisa); "a/an" (artigo indefinido, refere-se a qualquer instância de uma coisa) =>  "Let's read the book," (i.e., a specific book). "Let's read a book," (i.e., any book)
+* Em related work, usar "simple past" em vez de "past participle". Exemplo: Di Lucca et al.~investigated the use of .... Weib developed a technique for ... Runeson and colleagues used a natural language approach ...
 
 # Tabelas e Figuras
 
-# Em tabelas, a legenda fica no topo; em figuras, na parte de baixo.
-# Apenas a primeira letra de legendas é maiúsculo (isto é, legendas não são títulos).
-# Em tabelas, títulos das colunas em negrito e centralizados. Para centralizar => \multicolumn{1}{|c|}{\bf Titulo}
-# Figure, Section etc com primeira letra maiúscula e sem "the" antes => Figure~\ref{fig:approach} shows .... --- veja tambem o ~ antes, no lugar de espaço.
-# Em labels de figura e seção, normalmente usar um prefixo "fig:" e "sec:" => Figure~\ref{fig:approach}, Section~\ref{sec:evaluation}
-# Posição no texto: Preferencialmente, figuras e tabelas devem aparecer logo depois do parágrafo em que são citadas pela primeira vez no texto. Se isso não for possível: (a) no topo da página seguinte; (b) no topo da própria página em que são citadas.
-# Latex para forçar posicionamento de uma figura no topo da página: \begin{figure}[!t]   -- !t= forçar topo
-# Latex para forçar posicionamento de uma figura no ponto exato onde ela foi definida no texto: \begin{figure}[!h]   -- !t= forçar here
+* Em tabelas, a legenda fica no topo; em figuras, na parte de baixo.
+* Apenas a primeira letra de legendas é maiúsculo (isto é, legendas não são títulos).
+* Em tabelas, títulos das colunas em negrito e centralizados. Para centralizar => \multicolumn{1}{|c|}{\bf Titulo}
+* Figure, Section etc com primeira letra maiúscula e sem "the" antes => Figure~\ref{fig:approach} shows .... --- veja tambem o ~ antes, no lugar de espaço.
+* Em labels de figura e seção, normalmente usar um prefixo "fig:" e "sec:" => Figure~\ref{fig:approach}, Section~\ref{sec:evaluation}
+* Posição no texto: Preferencialmente, figuras e tabelas devem aparecer logo depois do parágrafo em que são citadas pela primeira vez no texto. Se isso não for possível: (a) no topo da página seguinte; (b) no topo da própria página em que são citadas.
+* Latex para forçar posicionamento de uma figura no topo da página: \begin{figure}[!t]   -- !t= forçar topo
+* Latex para forçar posicionamento de uma figura no ponto exato onde ela foi definida no texto: \begin{figure}[!h]   -- !t= forçar here
 
 # Macros
 
 Macros que costumamos usar (copiar para o .tex, antes de \begin{document}):
 
-# \newcommand{\aspas}[1]{{<nowiki>``#1''</nowiki>}}  --- usar sempre que precisar de aspas => ... \aspas{essas palavras estão entre aspas}
-# \newcommand{\mcode}[1]{$\tt #1$} => no corpo de um parágrafo, usar para nomes de classes, variáveis, métodos => The class \mcode{CustomerDAO} is used to persist customers.
+* \newcommand{\aspas}[1]{{<nowiki>``#1''</nowiki>}}  --- usar sempre que precisar de aspas => ... \aspas{essas palavras estão entre aspas}
+* \newcommand{\mcode}[1]{$\tt #1$} => no corpo de um parágrafo, usar para nomes de classes, variáveis, métodos => The class \mcode{CustomerDAO} is used to persist customers.
 
 # Gráficos
 
