@@ -1,14 +1,16 @@
-= Events and Tasks ==
+# Events and Tasks 
 
 * [[Weekly Achievements Report|Weekly Achievements Report]]
 * [[Seminars|Friday Seminars]]
 
-== Publications and Talks==
+# Publications and Talks
+
 * [http://aserg.labsoft.dcc.ufmg.br/pubs/ Publications]
 * [[Talks|Talks]]
 * [[Posters|Posters]]
 
-== PhD and Master Documents ==
+# PhD and Master Documents 
+
 * [[Doctoral Theses|PhD Theses]]
 * [[Master Dissertations|Master Dissertations]]
 * [[Proposals|PhD Thesis Proposals]]
@@ -17,19 +19,19 @@
 * [[PhD Research Plan|PhD Research Plan ("Plano de Curso  - Seleção Doutorado")]]
 * [[Defense Instructions | Instruções para Defesas (Marcação, Apresentação, etc)]]
 
-== Internal Documents ==
+# Internal Documents 
 * [[Templates|Templates (emails, presentations, and responses to reviewers)]]
 * [[Prestação de Contas de Viagens]]
 * [[Logo|ASERG Logo]]
 
-== Publication Info and Rankings==
+# Publication Info and Rankings
 
 * [http://www.dcc.ufmg.br/pos/alunos/downloads/resolucoes/013-2011.pdf Resolução do colegiado que dispõe sobre publicações necessárias para defesa de doutorado]
 * [[Journals and Conferences|Selected Journals and Conferences in Software Engineering ]]
 * [[media:qualis_confs.pdf | CAPES/Qualis Ranking for Conferences]]
 * [https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/veiculoPublicacaoQualis/listaConsultaGeralPeriodicos.jsf CAPES/Qualis Ranking for Journals]
 
-== Research Advice ==
+# Research Advice 
 
 * [[Recommendations on Paper Writing| '''Recommendations on Paper Writing (by mtov)''']]
 * [[Research Advice| '''Research Advice (by well-known researchers)''']]
@@ -42,7 +44,7 @@
 * [[Recommendations on Portuguese Writing | Paper Writing in Portuguese]]
 * [[Rebuttals]]
 
-== Software Tools ==
+# Software Tools 
 
 * [[Using R to Plot Graphics]]
 * [[Using ggplot to Plot Graphics]]
