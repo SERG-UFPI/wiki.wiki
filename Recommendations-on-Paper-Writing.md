@@ -1,26 +1,26 @@
 # Software
 
-# Latex: Miktex
-# PDF Viewer: SumatraPDF (a vantagem é que ele atualiza o pdf automaticamente, após a formatação; isso não acontece com o Acrobat)
-# Editor: TeXnicCenter (corretor ortográfico: Tools -> Options -> Spelling -> Check spelling while typing)
-# Gráficos: R
+* Latex: Miktex
+* PDF Viewer: SumatraPDF (a vantagem é que ele atualiza o pdf automaticamente, após a formatação; isso não acontece com o Acrobat)
+* Editor: TeXnicCenter (corretor ortográfico: Tools -> Options -> Spelling -> Check spelling while typing)
+* Gráficos: R
 
 # Estilo, Formatação e Layout
 
-# i.e. => The states on the west coast, i.e.,~Washington, Oregon, and California ...  --- veja que é ponto, virgula e um til colado na palavra seguinte <br />
-# aspas => use a macro \aspas, descrita abaixo.
-# e.g. => I like sweet foods, e.g.,~chocolate. --- veja que é ponto, virgula e um til colado na palavra seguinte
-# etc sempre tem virgula antes e ponto depois, mesmo quando entre parenteses => Many recommendations (e.g.,~D18, D20, D21, A4, etc.) include a suggestion ...
-# Em listas com três ou mais elementos, existe uma vírgula antes do "and" => We sell books, videos, and magazines.
-# Travessão => The proposed approach---called APIMiner---receives as input a list of methods. --- veja que são três sinais de menos, colados na palavras antes e depois
-# footnotes => Creating a footnote is easy.\footnote{An example footnote.} --- veja que vem depois do ponto final e veja que no footnote existe um ponto final também.
-# \cite preferencialmente no final das frases (antes do ponto final) e com um ~ antes, no lugar de espaço => Harman and Tratt showed how to achieve a better combination of metrics~\cite{HarmanT07}.
-# Em modo matemático ($ ... $) toda sigla com mais de uma letra (ex: NOM) deve aparecer entre \mathit{}. Exemplo: $NOM$ => $\mathit{NOM}$ -- caso contrário, o latex põe espaços entre N, O e M.
-# Evite linhas viúvas (última linha de um parágrafo com uma ou duas palavras apenas).
-# Evite parágrafos curtos, com menos de 4 linhas.
-# Evite muitas itemizações.
-# Números menores ou iguais a dez por extenso => It consists of three fields  --- e não 3 fields.
-# Normalmente, primeira letra de títulos de capítulos, seções e subseções em maiúsculo. Logo, é estranho: \section{Qualitative Analysis} e depois \section{Quantitative analysis}
+* i.e. => The states on the west coast, i.e.,~Washington, Oregon, and California ...  --- veja que é ponto, virgula e um til colado na palavra seguinte <br />
+* aspas => use a macro \aspas, descrita abaixo.
+* e.g. => I like sweet foods, e.g.,~chocolate. --- veja que é ponto, virgula e um til colado na palavra seguinte
+* etc sempre tem virgula antes e ponto depois, mesmo quando entre parenteses => Many recommendations (e.g.,~D18, D20, D21, A4, etc.) include a suggestion ...
+* Em listas com três ou mais elementos, existe uma vírgula antes do "and" => We sell books, videos, and magazines.
+* Travessão => The proposed approach---called APIMiner---receives as input a list of methods. --- veja que são três sinais de menos, colados na palavras antes e depois
+* footnotes => Creating a footnote is easy.\footnote{An example footnote.} --- veja que vem depois do ponto final e veja que no footnote existe um ponto final também.
+* \cite preferencialmente no final das frases (antes do ponto final) e com um ~ antes, no lugar de espaço => Harman and Tratt showed how to achieve a better combination of metrics~\cite{HarmanT07}.
+* Em modo matemático ($ ... $) toda sigla com mais de uma letra (ex: NOM) deve aparecer entre \mathit{}. Exemplo: $NOM$ => $\mathit{NOM}$ -- caso contrário, o latex põe espaços entre N, O e M.
+* Evite linhas viúvas (última linha de um parágrafo com uma ou duas palavras apenas).
+* Evite parágrafos curtos, com menos de 4 linhas.
+* Evite muitas itemizações.
+* Números menores ou iguais a dez por extenso => It consists of three fields  --- e não 3 fields.
+* Normalmente, primeira letra de títulos de capítulos, seções e subseções em maiúsculo. Logo, é estranho: \section{Qualitative Analysis} e depois \section{Quantitative analysis}
 
 # Inglês
 
