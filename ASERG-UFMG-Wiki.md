@@ -1,7 +1,7 @@
 # Events and Tasks 
 
-* [[Weekly Achievements Report|Weekly Achievements Report]]
-* [[Seminars|Friday Seminars]]
+* Weekly Achievements Report
+* Seminars|Friday Seminars
 
 # Publications and Talks
 
@@ -33,7 +33,7 @@
 
 # Research Advice 
 
-* [[Recommendations on Paper Writing| '''Recommendations on Paper Writing (by mtov)''']]
+* Recommendations on Paper Writing (by mtov)
 * [[Research Advice| '''Research Advice (by well-known researchers)''']]
 * [[Presentation Advice|  '''Presentation Advice''']]
 
