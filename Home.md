@@ -5,7 +5,7 @@
 
 # Publications and Talks
 
-* (http://aserg.labsoft.dcc.ufmg.br/pubs/ Publications)
+* [Publications](http://aserg.labsoft.dcc.ufmg.br/pubs)
 * Talks
 * Posters
 
