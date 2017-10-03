@@ -5,9 +5,9 @@
 
 # Publications and Talks
 
-* [http://aserg.labsoft.dcc.ufmg.br/pubs/ Publications]
-* [[Talks|Talks]]
-* [[Posters|Posters]]
+* (http://aserg.labsoft.dcc.ufmg.br/pubs/ Publications)
+* Talks
+* Posters
 
 # PhD and Master Documents 
 
