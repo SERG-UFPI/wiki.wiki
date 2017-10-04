@@ -2,29 +2,29 @@
 
 # Journals
 
-* **Tier 1**
-** IEEE Transactions on Software Engineering
-** ACM Transactions on Software Engineering and Methodology
+Tier 1
+* IEEE Transactions on Software Engineering
+* ACM Transactions on Software Engineering and Methodology
 
-* Tier 2
-** Empirical Software Engineering
-** Automated Software Engineering
-** Journal of Systems and Software
-** IEEE Software
+Tier 2
+* Empirical Software Engineering
+* Automated Software Engineering
+* Journal of Systems and Software
+* IEEE Software
 
-* Tier 3
-** Information & Software Technology
-** Software & Systems Modeling
-** Software Quality Journal
-** Journal of Software: Evolution and Process
-** Software: Practice & Experience
-** Science of Computer Programming
-** Journal of Object Technology
+Tier 3
+* Information & Software Technology
+* Software & Systems Modeling
+* Software Quality Journal
+* Journal of Software: Evolution and Process
+* Software: Practice & Experience
+* Science of Computer Programming
+* Journal of Object Technology
 
-* Tier 4
-** IET Software
-** International Journal of Software Engineering and Knowledge Engineering
-** Journal of Software Engineering Research and Development
+Tier 4
+* IET Software
+* International Journal of Software Engineering and Knowledge Engineering
+* Journal of Software Engineering Research and Development
 
 # Conferences
 
