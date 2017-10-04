@@ -1,4 +1,4 @@
-# Instructions =
+# Instructions
 
 **Every Friday**, you should post a small report (2-3 lines) with the major achievements of the previous week. An achievement is something that will be clearly part of your final work, i.e. that will be part of your thesis (PhD students), dissertation (MSc students), or final report (IC students). Examples: 
 
