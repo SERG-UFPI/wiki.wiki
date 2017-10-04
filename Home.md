@@ -28,9 +28,9 @@
 
 * [Resolução do colegiado que dispõe sobre publicações necessárias para defesa de doutorado](http://www.dcc.ufmg.br/pos/alunos/downloads/resolucoes/013-2011.pdf)
 * [Selected Journals and Conferences in Software Engineering](https://github.com/aserg-ufmg/wiki/wiki/Selected-Journals-and-Conferences-in-Software-Engineering)
-* [Qualis de Periódicos (2017, em pdf)](https://github.com/aserg-ufmg/wiki/blob/master/etc/qualis-periodicos-2017.pdf)
-* [Qualis de Periódicos (2017, em xls)](https://github.com/aserg-ufmg/wiki/blob/master/etc/qualis-periodicos-2017.xls)
-* [Qualis de Conferências (2017, em pdf)](https://github.com/aserg-ufmg/wiki/blob/master/etc/qualis-conferencias-2017.pdf)
+* [Qualis de Periódicos (2017, pdf)](https://github.com/aserg-ufmg/wiki/blob/master/etc/qualis-periodicos-2017.pdf)
+* [Qualis de Periódicos (2017, xls)](https://github.com/aserg-ufmg/wiki/blob/master/etc/qualis-periodicos-2017.xls)
+* [Qualis de Conferências (2017, pdf)](https://github.com/aserg-ufmg/wiki/blob/master/etc/2017-qualis-conferencias.pdf)
 
 
 # Research Advice 
