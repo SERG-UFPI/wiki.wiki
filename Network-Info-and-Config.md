@@ -1,7 +1,3 @@
-## Network Info and Config
-
-<br>
-
 **Default Gateway:** 150.164.9.129  
 **Subnet mask:** 255.255.255.192    
 <br>
