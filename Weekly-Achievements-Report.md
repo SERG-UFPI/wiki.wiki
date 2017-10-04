@@ -15,4 +15,6 @@
 
 # Weekly Reports Submission System
 
-*URL: http://icse.labsoft.dcc.ufmg.br/weeklyreports 
+To submit the weekly reports, use this system:
+
+http://icse.labsoft.dcc.ufmg.br/weeklyreports 
