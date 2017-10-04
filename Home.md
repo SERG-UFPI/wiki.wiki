@@ -33,7 +33,7 @@
 
 # Research Advice 
 
-* Recommendations on Paper Writing (by mtov)
+* [Recommendations on Paper Writing (by mtov)](https://github.com/aserg-ufmg/wiki/wiki/Recommendations-on-Paper-Writing)
 * [[Research Advice| '''Research Advice (by well-known researchers)''']]
 * [[Presentation Advice|  '''Presentation Advice''']]
 
