@@ -30,7 +30,7 @@
 * [Selected Journals and Conferences in Software Engineering](https://github.com/aserg-ufmg/wiki/wiki/Selected-Journals-and-Conferences-in-Software-Engineering)
 
 # Qualis
-* Qualis de Conferências e Journals de Engenharia de Software
+* [Qualis de Conferências e Journals de Engenharia de Software](https://github.com/aserg-ufmg/wiki/wiki/Qualis-de-Confer%C3%AAncias-e-Journals-de-Engenharia-de-Software)
 * [Qualis Completo de Periódicos (2017, pdf)](https://github.com/aserg-ufmg/wiki/blob/master/etc/qualis-periodicos-2017.pdf)
 * [Qualis Completo de Periódicos (2017, xls)](https://github.com/aserg-ufmg/wiki/blob/master/etc/qualis-periodicos-2017.xls)
 * [Qualis Completo de Conferências (2017, pdf)](https://github.com/aserg-ufmg/wiki/blob/master/etc/2017-qualis-conferencias.pdf)
