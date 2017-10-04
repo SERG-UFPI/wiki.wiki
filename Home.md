@@ -34,6 +34,7 @@
 * [Qualis Completo de Periódicos (2017, pdf)](https://github.com/aserg-ufmg/wiki/blob/master/etc/qualis-periodicos-2017.pdf)
 * [Qualis Completo de Periódicos (2017, xls)](https://github.com/aserg-ufmg/wiki/blob/master/etc/qualis-periodicos-2017.xls)
 * [Qualis Completo de Conferências (2017, pdf)](https://github.com/aserg-ufmg/wiki/blob/master/etc/2017-qualis-conferencias.pdf)
+* [Qualis Completo de Conferências (2017, csv)](https://github.com/aserg-ufmg/wiki/blob/master/etc/2017-qualis-conferencias.csv)
 
 
 # Research Advice 
