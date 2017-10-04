@@ -1,3 +1,5 @@
+# Instructions
+
 **Every Friday**, you should post a small report (2-3 lines) with the major achievements of the previous week. An achievement is something that will be clearly part of your final work, i.e. that will be part of your thesis (PhD students), dissertation (MSc students), or final report (IC students). Examples: 
 
 * I implemented features xx, yy, zz of MyTool;
@@ -10,5 +12,7 @@
 * PhD students must start to fill their weekly progress report after passing at least three tests of the first stage of the qualifying exam;  MSc students must start after finishing the courses; IC students should submit after one month of work.
 
 * The reports are sent every Monday morning to everyone (including Marco Tulio) through aserg_ufmg@googlegroups.com
+
+# Weekly Reports Submission System
 
 *URL: http://icse.labsoft.dcc.ufmg.br/weeklyreports 
