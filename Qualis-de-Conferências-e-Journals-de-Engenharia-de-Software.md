@@ -14,7 +14,7 @@
   * IEEE Transactions on Software Engineering 
   * IEEE Software
 
-* ** Qualis A2**:
+* **Qualis A2**:
   * ACM Transactions on Software Engineering and Methodology
   * Journal of Systems and Software 
   * Information & Software Technology 
