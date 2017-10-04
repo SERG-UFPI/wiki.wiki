@@ -11,8 +11,8 @@
 # Journals
 
 * **Qualis A1**: 
-    IEEE Transactions on Software Engineering 
-    IEEE Software
+  * IEEE Transactions on Software Engineering 
+  * IEEE Software
 
 * Qualis A2:
 ACM Transactions on Software Engineering and Methodology
