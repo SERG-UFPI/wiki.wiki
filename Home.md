@@ -54,8 +54,8 @@
 
 # Lab Infrastructure
 
-* [[General:Hardware|Hardware]]
-* [[Network|Network Info and Config]]
-* [[General:Backup|Backup]]
-* [[General:Software|Software Licenses]]
+* [[Hardware|Hardware]]  
+* [[Network|Network Info and Config]]  
+* [[Backup|Backup]]  
+* [[Software|Software Licenses]]  
 
