@@ -77,32 +77,32 @@ Um arquivo BibTeX organizado é fundamental! Normalmente, copiamos a entrada Bib
 
 O recomendável então é "padronizar" manualmente todas as referências BibTeX, conforme as recomendações abaixo:
 
-# Conferências são armazenadas em registros do tipo @inproceedings; Artigos de journal em registros @article.
-# Nomes de autores: (a) checar se primeiro nome e depois sobrenome em todos os autores (isto é, ordem certa); (b) checar se primeira letra dos nomes maiúscula; (c) checar se nomes são ligados por "and".
-# Título do paper: (a) primeira letra maiúscula e demais minúsculas; (c) abreviações e nomes próprios sempre entre chaves, ex: {API}, {IDE}, {Java} => caso contrário, vai aparecer em minúsculo.
-# Formato para nomes de conferências: [number]th [conference name] ([abbreviation]). Example: 26th Automated Software Engeneering Conference (ASE). Veja que todas as primeiras letras em maiúsculo; sigla em maiúsculo.
-# Não usar "Proceedings of" em nomes de conferências; seguir estritamente o padrão acima e começar com o número da edição da conferência.
-# Não use abreviações em nomes de conferências ou journals. Exemplo:  Int. Conference on Soft. Engeneering  => International Conference on Software Engeneering.
-# Toda referência obrigatoriamente tem que ter páginas inicial e final (campo pages) e ano (campo year).
-# No caso de journal (@article), deve obrigatoriamente ter também os campos "volume" e "number".
-# Nunca coloque nomes de cidades, países, ISBN, etc.
-# Em livros, simplifique o nome da editora.  Exemplo: Addison Wesley Inc => Addison Wesley.
+* Conferências são armazenadas em registros do tipo @inproceedings; Artigos de journal em registros @article.
+* Nomes de autores: (a) checar se primeiro nome e depois sobrenome em todos os autores (isto é, ordem certa); (b) checar se primeira letra dos nomes maiúscula; (c) checar se nomes são ligados por "and".
+* Título do paper: (a) primeira letra maiúscula e demais minúsculas; (c) abreviações e nomes próprios sempre entre chaves, ex: {API}, {IDE}, {Java} => caso contrário, vai aparecer em minúsculo.
+* Formato para nomes de conferências: [number]th [conference name] ([abbreviation]). Example: 26th Automated Software Engeneering Conference (ASE). Veja que todas as primeiras letras em maiúsculo; sigla em maiúsculo.
+* Não usar "Proceedings of" em nomes de conferências; seguir estritamente o padrão acima e começar com o número da edição da conferência.
+* Não use abreviações em nomes de conferências ou journals. Exemplo:  Int. Conference on Soft. Engeneering  => International Conference on Software Engeneering.
+* Toda referência obrigatoriamente tem que ter páginas inicial e final (campo pages) e ano (campo year).
+* No caso de journal (@article), deve obrigatoriamente ter também os campos "volume" e "number".
+* Nunca coloque nomes de cidades, países, ISBN, etc.
+* Em livros, simplifique o nome da editora.  Exemplo: Addison Wesley Inc => Addison Wesley.
 
 Importante: 
-# Entradas Bibtex prontas e formatadas para nossas publicações estão disponíveis na página do ASERG. Basta copiar e colar.
-# É sempre bom iniciar um arquivo BibTeX logo nos primeiros passos e dias do trabalho; para não deixar para organizar isso na véspera da defesa ou submissão de um paper.
+* Entradas Bibtex prontas e formatadas para nossas publicações estão disponíveis na página do ASERG. Basta copiar e colar.
+* É sempre bom iniciar um arquivo BibTeX logo nos primeiros passos e dias do trabalho; para não deixar para organizar isso na véspera da defesa ou submissão de um paper.
 
 # Referências 
 
-# Apenas citar artigos de conferências e journals de qualidade, isto é: 
-##Conferências: ICSE, FSE, ASE, ICSM(E), MSR, WCRE, CSMR, SANER, AOSD/Modularity, ICPC, OOPSLA, ECOOP
-## Journals: IEEE TSE, IEEE Software, ACM TOSEM, SPE, JSS, ESEM e IST.
-# Citações fora das conferências e journals acima tem que ter um motivo muito forte.
-# Sempre que possível, citar nossos trabalhos, claro que se eles forem relacionados e sem exageros. Via de regra, todo trabalho do grupo deve citar pelo menos um outro trabalho nosso.
-# Instead of "Reference [1] shows" or "[1] shows," use "Smith [1] showed" or "Smith and Jones [1] showed" or "Smith et al. [1] showed" (if more than two authors).
-# "et al." is used for papers with more than two authors, so it is "Smith et al. [1] show" not "shows".
+* Apenas citar artigos de conferências e journals de qualidade, isto é: 
+**Conferências: ICSE, FSE, ASE, ICSM(E), MSR, WCRE, CSMR, SANER, AOSD/Modularity, ICPC, OOPSLA, ECOOP
+* Journals: IEEE TSE, IEEE Software, ACM TOSEM, SPE, JSS, ESEM e IST.
+* Citações fora das conferências e journals acima tem que ter um motivo muito forte.
+* Sempre que possível, citar nossos trabalhos, claro que se eles forem relacionados e sem exageros. Via de regra, todo trabalho do grupo deve citar pelo menos um outro trabalho nosso.
+* Instead of "Reference [1] shows" or "[1] shows," use "Smith [1] showed" or "Smith and Jones [1] showed" or "Smith et al. [1] showed" (if more than two authors).
+* "et al." is used for papers with more than two authors, so it is "Smith et al. [1] show" not "shows".
 # SANDALO: FAVOR EXPLICAR CITEP e CITE.
-# Para balancear tamanho das colunas da última página:
+* Para balancear tamanho das colunas da última página:
   \usepackage{balance}
 
 E depois (antes de começarem as referências):
@@ -113,9 +113,9 @@ E depois (antes de começarem as referências):
 \bibliographystyle{...}
 </pre>
 
-== Agradecimentos ==
+# Agradecimentos
 
-# Em todo o paper, acrescentar uma seção de agradecimentos antes de referências:
+* Em todo o paper, acrescentar uma seção de agradecimentos antes de referências:
 
 <pre>
 \section*{Acknowledgments}
@@ -123,20 +123,20 @@ E depois (antes de começarem as referências):
 This research is supported by grants from FAPEMIG, CAPES, and CNPq.
 </pre>
 
-# Isso é uma exigência das agências de fomento.
-# FAPEMIG e CNPq são obrigatórios, pois sempre temos projetos lá. 
-# CAPES apenas se a bolsa do aluno for da CAPES ou no caso de algum projeto de cooperação internacional, como o STIC-AmSud.
+* Isso é uma exigência das agências de fomento.
+* FAPEMIG e CNPq são obrigatórios, pois sempre temos projetos lá. 
+* CAPES apenas se a bolsa do aluno for da CAPES ou no caso de algum projeto de cooperação internacional, como o STIC-AmSud.
 
 # Checklist para Submissão de Papers
 
 Tarefas que devem ser feitas antes da submissão:
 
-# Converter para rtf (veja http://online2pdf.com/pdf2rtf) e depois usar o corretor do Word. O corretor do word é bom porque ele pega tanto erros ortográficos, com alguns erros gramaticais (sempre tem algum pequeno erro que passa despercebido).
-# Verificar i.e.,~
-# Verificar e.g.,~
-# Verificar o posicionamento das figuras e tabelas.
-# Verificar e remover viúvas e linhas órfãs (principalmente as mais "feias").
+* Converter para rtf (veja http://online2pdf.com/pdf2rtf) e depois usar o corretor do Word. O corretor do word é bom porque ele pega tanto erros ortográficos, com alguns erros gramaticais (sempre tem algum pequeno erro que passa despercebido).
+* Verificar i.e.,~
+* Verificar e.g.,~
+* Verificar o posicionamento das figuras e tabelas.
+* Verificar e remover viúvas e linhas órfãs (principalmente as mais "feias").
 
 # Miscelânea
 
-# Contar número de palavras em um paper: preferível contar no pdf e não no latex (para não contar os comandos de formatação latex). Para isso: Acrobat Reader -> Arquivo -> Salvar Como -> Selecionar formato texto. Feito isso, número de palavras pode ser contato em qualquer editor.
+* Contar número de palavras em um paper: preferível contar no pdf e não no latex (para não contar os comandos de formatação latex). Para isso: Acrobat Reader -> Arquivo -> Salvar Como -> Selecionar formato texto. Feito isso, número de palavras pode ser contato em qualquer editor.
