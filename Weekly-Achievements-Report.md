@@ -13,7 +13,7 @@
 
 * The reports are sent every Monday morning to everyone (including Marco Tulio) through aserg_ufmg@googlegroups.com
 
-# Weekly Reports Submission System
+# Weekly Report Submission System
 
 To submit the weekly reports, use this system:
 
