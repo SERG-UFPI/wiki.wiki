@@ -24,13 +24,16 @@
 * [[Prestação de Contas de Viagens]]
 * [[Logo|ASERG Logo]]
 
-# Publication Info and Rankings
+# Publication Info 
 
 * [Resolução do colegiado que dispõe sobre publicações para defesa de doutorado](http://www.dcc.ufmg.br/pos/alunos/downloads/resolucoes/013-2011.pdf)
 * [Selected Journals and Conferences in Software Engineering](https://github.com/aserg-ufmg/wiki/wiki/Selected-Journals-and-Conferences-in-Software-Engineering)
-* [Qualis de Periódicos (2017, pdf)](https://github.com/aserg-ufmg/wiki/blob/master/etc/qualis-periodicos-2017.pdf)
-* [Qualis de Periódicos (2017, xls)](https://github.com/aserg-ufmg/wiki/blob/master/etc/qualis-periodicos-2017.xls)
-* [Qualis de Conferências (2017, pdf)](https://github.com/aserg-ufmg/wiki/blob/master/etc/2017-qualis-conferencias.pdf)
+
+# Qualis
+* Qualis de Conferências e Journals de Engenharia de Software
+* [Qualis Completo de Periódicos (2017, pdf)](https://github.com/aserg-ufmg/wiki/blob/master/etc/qualis-periodicos-2017.pdf)
+* [Qualis Completo de Periódicos (2017, xls)](https://github.com/aserg-ufmg/wiki/blob/master/etc/qualis-periodicos-2017.xls)
+* [Qualis Completo de Conferências (2017, pdf)](https://github.com/aserg-ufmg/wiki/blob/master/etc/2017-qualis-conferencias.pdf)
 
 
 # Research Advice 
