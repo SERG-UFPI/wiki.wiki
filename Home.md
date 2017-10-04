@@ -52,10 +52,10 @@
 * [[Demo Videos and Screencasts]]
 * [[Using ggplot to Plot Graphics]]
 
-== Lab Infrastructure ==
+# Lab Infrastructure
 
 * [[General:Hardware|Hardware]]
 * [[General:Network|Network info and config]]
 * [[General:Backup|Backup]]
 * [[General:Software|Software Licenses]]
-* [[General:Users_and_quotas|Users and quotas]]
+
