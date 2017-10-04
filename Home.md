@@ -28,8 +28,7 @@
 
 * [Resolução do colegiado que dispõe sobre publicações necessárias para defesa de doutorado](http://www.dcc.ufmg.br/pos/alunos/downloads/resolucoes/013-2011.pdf)
 * [Selected Journals and Conferences in Software Engineering](https://github.com/aserg-ufmg/wiki/wiki/Selected-Journals-and-Conferences-in-Software-Engineering)
-* [[media:qualis_confs.pdf | CAPES/Qualis Ranking for Conferences]]
-* [https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/veiculoPublicacaoQualis/listaConsultaGeralPeriodicos.jsf CAPES/Qualis Ranking for Journals]
+* [Qualis de Periódicos (2017)](https://github.com/aserg-ufmg/wiki/blob/master/etc/qualis-periodicos-2017.pdf)
 
 # Research Advice 
 
