@@ -26,7 +26,7 @@
 
 # Publication Info and Rankings
 
-* [http://www.dcc.ufmg.br/pos/alunos/downloads/resolucoes/013-2011.pdf Resolução do colegiado que dispõe sobre publicações necessárias para defesa de doutorado]
+* [Resolução do colegiado que dispõe sobre publicações necessárias para defesa de doutorado](http://www.dcc.ufmg.br/pos/alunos/downloads/resolucoes/013-2011.pdf)
 * [[Journals and Conferences|Selected Journals and Conferences in Software Engineering ]]
 * [[media:qualis_confs.pdf | CAPES/Qualis Ranking for Conferences]]
 * [https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/veiculoPublicacaoQualis/listaConsultaGeralPeriodicos.jsf CAPES/Qualis Ranking for Journals]
