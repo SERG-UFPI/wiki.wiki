@@ -21,9 +21,9 @@
 
 # Internal Documents
 
-* [Templates (emails, presentations, and responses to reviewers)](Templates.md)
-* [Prestação de Contas de Viagens](Prestacao-Contas.md)
-* [Logo](Logo.md)
+* [Templates (emails, presentations, and responses to reviewers)](https://github.com/aserg-ufmg/wiki/wiki/Templates)
+* [Prestação de Contas de Viagens](https://github.com/aserg-ufmg/wiki/wiki/Prestacao-Contas)
+* [Logo](https://github.com/aserg-ufmg/wiki/wiki/Logo)
 
 # Publication Info 
 
