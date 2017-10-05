@@ -19,10 +19,11 @@
 * [[PhD Research Plan|PhD Research Plan ("Plano de Curso  - Seleção Doutorado")]]
 * [[Defense Instructions | Instruções para Defesas (Marcação, Apresentação, etc)]]
 
-# Internal Documents 
-* [[Templates|Templates (emails, presentations, and responses to reviewers)]]
-* [[Prestação de Contas de Viagens]]
-* [[Logo|ASERG Logo]]
+# Internal Documents
+
+* [Templates (emails, presentations, and responses to reviewers)](Templates.md)
+* [Prestação de Contas de Viagens](Prestacao-Contas.md)
+* [Logo](Logo.md)
 
 # Publication Info 
 
