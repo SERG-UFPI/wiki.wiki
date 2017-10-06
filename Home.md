@@ -7,7 +7,7 @@
 
 * [Publications](http://aserg.labsoft.dcc.ufmg.br/pubs)
 * Talks
-* Posters
+* [Posters](https://github.com/aserg-ufmg/wiki/wiki/Posters)
 
 # PhD and Master Documents 
 
