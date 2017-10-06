@@ -1,7 +1,7 @@
 # Posters
 
 ## 2016
-* [JAVALI: Uma Ferramenta para Análise de Popularidade de APIs Java, CBSoft Tools.](/posters/2016-cbsoft-javali-poster.pdf)
+* [JAVALI: Uma Ferramenta para Análise de Popularidade de APIs Java, CBSoft Tools.](wiki/posters/2016-cbsoft-javali-poster.pdf)
 * On the Popularity of GitHub Software, CBSoft Tools.
 
 ## 2014
