@@ -1,4 +1,3 @@
-# Presentation Advice
 ## Recomendações para Elaboração de Slides
 1. Objetivo de uma apresentação nunca é apresentar todos os detalhes de um paper, dissertação ou tese. A meta é passar as ideias, mensagens e resultados principais do trabalho. Com isso, no caso de papers, espera-se motivar o espectador a ler o paper (para conhecer os detalhes do trabalho).
 2. Duração de apresentações de teses, propostas de tese e dissertações de mestrado: 40 minutos.
