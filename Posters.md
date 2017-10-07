@@ -1,5 +1,7 @@
 # Posters
 
+Important: This page only contains links to the posters. The file with the poster should be uploaded to this [directory](https://github.com/aserg-ufmg/wiki/tree/master/posters).
+
 ## 2016
 * [JAVALI: Uma Ferramenta para Análise de Popularidade de APIs Java, CBSoft Tools.](https://github.com/aserg-ufmg/wiki/tree/master/posters/2016-cbsoft-javali-poster.pdf)
 * [On the Popularity of GitHub Software, CBSoft Tools.](https://github.com/aserg-ufmg/wiki/tree/master/posters/POSTER_ICSME2016_HUDSON.pdf)
