@@ -42,7 +42,7 @@
 
 * [Recommendations on Paper Writing (by mtov)](https://github.com/aserg-ufmg/wiki/wiki/Recommendations-on-Paper-Writing)
 * [[Research Advice| '''Research Advice (by well-known researchers)''']]
-* [[Presentation Advice|  '''Presentation Advice''']]
+* [[Presentation Advice|  Presentation Advice]]
 
 * [[Recomendações para Participação em Congressos |  '''Recomendações para Participação em Congressos''']]
 * [[Práticas para Escrita Colaborativa de Papers (usando Git)  | Práticas para Escrita Colaborativa de Papers (usando Git)]]
