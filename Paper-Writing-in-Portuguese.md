@@ -6,19 +6,19 @@
 * plugin
 * factory
 
-Uso de "Esse" ou "Este" (Explicação[1](http://www.brasilescola.com/gramatica/esse-ou-este.htm)).
+**Uso de "Esse" ou "Este"** (Explicação[[1]](http://www.brasilescola.com/gramatica/esse-ou-este.htm)).
 * Quando ficar com dúvida a respeito do uso de “esse” ou “este” lembre-se: “este” (próximo a mim, presente) e “esse” (distante de mim, passado e futuro).
 
 **Uso de "Isto" ou "Isso".**
 1. Isto indica um ser que se encontra junto ou perto do emissor. Isso indica um ser que se encontra junto ou perto do receptor:
 
-               **Isto** que eu estou a comer é muito saboroso, mas isso que tens aí não presta.
+        **Isto** que eu estou a comer é muito saboroso, mas isso que tens aí não presta.
 
 2. Isto emprega-se relativamente ao que se vai apresentar como uma novidade, desconhecida do geral das pessoas, ao passo que isso indica coisa já conhecida:
 
-               Ora reparem bem para **isto** que vou dizer, e vejam como interessa a todos nós.
+* Ora reparem bem para **isto** que vou dizer, e vejam como interessa a todos nós.
 
-               **Isso** que se diz por aí é já sabido de toda a gente.
+* **Isso** que se diz por aí é já sabido de toda a gente.
 
 **Novas regras do acordo ortográfico.**
 * Ocorreram mudanças no uso de acentuação e hífen.[2](http://g1.globo.com/Noticias/Concursos_Empregos/0,,MUL854538-9654,00.html)
