@@ -19,7 +19,7 @@
 * [The illustrated guide to a Ph.D.](http://matt.might.net/articles/phd-school-in-pictures) by Matt Might
 * [Curso de Metodologia Científica](http://docs.google.com/document/pub?id=1twGohl2zSXh7yxe-xB_nyhVg22Fg4OF5XW0OU0F-8s0) by Jacques Sauve
 
-== Mailing Lists ==
+## Mailing Lists
 
 Mailing lists with useful information (call for papers, scholarships, open positions etc)
 
@@ -27,7 +27,7 @@ Mailing lists with useful information (call for papers, scholarships, open posit
 * [ECOOP-L](http://web.satd.uma.es/mailman/listinfo/ecoop-info)
 * [SEWORLD](http://www.sigsoft.org/seworld/)
 
-== Misc ==
+## Misc ==
 
 * [Student Conference Behavior](http://java.llp.dcc.ufmg.br/mediawiki/index.php/Student_Conference_Behavior) by David Notkin
 * [Do you need a PhD?](http://java.llp.dcc.ufmg.br/mediawiki/index.php/Do_you_need_a_PhD) by Matt Welsh
