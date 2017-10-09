@@ -1,4 +1,4 @@
-# Writing
+## Writing
 
 * [Common Bugs in Writing](http://www.cs.columbia.edu/~hgs/etc/writing-bugs.html)
 * [Illustrative table on how to write related work sections](http://java.llp.dcc.ufmg.br/mediawiki/images/b/ba/HowToWriteRelateWorkSections.PNG) (from Mary Shaw. Writing good software engineering research papers, ICSE 2003)
@@ -9,3 +9,17 @@
 * [Why I gave your paper a Strong Reject](http://matt-welsh.blogspot.com.br/2016/04/why-i-gave-your-paper-strong-reject.html) by Matt Welsh
 * [On Paper Titles (Bad Ideas, Rejected Ideas, and Final Titles)](http://www.cs.cmu.edu/~ckaestne/ontitles/) by Christian Kästner
 * [Things I Keep Repeating About Writing](http://clairelegoues.com/2016/08/23/things-i-keep-repeating-about-writing/) by Claire Le Goues
+
+
+## Presentation
+* [How to give a good research talk](http://research.microsoft.com/pubs/67052/giving-a-talk-slides.pdf) by Simon P. Jones
+
+## Research
+* [What makes good research?](http://andreas-zeller.blogspot.com.br/2012/10/what-makes-good-research.html) by Andreas Zeller
+* [The illustrated guide to a Ph.D.](http://matt.might.net/articles/phd-school-in-pictures) by Matt Might
+* [Curso de Metodologia Científica](http://docs.google.com/document/pub?id=1twGohl2zSXh7yxe-xB_nyhVg22Fg4OF5XW0OU0F-8s0) by Jacques Sauve
+
+
+## Mailing Lists
+
+## Misc
