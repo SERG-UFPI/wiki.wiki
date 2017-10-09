@@ -1,8 +1,8 @@
-# Como construir boxplots em R ##
+# Boxplots
 
 **Observação:** Os gráficos construídos no R devem ser salvo com a extensão .pdf
 
-## 1° Passo: Obter dados de um arquivo ###
+## 1° Passo: Obter dados de um arquivo 
 
 Para ler um arquivo (no formato .csv) basta utilizar o seguinte comando:
 
@@ -16,7 +16,7 @@ table <- read.table("file.csv", header=FALSE, sep=',')
  * `sep=','` : caractere separador de valores
 
 
-## 2° Passo: Gerando o boxplot ###
+## 2° Passo: Gerando o boxplot 
 
 Para gerar o boxplot nós utilizamos o comando boxplot como no exemplo a seguir: 
 
@@ -31,10 +31,11 @@ boxplot(table$campo01, table$campo02, ylab="eixo y", xlab="eixo x", names=c("cat
  * `names=c("categoria 01", "categoria02")` : leganda de cada boxplot gerado na visialização
  * `outline=FALSE` : exibe ou omite os outliers da distribuição
 
-# Como construir gráficos simples de duas dimensões em R ##
 
-## 1° Passo: Obter dados de um arquivo ###
 
+# Gráficos simples de duas dimensões 
+
+## 1° Passo: Obter dados de um arquivo
 
 Para ler um arquivo (no formato .csv) basta utilizar o seguinte comando:
 
@@ -55,7 +56,7 @@ Caso necessário você pode obter a matriz transposta com o seguinte comando:
 table <- t(table)
 ````
 
-## 2° Passo: Obter valores dos eixos x e y ###
+## 2° Passo: Obter valores dos eixos x e y 
 
 Para plotar o gráfico é necessário definir os valores dos eixos x e y. Tais valores devem estar no formato de um vetor.
 Dispondo da tabela obtida no passo anterior você pode definir suas colunas ou linhas como os valores de x ou y com o seguinte comando:
@@ -89,17 +90,15 @@ plot(x, y, type='l', log='y', xlab="Label X", ylab="Label Y", col="black")
 
 Outros tipos: http://stat.ethz.ch/R-manual/R-devel/library/graphics/html/plot.html
 
+# Opcionais (executados após gráfico ser plotado) #
 
-## Opcionais (executados após gráfico ser plotado) ##
-
-### Adicionar título ao gráfico ###
+## Adicionar título ao gráfico
 
 ```r
 title(main = "Title")
 ````
 
-### Alterando intervalos dos eixos ###
-
+## Alterando intervalos dos eixos 
 
 Para alterar o intervalo você deve inicialmente adicionar o argumento xaxt = 'n' ou yaxt = 'n' ao comando plot para ocultar o eixo x ou y, respectivamente. Ex:
 
@@ -120,7 +119,7 @@ axis(1, at= interval ) # Setar novo intervalo para o eixo x
 ````
 
 
-### Adicionar novas linas ao gráfico ###
+## Adicionar novas linhas ao gráfico 
 
 Para adicionar novas linhas ao gráfico basta utilizar o seguinte comando:
 
@@ -128,7 +127,7 @@ Para adicionar novas linhas ao gráfico basta utilizar o seguinte comando:
 lines(newX, newY, type="l", col="red")
 ````
 
-### Alterar o tamanho da fonte dos eixos ou título ###
+## Alterar o tamanho da fonte dos eixos ou título
 
 Para alterar o tamanho da fonte dos eixos ou título basta adicionar os seguintes argumentos no comando plot:
 
@@ -141,7 +140,7 @@ cex.lab altera o tamanho da fonte do label dos eixos
 cex.axis altera o tamanho da fonte da escala dos eixos 
 
 
-## Dicas ##
+## Dicas
 
 
 Para obter mais informações sobre qualquer função disponível no R, basta utilizar o comando `?function_name` que será apresentada informações sobre a função solicitada.
