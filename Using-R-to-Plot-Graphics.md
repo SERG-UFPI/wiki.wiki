@@ -1,8 +1,8 @@
-# Como construir boxplots em R #
+## Como construir boxplots em R ##
 
 OBS: Os gráficos construídos no R devem ser salvo com a extensão .pdf
 
-## 1° Passo: Obter dados de um arquivo ##
+### 1° Passo: Obter dados de um arquivo ###
 
 Para ler um arquivo (no formato .csv) basta utilizar o seguinte comando:
 
@@ -11,30 +11,30 @@ table <- read.table("file.csv", header=FALSE, sep=',')
 ````
 
 **Legenda:** 
-* `"file.csv"`: caminho absoluto ou relativo (ao workspace atual) do arquivo com os dados.
-* `header=FALSE` : não considera a primeira linha como header
-* `sep=','` : caractere separador de valores
+ * `"file.csv"`: caminho absoluto ou relativo (ao workspace atual) do arquivo com os dados.
+ * `header=FALSE` : não considera a primeira linha como header
+ * `sep=','` : caractere separador de valores
 
 
-## 2° Passo: Gerando o boxplot ##
+### 2° Passo: Gerando o boxplot ###
 
 Para gerar o boxplot nós utilizamos o comando boxplot como no exemplo a seguir: 
 ```{r}
 boxplot(table$campo01, table$campo02, ylab="eixo y", xlab="eixo x", names=c("categoria 01", "categoria02"), outline=FALSE)
 ````
 
-;Legenda:
-:    <b>"table$campo01" </b>: caminho absoluto ou relativo (ao workspace atual) do arquivo com os dados.
-:    <b>ylab </b>: legenda do eixo das ordenadas (eixo y) 
-:    <b>xlab </b>: legenda do eixo das abcisas (eixo x)  
-:    <b>names=c("categoria 01", "categoria02") </b>: leganda de cada boxplot gerado na visialização
-:    <b>outline=FALSE </b>: exibe ou omite os outliers da distribuição
+**Legenda:**
+ * `"table$campo01"` : caminho absoluto ou relativo (ao workspace atual) do arquivo com os dados.
+ * `ylab` : legenda do eixo das ordenadas (eixo y) 
+ * `xlab` : legenda do eixo das abcisas (eixo x)  
+ * `names=c("categoria 01", "categoria02")` : leganda de cada boxplot gerado na visialização
+ * `outline=FALSE` : exibe ou omite os outliers da distribuição
 
-# Como construir gráficos simples de duas dimensões em R #
+## Como construir gráficos simples de duas dimensões em R ##
 
 OBS: Os gráficos construídos no R devem ser salvo com a extensão .pdf
 
-## 1° Passo: Obter dados de um arquivo ##
+### 1° Passo: Obter dados de um arquivo ###
 
 
 Para ler um arquivo (no formato .csv) basta utilizar o seguinte comando:
@@ -43,11 +43,11 @@ Para ler um arquivo (no formato .csv) basta utilizar o seguinte comando:
 table <- read.table("file.csv", header=FALSE, sep=',')
 ````
 
-;Legenda:
-:	<b>"file.csv"</b> : caminho absoluto ou relativo (ao workspace atual) do arquivo com os dados.
-:	<b>header=FALSE</b> : não considera a primeira linha como header
-:	<b>sep=','</b> : caractere separador de valores
-	
+**Legenda:**
+ * `"file.csv"` : caminho absoluto ou relativo (ao workspace atual) do arquivo com os dados.
+ * `header=FALSE` : não considera a primeira linha como header
+ * `sep=','` : caractere separador de valores
+
 
 Neste caso será gerada uma matriz com os valores contidos no arquivo na variável table.
 Caso necessário você pode obter a matriz transposta com o seguinte comando:
@@ -56,7 +56,7 @@ Caso necessário você pode obter a matriz transposta com o seguinte comando:
 table <- t(table)
 ````
 
-## 2° Passo: Obter valores dos eixos x e y ##
+### 2° Passo: Obter valores dos eixos x e y ###
 
 
 Para plotar o gráfico é necessário definir os valores dos eixos x e y. Tais valores devem estar no formato de um vetor.
@@ -72,7 +72,7 @@ x <- table[1,] # Para obter a linha 1 da tabela no formato de um vetor
 ````
 
 
-## 3° Passo: Plotar o gráfico ##
+### 3° Passo: Plotar o gráfico ###
 
 
 Dispondo dos vetores x e y basta utilizar o comando:
@@ -81,43 +81,36 @@ Dispondo dos vetores x e y basta utilizar o comando:
 plot(x, y, type='l', log='y', xlab="Label X", ylab="Label Y", col="black")
 ````
 
-;Legenda:
-
-:  <b>x</b> -  Vetor contendo os valores do eixo x
-:  <b>y</b> -  Vetor contendo os valores do eixo y
-:  <b>type='l'</b> - Plota um gráfico de linhas
-:  <b>log='y'</b> - Gráfico em escala logarítmica
-:  <b>xlab="Label X"</b> - Titulo do eixo x
-:  <b>ylab="Label Y"</b> - Titulo do eixo y
-:  <b>col="black"</b> - Cor da linha
+**Legenda:**
+ * `x` :  Vetor contendo os valores do eixo x
+ * `y` :  Vetor contendo os valores do eixo y
+ * `type='l'` : Plota um gráfico de linhas
+ * `log='y'` : Gráfico em escala logarítmica
+ * `xlab="Label X"` : Titulo do eixo x
+ * `ylab="Label Y"` : Titulo do eixo y
+ * `col="black"` : Cor da linha
 
 
 Outros tipos: http://stat.ethz.ch/R-manual/R-devel/library/graphics/html/plot.html
 
-# Opcionais (executados após gráfico ser plotado) #
 
+## Opcionais (executados após gráfico ser plotado) ##
 
-## Adicionar título ao gráfico ##
-
+### Adicionar título ao gráfico ###
 
 ```{r}
 title(main = "Title")
 ````
 
+### Alterando intervalos dos eixos ###
 
-## Alterando intervalos dos eixos ##
 
-
-Para alterar o intervalo você deve inicialmente adicionar o argumento xaxt = 'n' ou yaxt = 'n' ao comando plot para ocultar o eixo x ou y, respectivamente.
-	
-Ex:
+Para alterar o intervalo você deve inicialmente adicionar o argumento xaxt = 'n' ou yaxt = 'n' ao comando plot para ocultar o eixo x ou y, respectivamente. Ex:
 ```{r}
 plot(x, y, type='l', log='y', xlab="Label X", ylab="Label Y", col="black", xaxt = 'n')
 ````
 
-Feito isso defina o novo intervalo de dados do eixo desejado,
-
-Ex:
+Feito isso defina o novo intervalo de dados do eixo desejado, ex:
 ```{r}
 interval <- 10^(0:log(max(x),10)) # Intervalo de dados exponencial de base 10, que resultará em 0, 10, 100, 1000, ... , até 10^log(max(x),10)
 ````
@@ -129,8 +122,7 @@ axis(1, at= interval ) # Setar novo intervalo para o eixo x
 ````
 
 
-## Adicionar novas linas ao gráfico ##
-
+### Adicionar novas linas ao gráfico ###
 
 Para adicionar novas linhas ao gráfico basta utilizar o seguinte comando:
 
@@ -138,8 +130,7 @@ Para adicionar novas linhas ao gráfico basta utilizar o seguinte comando:
 lines(newX, newY, type="l", col="red")
 ````
 
-## Alterar o tamanho da fonte dos eixos ou título ##
-
+### Alterar o tamanho da fonte dos eixos ou título ###
 
 Para alterar o tamanho da fonte dos eixos ou título basta adicionar os seguintes argumentos no comando plot:
 
@@ -151,9 +142,10 @@ cex.main altera o tamanho da fonte do tílulo
 cex.lab altera o tamanho da fonte do label dos eixos 
 cex.axis altera o tamanho da fonte da escala dos eixos 
 
-# Dicas #
+
+## Dicas ##
 
 
-Para obter mais informações sobre qualquer função disponível no R, basta utilizar o comando '?function_name' que será apresentada informações sobre a função solicitada.
+Para obter mais informações sobre qualquer função disponível no R, basta utilizar o comando `?function_name` que será apresentada informações sobre a função solicitada.
 
 RStudio é uma IDE de desenvolvimento da linguagem que está disponível para Windows, Linux e Mac e pode ser bastante útil, principalmente para iniciantes na linguagem. Disponível em: http://www.rstudio.com/.
