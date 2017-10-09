@@ -6,7 +6,7 @@ OBS: Os gráficos construídos no R devem ser salvo com a extensão .pdf
 
 Para ler um arquivo (no formato .csv) basta utilizar o seguinte comando:
 
-```{r}
+```r
 table <- read.table("file.csv", header=FALSE, sep=',')
 ````
 
@@ -19,7 +19,8 @@ table <- read.table("file.csv", header=FALSE, sep=',')
 ### 2° Passo: Gerando o boxplot ###
 
 Para gerar o boxplot nós utilizamos o comando boxplot como no exemplo a seguir: 
-```{r}
+
+```r
 boxplot(table$campo01, table$campo02, ylab="eixo y", xlab="eixo x", names=c("categoria 01", "categoria02"), outline=FALSE)
 ````
 
@@ -39,7 +40,7 @@ OBS: Os gráficos construídos no R devem ser salvo com a extensão .pdf
 
 Para ler um arquivo (no formato .csv) basta utilizar o seguinte comando:
 
-```{r}
+```r
 table <- read.table("file.csv", header=FALSE, sep=',')
 ````
 
@@ -52,7 +53,7 @@ table <- read.table("file.csv", header=FALSE, sep=',')
 Neste caso será gerada uma matriz com os valores contidos no arquivo na variável table.
 Caso necessário você pode obter a matriz transposta com o seguinte comando:
 
-```{r}
+```r
 table <- t(table)
 ````
 
@@ -62,12 +63,12 @@ table <- t(table)
 Para plotar o gráfico é necessário definir os valores dos eixos x e y. Tais valores devem estar no formato de um vetor.
 Dispondo da tabela obtida no passo anterior você pode definir suas colunas ou linhas como os valores de x ou y com o seguinte comando:
 
-```{r}
+```r
 x <- t(table[1]) # Para obter a coluna 1 da tabela no formato de um vetor; ou
 x <- table[,1]  
 ````
 
-```{r}
+```r
 x <- table[1,] # Para obter a linha 1 da tabela no formato de um vetor
 ````
 
@@ -77,7 +78,7 @@ x <- table[1,] # Para obter a linha 1 da tabela no formato de um vetor
 
 Dispondo dos vetores x e y basta utilizar o comando:
 
-```{r}
+```r
 plot(x, y, type='l', log='y', xlab="Label X", ylab="Label Y", col="black")
 ````
 
@@ -98,7 +99,7 @@ Outros tipos: http://stat.ethz.ch/R-manual/R-devel/library/graphics/html/plot.ht
 
 ### Adicionar título ao gráfico ###
 
-```{r}
+```r
 title(main = "Title")
 ````
 
@@ -106,18 +107,20 @@ title(main = "Title")
 
 
 Para alterar o intervalo você deve inicialmente adicionar o argumento xaxt = 'n' ou yaxt = 'n' ao comando plot para ocultar o eixo x ou y, respectivamente. Ex:
-```{r}
+
+```r
 plot(x, y, type='l', log='y', xlab="Label X", ylab="Label Y", col="black", xaxt = 'n')
 ````
 
 Feito isso defina o novo intervalo de dados do eixo desejado, ex:
-```{r}
+
+```r
 interval <- 10^(0:log(max(x),10)) # Intervalo de dados exponencial de base 10, que resultará em 0, 10, 100, 1000, ... , até 10^log(max(x),10)
 ````
 
 Dispondo do novo intervalo de dados basta inseri-lo no gráfico com o comando:
 
-```{r}
+```r
 axis(1, at= interval ) # Setar novo intervalo para o eixo x
 ````
 
@@ -126,7 +129,7 @@ axis(1, at= interval ) # Setar novo intervalo para o eixo x
 
 Para adicionar novas linhas ao gráfico basta utilizar o seguinte comando:
 
-```{r}
+```r
 lines(newX, newY, type="l", col="red")
 ````
 
@@ -134,7 +137,7 @@ lines(newX, newY, type="l", col="red")
 
 Para alterar o tamanho da fonte dos eixos ou título basta adicionar os seguintes argumentos no comando plot:
 
-```{r}
+```r
 cex.lab=1.5, cex.main=1.5, cex.axis=1.5
 ````
 
