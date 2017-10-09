@@ -26,5 +26,5 @@
 **Uso correto da vírgula.**
 * Veja três dicas com regras simples para usar a vírgula sem erro.\[[3](http://g1.globo.com/platb/portugues/2012/11/21/veja-tres-dicas-com-regras-simples-para-usar-a-virgula-sem-erro/)\]
 
-**Pronome Relativo Cujo (Explicação detalhada[4](http://www.algosobre.com.br/portugues/pronome-relativo-cujo.html)).**
+**Pronome Relativo Cujo (Explicação detalhada \[[4](http://www.algosobre.com.br/portugues/pronome-relativo-cujo.html)\]).**
 * Não se pode usar artigo (o, a, os, as) depois de cujo. Ele deverá contrair-se com o pronome, ficando: cujo + o = cujo; cujo + a = cuja; cujo + os = cujos; cujo + as = cujas.
