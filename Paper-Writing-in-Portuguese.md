@@ -12,7 +12,7 @@
 **Uso de "Isto" ou "Isso".**
 1. Isto indica um ser que se encontra junto ou perto do emissor. Isso indica um ser que se encontra junto ou perto do receptor:
 
-        **Isto** que eu estou a comer é muito saboroso, mas isso que tens aí não presta.
+* **Isto** que eu estou a comer é muito saboroso, mas isso que tens aí não presta.
 
 2. Isto emprega-se relativamente ao que se vai apresentar como uma novidade, desconhecida do geral das pessoas, ao passo que isso indica coisa já conhecida:
 
