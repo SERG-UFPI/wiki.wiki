@@ -56,7 +56,7 @@
 * [[Using ggplot to Plot Graphics]]
 * [How to configure a VPN - Needed to access ACM DL, IEEE Xplore etc from home](http://www.crc.dcc.ufmg.br/tutoriais/vpn/start) 
 * [[Demo Videos and Screencasts]]
-* [[Using ggplot to Plot Graphics]]
+* [[Users and quotas]]
 
 # Lab Infrastructure
 
