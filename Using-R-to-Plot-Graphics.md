@@ -90,7 +90,7 @@ plot(x, y, type='l', log='y', xlab="Label X", ylab="Label Y", col="black")
 
 Outros tipos: http://stat.ethz.ch/R-manual/R-devel/library/graphics/html/plot.html
 
-# Opcionais (executados após gráfico ser plotado) #
+# Customizando os gráficos
 
 ## Adicionar título ao gráfico
 
