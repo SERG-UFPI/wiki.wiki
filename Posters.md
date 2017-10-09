@@ -2,6 +2,9 @@
 
 **Important:** This page only contains the links (URLs) to the posters. When updating this page, the file with the poster should be uploaded to this [directory](https://github.com/aserg-ufmg/wiki/tree/master/posters).
 
+##2017
+* [Why Modern Open Source Projects Fail, FSE 2017.](https://github.com/aserg-ufmg/wiki/tree/master/posters/Poster-FSE2017-Jailton.pdf)
+
 ## 2016
 * [JAVALI: Uma Ferramenta para Análise de Popularidade de APIs Java, CBSoft Tools.](https://github.com/aserg-ufmg/wiki/tree/master/posters/2016-cbsoft-javali-poster.pdf)
 * [On the Popularity of GitHub Software, CBSoft Tools.](https://github.com/aserg-ufmg/wiki/tree/master/posters/POSTER_ICSME2016_HUDSON.pdf)
