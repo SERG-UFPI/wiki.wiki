@@ -76,9 +76,9 @@ ggplot(dfchart, aes(category, value)) +
   coord_cartesian(ylim=c(0, 20))
 ```
 
-A figura a segir exibe o boxplot gerado:
+A figura a seguir exibe o boxplot gerado:
 
-[[File:ExampleGraph.png|center]]
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/ExampleGraph.png]]
 
 ### 2º Gerando o vioplot ###
 
@@ -103,4 +103,4 @@ proposta (mediana).
 
 A figura a segir exibe o vioplot gerado:
 
-[[File:ExampleGraph2.png|center]]
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/ExampleGraph2.png]]
