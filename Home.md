@@ -41,14 +41,12 @@
 # Research Advice 
 
 * [Recommendations on Paper Writing (by mtov)](https://github.com/aserg-ufmg/wiki/wiki/Recommendations-on-Paper-Writing)
-* [[Research Advice| '''Research Advice (by well-known researchers)''']]
-* [[Presentation Advice|  Presentation Advice]]
-
-* [[Recomendações para Participação em Congressos |  Recomendações para Participação em Congressos]]
-* [[Práticas para Escrita Colaborativa de Papers (usando Git)  | Práticas para Escrita Colaborativa de Papers (usando Git)]]
-* [[Useful sentences | Useful sentences]]
-* [[Recommendations on Portuguese Writing | Paper Writing in Portuguese]]
-* [[Rebuttals]]
+* [Research Advice (by well-known researchers)]()
+* [Presentation Advice](https://github.com/aserg-ufmg/wiki/wiki/Presentation-Advice)
+* [Recomendações para Participação em Congressos](https://github.com/aserg-ufmg/wiki/wiki/Recomenda%C3%A7%C3%B5es-para-Participa%C3%A7%C3%A3o-em-Congressos)
+* [Práticas para Escrita Colaborativa de Papers (usando Git)](https://github.com/aserg-ufmg/wiki/wiki/Pr%C3%A1ticas-para-Escrita-Colaborativa-de-Papers-(usando-Git))
+* [Recommendations on Portuguese Writing](https://github.com/aserg-ufmg/wiki/wiki/Paper-Writing-in-Portuguese)
+* [Rebuttals](https://github.com/aserg-ufmg/wiki/wiki/Rebuttals)
 
 # Software Tools 
 
