@@ -41,7 +41,7 @@
 # Research Advice 
 
 * [Recommendations on Paper Writing (by mtov)](https://github.com/aserg-ufmg/wiki/wiki/Recommendations-on-Paper-Writing)
-* [Research Advice (by well-known researchers)]()
+* [Research Advice (by well-known researchers)](https://github.com/aserg-ufmg/wiki/wiki/Research-Advice-(by-well-known-researchers))
 * [Presentation Advice](https://github.com/aserg-ufmg/wiki/wiki/Presentation-Advice)
 * [Recomendações para Participação em Congressos](https://github.com/aserg-ufmg/wiki/wiki/Recomenda%C3%A7%C3%B5es-para-Participa%C3%A7%C3%A3o-em-Congressos)
 * [Práticas para Escrita Colaborativa de Papers (usando Git)](https://github.com/aserg-ufmg/wiki/wiki/Pr%C3%A1ticas-para-Escrita-Colaborativa-de-Papers-(usando-Git))
