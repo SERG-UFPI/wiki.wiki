@@ -45,6 +45,7 @@
 * [Presentation Advice](https://github.com/aserg-ufmg/wiki/wiki/Presentation-Advice)
 * [Recomendações para Participação em Congressos](https://github.com/aserg-ufmg/wiki/wiki/Recomenda%C3%A7%C3%B5es-para-Participa%C3%A7%C3%A3o-em-Congressos)
 * [Práticas para Escrita Colaborativa de Papers (usando Git)](https://github.com/aserg-ufmg/wiki/wiki/Pr%C3%A1ticas-para-Escrita-Colaborativa-de-Papers-(usando-Git))
+* [[Useful sentences]]
 * [Recommendations on Portuguese Writing](https://github.com/aserg-ufmg/wiki/wiki/Paper-Writing-in-Portuguese)
 * [Rebuttals](https://github.com/aserg-ufmg/wiki/wiki/Rebuttals)
 
