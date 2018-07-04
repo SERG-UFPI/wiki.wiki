@@ -17,7 +17,7 @@
   * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/slides/LucianaSlidesThesis.pptx) 
 
 * Cristiano Maffort. Mining Architectural Violations from Version History, 2014.
-  * [Manuscript] (http://www.dcc.ufmg.br/~mtov/diss/2014_maffort.pdf Manuscript)
+  * [Manuscript] (http://www.dcc.ufmg.br/~mtov/diss/2014_maffort.pdf)
   * [ Slides ]
  
 * Cesar Couto: Predicting Software Defects with Causality Tests, 2013.
