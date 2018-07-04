@@ -9,7 +9,7 @@ Documents submitted by PhD candidates in order to get accepted in the course.
 * [Extração de Exemplos de Uso de APIs](https://github.com/aserg-ufmg/wiki/blob/master/phd_research_plan/Proposta-doutorado-hudson-final.pdf), Hudson Borges (2013).
 * [Extração Automática de Modelos Arquiteturais de Alto Nível](https://github.com/aserg-ufmg/wiki/blob/master/phd_research_plan/Plano_doutorado_v1.0.pdf), Guilherme Avelino (2013).
 * [Linguagem de Domínio Específico para Reestruturação Arquitetural de Sistemas](https://github.com/aserg-ufmg/wiki/blob/master/phd_research_plan/PlanoCurso_doutorado_LeonardoHumberto.pdf), Leonardo Humberto Silva (2013).
-* [Recuperação da Arquitetura Dinâmica de Sistemas de Software][https://github.com/aserg-ufmg/wiki/blob/master/phd_research_plan/Planocurso_henrique.pdf), Henrique Rocha (2011).
+* [Recuperação da Arquitetura Dinâmica de Sistemas de Software](https://github.com/aserg-ufmg/wiki/blob/master/phd_research_plan/Planocurso_henrique.pdf), Henrique Rocha (2011).
 * [Técnicas para Compreensão de Rastros de Execução Complexos de Sistemas Orientados a Objetos](https://github.com/aserg-ufmg/wiki/blob/master/phd_research_plan/PlanoDeTrabalhoLuciana.pdf), Luciana Lourdes (2010).
 * [Contribuições de ferramentas de análise estática para a qualidade de software](https://github.com/aserg-ufmg/wiki/blob/master/phd_research_plan/PlanoCurso-Paloma2010.pdf), Paloma Oliveira (2010).
 * [Raciocínio Modular em Ambientes de Desenvolvimento de Sistemas Orientados por Aspectos](https://github.com/aserg-ufmg/wiki/blob/master/phd_research_plan/ApplicationPHDCesar.pdf), César Couto (2009).
