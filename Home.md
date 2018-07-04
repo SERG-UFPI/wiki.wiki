@@ -58,8 +58,9 @@
 
 # Lab Infrastructure
 
-* [[Hardware|Hardware]]  
+* [[Servers|Servers]]
+* [[Desktops|Desktop]]
+* [[Other Hardware|OtherHardware]]  
 * [[Network|Network Info and Config]]  
 * [[Backup|Backup]]  
 * [[Software|Software Licenses]]  
-
