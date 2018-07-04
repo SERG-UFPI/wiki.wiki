@@ -13,7 +13,7 @@
 
 * [[Doctoral Theses|PhD Theses]]
 * [[Master Dissertations|Master Dissertations]]
-* [[Proposals|PhD Thesis Proposals]]
+* [[PhD Thesis Proposals|PhD Thesis Proposals]]
 * [[Dissertation Proposals|Dissertation Proposals]]
 * [[Sandwich PhD Projects|Sandwich PhD Projects]]
 * [[PhD Research Plan|PhD Research Plan ("Plano de Curso  - Seleção Doutorado")]]
