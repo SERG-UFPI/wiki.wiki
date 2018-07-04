@@ -2,7 +2,7 @@
 
 Documents submitted by PhD candidates in order to get accepted in the course.
 
-*[Breaking Changes Semânticas](https://github.com/aserg-ufmg/wiki/blob/master/phd_research_plan/PlanoCurso_Doutorado_AlineBrito.pdf), Aline Norberta de Brito (2018).
+* [Breaking Changes Semânticas](https://github.com/aserg-ufmg/wiki/blob/master/phd_research_plan/PlanoCurso_Doutorado_AlineBrito.pdf), Aline Norberta de Brito (2018).
 *[[https://github.com/aserg-ufmg/wiki/blob/master/phd_research_plan/PlanoDoutoradoGleison.PDF | Recomendação de Mensagens de Depreciação para APIs Obsoletas]], Gleison Brito Batista (2016).
 *[[https://github.com/aserg-ufmg/wiki/blob/master/phd_research_plan/Proposta-doutorado-joao-montandon.pdf | Recomendação de Exemplos de Uso de APIs com base no Conhecimento de Multidão]], João Eduardo Montandon (2016).
 *[[https://github.com/aserg-ufmg/wiki/blob/master/phd_research_plan/Proposta-doutorado-danilo-silva.pdf | Recomendação de Refatorações para Remodularização de Sistemas]], Danilo Ferreira e Silva (2014).
