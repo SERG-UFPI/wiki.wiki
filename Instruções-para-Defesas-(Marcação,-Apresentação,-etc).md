@@ -43,10 +43,10 @@
 * Se possível, usar um laptop próprio, em vez do micro que fica na sala 2077 (nunca se pode confiar nesses computadores de uso comum)
 * Se usar laptop, não esquecer do carregador de bateria (e adaptador VGA, etc)
 * Se tiver membro via skype:
-** Mandar os slides para os membros da banca (antes da defesa). Assim, em caso de problema na câmara, eles podem acompanhar os slides.
-** Usar dois laptops
-** Laptop #1: para projetar os slides
-** Laptop #2: para o skype, ligado ao cabo de rede (com fio) da sala 2077; ligar câmara e posicionar o laptop no centro da sala, com câmara voltada para a tela de projeção dos slides.
+  * Mandar os slides para os membros da banca (antes da defesa). Assim, em caso de problema na câmara, eles podem acompanhar os slides.
+  * Usar dois laptops
+  * Laptop #1: para projetar os slides
+  * Laptop #2: para o skype, ligado ao cabo de rede (com fio) da sala 2077; ligar câmara e posicionar o laptop no centro da sala, com câmara voltada para a tela de projeção dos slides.
 * Trazer impresso o texto da tese ou dissertação para a defesa.
 * Usar um  controle remoto para passar slides no Powerpoint (se não tiver, pode pegar emprestado com  Marco Túlio).
 * Normalmente, existe uma garrafa com água no canto da sala (a copeira do depto coloca lá, antes da defesa). Fique à vontade para pedir licença e tomar um pouco de água, se achar necessário.
