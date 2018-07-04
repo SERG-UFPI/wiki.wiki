@@ -1,4 +1,4 @@
-## # Research Plan ("Plano de Curso")
+## Research Plan ("Plano de Curso")
 
 Documents submitted by PhD candidates in order to get accepted in the course.
 
