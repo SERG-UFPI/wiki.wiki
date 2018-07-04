@@ -1,4 +1,4 @@
-==Master Dissertations==
+# Master Dissertations
 
 * Tamara Mendes: Identificação de Funções Utilitárias em Java e JavaScript, 2016.
 ** [[media:Dissertacao-tamara-mendes.pdf | Manuscript]]
