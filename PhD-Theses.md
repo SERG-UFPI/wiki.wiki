@@ -1,8 +1,8 @@
 ==Doctoral Theses==
 
 * Guilherme Avelino: Identifying Key Developers in Software Projects using Code Authorship Metrics, 2018.
-* [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/Tese.pdf ) 
-* [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/slides/Thesis_presentation_guilherme.pdf )
+  * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/Tese.pdf ) 
+  * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/slides/Thesis_presentation_guilherme.pdf )
 
 * Henrique Rocha: Recommending Similar Bugs to Software Maintainers, 2016.
 * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/Tese_henrique_rocha_final.pdf‎ ) 
