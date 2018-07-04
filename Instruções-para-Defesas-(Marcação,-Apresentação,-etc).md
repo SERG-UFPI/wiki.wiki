@@ -1,4 +1,4 @@
-=Marcação da defesa=
+## Marcação da defesa
 
 * Via sistema da pós: www.dcc.ufmg.br/pos
 * Informar Título do trabalho e orientador
@@ -9,7 +9,7 @@
 * Nos campos resumo, se preocupar principalmente como o "Resumo para Cartaz" (no máximo 1000 caracteres). Os outros tipos de resumo são menos importantes (eles podem ser idênticos ao "Resumo para Cartaz")
 * Anexar um pdf, mesmo que provisório (esse pdf pode ser o pdf corrente, no momento da marcação, mesmo que incompleto e não revisado completamente ainda). Ele não é o documento que vai ser enviado depois para a banca.
 
-=Envio do texto para banca=
+## Envio do texto para banca
 
 * Via e-mail, com o pdf anexo, usando o template abaixo. Não precisa enviar cópia em papel (se o membro quiser, ele imprime na universidade dele).
 
@@ -36,7 +36,7 @@
  [nome]
  DCC/UFMG
 
-=Momento da Defesa=
+## Momento da Defesa
 
 * Chegar 20 a 30 minutos mais cedo para instalar e testar tudo (micro, projetor etc).
 * Se sala 2077 fechada, pedir para abrir na sala 2017 (perto dos labs do 2o andar).
@@ -54,14 +54,14 @@
 * Ao responder as  perguntas da banca,  procurar -- na medida do possível -- mais concordar do que discordar. Se o pedido ou comentário do avaliador for fácil de ser atendido, falar que concorda, que é uma boa ideia e que pretende fazer e pronto. 
 *Humildade sempre!
 
-=Após Defesa=
+## Após Defesa
 
 * Atualizar Lattes
 * Procurar Linda (na secretaria) para obter informações sobre: ficha catalográfica, "nada consta" da biblioteca, folha de aprovação, cópias impressas e encadernadas, etc
 * Solicitar diploma, na Secretaria do Curso
 * Devolver chave do laboratório (quando não mais precisar dela)
 
-=Documento Final=
+## Documento Final
 
 * Procurar atender ao máximo de recomendações da banca, principalmente as coisas mais fáceis de serem feitas e as questões menores de texto. Algumas coisas mais complicadas e demoradas, discutir a viabilidade com o Marco Túlio.
 * Mandar pdf final para Marco Túlio (para colocar na página do aserg na web), exceto para propostas de tese.
