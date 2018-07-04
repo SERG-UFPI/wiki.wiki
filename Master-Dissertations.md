@@ -1,8 +1,8 @@
 # Master Dissertations
 
 * Tamara Mendes: Identificação de Funções Utilitárias em Java e JavaScript, 2016.
-**[Manuscript]( wiki/phd_master_documents/manuscript/Dissertacao-tamara-mendes.pdf )
-**[Slides]( wiki/phd_master_documents/manuscript/Dissertacao-tamara-mendes.pdf )
+** [Manuscript]( wiki/phd_master_documents/manuscript/Dissertacao-tamara-mendes.pdf )
+** [Slides]( wiki/phd_master_documents/manuscript/Dissertacao-tamara-mendes.pdf )
 
 * Gleison Brito: On the Use of Replacement Messages in API Deprecation: An Empirical Study, 2016.
 ** [[media:DissetacaoGleisonBrito.pdf  | Manuscript]]
