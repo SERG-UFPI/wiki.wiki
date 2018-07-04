@@ -43,4 +43,4 @@
 
 * Rógel Garcia de Oliveira: An Object-Business Process Mapping Framework, 2013
   * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_master_documents/manuscript/Dissertacao_mestrado_rogel.pdf ) 
-  * [Slides]( - )
+  * [Slides]( )
