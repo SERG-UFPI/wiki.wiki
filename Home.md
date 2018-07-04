@@ -14,7 +14,7 @@
 * [[Doctoral Theses|PhD Theses]]
 * [[Master Dissertations|Master Dissertations]]
 * [[PhD Thesis Proposals|PhD Thesis Proposals]]
-* [[Dissertation Proposals|Dissertation Proposals]]
+* [Dissertation Proposals|MSc-Proposals]]
 * [[Sandwich PhD Projects|Sandwich PhD Projects]]
 * [[PhD Research Plan|PhD Research Plan ("Plano de Curso  - Seleção Doutorado")]]
 * [[Defense Instructions | Instruções para Defesas (Marcação, Apresentação, etc)]]
