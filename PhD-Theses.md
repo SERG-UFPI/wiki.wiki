@@ -25,9 +25,9 @@
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/slides/maffort_presentation.ppt)
  
 * Cesar Couto: Predicting Software Defects with Causality Tests, 2013.
-  * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/CesarThesis.pdf‎ ) 
+  * [Manuscript](https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/CesarThesis.pdf) 
   * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/slides/CesarSlidesThesis.pdf) 
 
 * Ricardo Terra: A Recommendation System for Repairing Software Architecture Erosion, 2013.
-  * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/PhDThesisTerra.pdf‎ ) 
+  * [Manuscript](https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/PhDThesisTerra.pdf) 
   * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/slides/PhDThesisTerraPresentation.pdf) 
