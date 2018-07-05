@@ -1,11 +1,11 @@
 # Doctoral Theses
 
 * Guilherme Avelino: Identifying Key Developers in Software Projects using Code Authorship Metrics, 2018.
-  * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/Tese.pdf ) 
-  * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/slides/Thesis_presentation_guilherme.pdf )
+  * [Manuscript](https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/Tese.pdf) 
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/slides/Thesis_presentation_guilherme.pdf)
 
 * Leonardo Silva: Identifying Classes in Legacy JavaScript Code, 2017.
-  * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/2017-leonardo-silva.pdf ) 
+  * [Manuscript](https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/2017-leonardo-silva.pdf) 
   * [Slides]
 
 * Henrique Rocha: Recommending Similar Bugs to Software Maintainers, 2016.
@@ -13,7 +13,7 @@
   * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/slides/Thesis_presentation_henrique.pptx) 
 
 * Paloma Oliveira: Extracting Relative Thresholds for Source Code Metrics, 2015.
-  * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/ThesisPaloma2015_Final.pdf‎ ) 
+  * [Manuscript](https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/ThesisPaloma2015_Final.pdf) 
   * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/slides/PalomaSlidesThesis.pdf) 
 
 * Luciana Lourdes: Co-Change Clustering, 2015.
