@@ -17,7 +17,7 @@
   * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/slides/PalomaSlidesThesis.pdf) 
 
 * Luciana Lourdes: Co-Change Clustering, 2015.
-  * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/LucianaThesis.pdf‎ ) 
+  * [Manuscript](https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/LucianaThesis.pdf) 
   * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/slides/LucianaSlidesThesis.pptx) 
 
 * Cristiano Maffort. Mining Architectural Violations from Version History, 2014.
