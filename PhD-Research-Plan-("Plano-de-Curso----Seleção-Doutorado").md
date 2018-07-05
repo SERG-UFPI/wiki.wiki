@@ -13,4 +13,4 @@ Documents submitted by PhD candidates in order to get accepted in the course.
 * [Técnicas para Compreensão de Rastros de Execução Complexos de Sistemas Orientados a Objetos](https://github.com/aserg-ufmg/wiki/blob/master/phd_research_plan/PlanoDeTrabalhoLuciana.pdf), Luciana Lourdes (2010).
 * [Contribuições de ferramentas de análise estática para a qualidade de software](https://github.com/aserg-ufmg/wiki/blob/master/phd_research_plan/PlanoCurso-Paloma2010.pdf), Paloma Oliveira (2010).
 * [Raciocínio Modular em Ambientes de Desenvolvimento de Sistemas Orientados por Aspectos](https://github.com/aserg-ufmg/wiki/blob/master/phd_research_plan/ApplicationPHDCesar.pdf), César Couto (2009).
-* [Detecção de Erosão Arquitetural](https://github.com/aserg-ufmg/wiki/blob/master/phd_research_plan/planocurso_terra.pdf), Ricardo Terra (2009).
+* [Detecção de Erosão Arquitetural](https://github.com/aserg-ufmg/wiki/blob/master/phd_research_plan/Planocurso_terra.pdf), Ricardo Terra (2009).
