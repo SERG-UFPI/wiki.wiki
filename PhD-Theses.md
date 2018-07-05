@@ -4,7 +4,7 @@
   * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/Tese.pdf ) 
   * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/slides/Thesis_presentation_guilherme.pdf )
 
-* Leonardo Silva: Identidying Classes in Legacy JavaScript Code, 2017.
+* Leonardo Silva: Identifying Classes in Legacy JavaScript Code, 2017.
   * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/2017-leonardo-silva.pdf ) 
   * [Slides]
 
