@@ -9,7 +9,7 @@
   * [Slides]
 
 * Henrique Rocha: Recommending Similar Bugs to Software Maintainers, 2016.
-  * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/Tese_henrique_rocha_final.pdf‎ ) 
+  * [Manuscript](https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/Tese_henrique_rocha_final.pdf) 
   * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/slides/Thesis_presentation_henrique.pptx) 
 
 * Paloma Oliveira: Extracting Relative Thresholds for Source Code Metrics, 2015.
