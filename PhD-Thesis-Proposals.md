@@ -24,11 +24,11 @@ This is the document PhD students must defend in the third year of their course.
 
 * Luciana Lourdes Silva. Assessing Modularity using Co-Change Clusters, 2014.
   * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/ThesisProposalLuciana.pdf)
-  * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/SlidesThesisProposalLuciana.pdf‎)
+  * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/SlidesThesisProposalLuciana.pdf)
 
 * Henrique Rocha. Recommending Similar Bugs in Open-Source Systems, 2014.
   * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/Proposta_henrique.pdf)
-  * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/Proposta_henrique_presentation.pdf‎)
+  * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/Proposta_henrique_presentation.pdf)
 
 * Paloma Oliveira. Extração de Valores de Referência Relativos, 2013.
   * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/ThesisProposalPaloma.pdf)
