@@ -39,9 +39,9 @@ This is the document PhD students must defend in the third year of their course.
   * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/SlidesThesisProposalMaffort.pdf‎)
 
 * César Couto: On the Causal Relationships between Software Defects and Source Code Metrics, 2012.
-  * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/ThesisProposalCesar.pdf‎)
-  * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/SlidesThesisProposalCesar.pdf‎)
+  * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/ThesisProposalCesar.pdf)
+  * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/SlidesThesisProposalCesar.pdf)
 
 * Ricardo Terra. A Recommendation System for Repairing Software Architecture Erosion, 2012.
-  * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/ThesisProposalTerra.pdf‎)
-  * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/SlidesThesisProposalTerra.pdf‎)
+  * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/ThesisProposalTerra.pdf)
+  * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/SlidesThesisProposalTerra.pdf)
