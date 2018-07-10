@@ -32,7 +32,7 @@ This is the document PhD students must defend in the third year of their course.
 
 * Paloma Oliveira. Extração de Valores de Referência Relativos, 2013.
   * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/ThesisProposalPaloma.pdf)
-  * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/ApresentaçãoPaloma2013.pptx‎)
+  * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/ApresentaçãoPaloma2013.pptx)
 
 * Cristiano Maffort. ArchLint: Uma Abordagem leve para verificação de conformidade arquitetural baseada em uma combinação de técnicas de análise estática e histórica de código fonte, 2012.
   * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/ThesisProposalMaffort.pdf)
