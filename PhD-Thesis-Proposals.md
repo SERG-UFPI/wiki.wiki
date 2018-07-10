@@ -20,7 +20,7 @@ This is the document PhD students must defend in the third year of their course.
 
 * Leonardo Humberto G. Silva. Identifying Classes In Legacy JavaScript Code, 2016.
   * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/ThesisProject-LeonardoSilva-April2016-UFMG.pdf)
-  * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/IdentifyingJSClasses-ThesisProposal-Slides.pdf‎)
+  * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/IdentifyingJSClasses-ThesisProposal-Slides.pdf‎ )
 
 * Luciana Lourdes Silva. Assessing Modularity using Co-Change Clusters, 2014.
   * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/ThesisProposalLuciana.pdf‎)
