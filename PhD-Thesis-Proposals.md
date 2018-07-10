@@ -23,7 +23,7 @@ This is the document PhD students must defend in the third year of their course.
   * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/IdentifyingJSClasses-ThesisProposal-Slides.pdf)
 
 * Luciana Lourdes Silva. Assessing Modularity using Co-Change Clusters, 2014.
-  * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/ThesisProposalLuciana.pdf‎)
+  * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/ThesisProposalLuciana.pdf)
   * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/SlidesThesisProposalLuciana.pdf‎)
 
 * Henrique Rocha. Recommending Similar Bugs in Open-Source Systems, 2014.
@@ -31,12 +31,12 @@ This is the document PhD students must defend in the third year of their course.
   * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/Proposta_henrique_presentation.pdf‎)
 
 * Paloma Oliveira. Extração de Valores de Referência Relativos, 2013.
-  * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/ThesisProposalPaloma.pdf‎)
+  * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/ThesisProposalPaloma.pdf)
   * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/ApresentaçãoPaloma2013.pptx‎)
 
 * Cristiano Maffort. ArchLint: Uma Abordagem leve para verificação de conformidade arquitetural baseada em uma combinação de técnicas de análise estática e histórica de código fonte, 2012.
-  * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/ThesisProposalMaffort.pdf‎)
-  * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/SlidesThesisProposalMaffort.pdf‎)
+  * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/ThesisProposalMaffort.pdf)
+  * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/SlidesThesisProposalMaffort.pdf)
 
 * César Couto: On the Causal Relationships between Software Defects and Source Code Metrics, 2012.
   * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/ThesisProposalCesar.pdf)
