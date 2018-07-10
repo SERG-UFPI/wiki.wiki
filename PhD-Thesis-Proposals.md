@@ -2,6 +2,10 @@
 
 This is the document PhD students must defend in the third year of their course.
 
+* Jailton Coelho. Assessing and Mitigating the Risks of Open Source Software, 2017.
+  * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/ThesisProposal-Jailton.pdf)
+  * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/ThesisProposal-Slides-Jailton.pdf)
+
 * Danilo Ferreira e Silva. Detecting Refactorings from Version Histories: Tools and Applications, 2017.
   * [Manuscript]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/manuscript/ThesisProposal-DaniloSilva.pdf)
   * [Slides]( https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_proposals/slides/ThesisProposalSlides-DaniloSilva.pdf)
