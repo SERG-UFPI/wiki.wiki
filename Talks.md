@@ -51,11 +51,11 @@
 
 
 ## 2012
-* [DCLfix: A Recommendation System for Repairing Architectural Violations](), [Tool Demonstration](), CBSoft Tools.
-* [APIMiner: Uma Plataforma para Recomendação de Exemplos de Uso de APIs](), CBSoft Tools.
-* [Recommending Refactorings to Reverse Software Architecture Erosion](), CSMR.
-* [Uncovering Causal Relationships between Software Metrics and Bugs](), CSMR.
-* [BugMaps: A Tool for the Visual Exploration and Analysis of Bugs](), CSMR Tools.
+* [DCLfix: A Recommendation System for Repairing Architectural Violations](https://github.com/aserg-ufmg/wiki/tree/master/talks/conferences/2012/Cbsoft2012oralpresentation.pdf), [Tool Demonstration](https://github.com/aserg-ufmg/wiki/tree/master/talks/conferences/2012/Cbsoft2012toolpresentation.pdf), CBSoft Tools.
+* [APIMiner: Uma Plataforma para Recomendação de Exemplos de Uso de APIs](https://github.com/aserg-ufmg/wiki/tree/master/talks/conferences/2012/2012CbsoftToolsApiMiner.pdf), CBSoft Tools.
+* [Recommending Refactorings to Reverse Software Architecture Erosion](https://github.com/aserg-ufmg/wiki/tree/master/talks/conferences/2012/Csmr2012erapresentation.pdf), CSMR.
+* [Uncovering Causal Relationships between Software Metrics and Bugs](https://github.com/aserg-ufmg/wiki/tree/master/talks/conferences/2012/Csmr2012presentation.pdf), CSMR.
+* [BugMaps: A Tool for the Visual Exploration and Analysis of Bugs](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2012/Csmr2012toolspresentation.pdf), CSMR Tools.
 
 
 # Talks about Research ASERG
