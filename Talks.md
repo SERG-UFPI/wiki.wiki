@@ -2,27 +2,27 @@
 
 ## 2015
 
-* [Does JavaScript Software Embrace Classes?](), SANER.
+* [Does JavaScript Software Embrace Classes?](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2015/2015_saner_slides.pdf), SANER.
 
 ## 2014
 
-* [Does Feature Scattering Follow Power-Law Distributions? An Investigation of Five Pre-Processor-Based Systems](), FOSD.
+* [Does Feature Scattering Follow Power-Law Distributions? An Investigation of Five Pre-Processor-Based Systems](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2014/FOSD14Presentation2.pptx), FOSD.
 
-* [JExtract: An Eclipse Plug-in for Recommending Automated Extract Method Refactorings](), CBSoft Tools.
+* [JExtract: An Eclipse Plug-in for Recommending Automated Extract Method Refactorings](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2014/2014-cbsoft-jextract-slides.pdf), CBSoft Tools.
 
-* [NextBug: A Tool for Recommending Similar Bugs in Open-Source Systems](), CBSoft Tools.
+* [NextBug: A Tool for Recommending Similar Bugs in Open-Source Systems](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2014/NextBug_-_Cbsoft_2014_presentation.pdf), CBSoft Tools.
 
-* [ModularityCheck: A Tool for Assessing Modularity using Co-Change Clusters](), CBSoft Tools.
+* [ModularityCheck: A Tool for Assessing Modularity using Co-Change Clusters](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2014/Modularity_check.pptx), CBSoft Tools.
 
-* [Object–Business Process Mapping Frameworks: Abstractions, Architecture, and Implementation](), EDOC.
+* [Object–Business Process Mapping Frameworks: Abstractions, Architecture, and Implementation](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2014/2014_edoc_nextflow.pptx), EDOC.
 
-* [Recommending Automated Extract Method Refactorings](), ICPC.
+* [Recommending Automated Extract Method Refactorings](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2014/ICPC-2014-Danilo.pdf), ICPC.
 
-* [Assessing Modularity using Co-Change Clusters](), Modularity.
+* [Assessing Modularity using Co-Change Clusters](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2014/Modularity_2014.pdf), Modularity.
 
-* [Remodularization Analysis Using Semantic Clustering](), CSMR-WCRE Software Evolution Week.
+* [Remodularization Analysis Using Semantic Clustering](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2014/ApresentacaoCSMRWCRE-gustavo.pdf), CSMR-WCRE Software Evolution Week.
 
-* [Extracting Relative Thresholds for Source Code Metrics](), CSMR-WCRE Software Evolution Week.
+* [Extracting Relative Thresholds for Source Code Metrics](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2014/CSMR_WCRE_02072014.pdf), CSMR-WCRE Software Evolution Week.
 
 
 ## 2013
@@ -41,7 +41,7 @@
 
 * [APIMiner 2.0: Recomendação de Exemplos de Uso de APIs usando Regras de Associação](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2013/Apiminer2-cbsoft-presentation.pdf), CBSoft Tools.
 
-* [BugMaps-Granger: A Tool for Causality Analysis between Source Code Metrics and Bugs](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2013/CesarCbsoft2013tools.pdf‎), CBSoft Tools.
+* [BugMaps-Granger: A Tool for Causality Analysis between Source Code Metrics and Bugs](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2013/CesarCbsoft2013tools.pdf), CBSoft Tools.
 
 * [NextFlow: Um Framework para Mapeamento de Processos de Negócio e Objetos](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2013/Nextflow-cbsoft2013-presentation.pdf), CBSoft Tools.
 
