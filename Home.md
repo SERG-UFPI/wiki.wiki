@@ -1,12 +1,12 @@
 # Events and Tasks 
 
 * [Weekly Achievements Report](https://github.com/aserg-ufmg/wiki/wiki/Weekly-Achievements-Report)
-* Seminars|Friday Seminars
+* [[Seminars|Friday Seminars]]
 
 # Publications and Talks
 
 * [Publications](http://aserg.labsoft.dcc.ufmg.br/pubs)
-* Talks
+* [[Talks|Talks]]
 * [Posters](https://github.com/aserg-ufmg/wiki/wiki/Posters)
 
 # PhD and Master Documents 
