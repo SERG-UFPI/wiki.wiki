@@ -27,27 +27,27 @@
 
 ## 2013
 
-* [Recommending Move Method Refactorings using Dependency Sets](), WCRE.
+* [Recommending Move Method Refactorings using Dependency Sets](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2013/2013_wcre_jmove.pdf), WCRE.
 
-* [Heuristics for Discovering Architectural Violations](), WCRE.
+* [Heuristics for Discovering Architectural Violations](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2013/2013_wcre_archlint.pdf), WCRE.
 
-* [Documenting APIs with Examples: Lessons Learned with the APIMiner Platform](), WCRE.
+* [Documenting APIs with Examples: Lessons Learned with the APIMiner Platform](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2013/2013_wcre_apiminer.pdf), WCRE.
 
-* [Measuring the Structural Similarity between Source Code Entities](), SEKE.
+* [Measuring the Structural Similarity between Source Code Entities](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2013/2013_seke_presentation.pdf), SEKE.
 
-* [Metrics-based Detection of Similar Software](), SEKE.
+* [Metrics-based Detection of Similar Software](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2013/PalomaSEKE2013_Slides_FINAL.pdf), SEKE.
 
-* [Mining Architectural Patterns Using Association Rules](), SEKE.
+* [Mining Architectural Patterns Using Association Rules](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2013/Maffort_SEKE_2013_presentation.pdf), SEKE.
 
-* [APIMiner 2.0: Recomendação de Exemplos de Uso de APIs usando Regras de Associação](), CBSoft Tools.
+* [APIMiner 2.0: Recomendação de Exemplos de Uso de APIs usando Regras de Associação](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2013/Apiminer2-cbsoft-presentation.pdf), CBSoft Tools.
 
-* [BugMaps-Granger: A Tool for Causality Analysis between Source Code Metrics and Bugs](), CBSoft Tools.
+* [BugMaps-Granger: A Tool for Causality Analysis between Source Code Metrics and Bugs](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2013/CesarCbsoft2013tools.pdf‎), CBSoft Tools.
 
-* [NextFlow: Um Framework para Mapeamento de Processos de Negócio e Objetos](), CBSoft Tools.
+* [NextFlow: Um Framework para Mapeamento de Processos de Negócio e Objetos](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2013/Nextflow-cbsoft2013-presentation.pdf), CBSoft Tools.
 
-* [JMove: Seus Métodos Em Classes Apropriadas](), CBSoft Tools.
+* [JMove: Seus Métodos Em Classes Apropriadas](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2013/Vitor_apresentacao_cbsoft.pdf), CBSoft Tools.
 
-* [ArchLint: Uma Ferramenta para Detecção de Violações Arquiteturais usando Histórico de Versões](), CBSoft Tools.
+* [ArchLint: Uma Ferramenta para Detecção de Violações Arquiteturais usando Histórico de Versões](https://github.com/aserg-ufmg/wiki/blob/master/talks/conferences/2013/Maffort_cbsoft_2013_presentation.pdf), CBSoft Tools.
 
 
 ## 2012
