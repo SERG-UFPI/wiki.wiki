@@ -62,17 +62,17 @@
 
 ## 2014
 
-* [ASERG Research Lines with Ricardo Terra](), Alex Orso's research group, GeorgiaTech.
+* [ASERG Research Lines with Ricardo Terra](https://github.com/aserg-ufmg/wiki/blob/master/talks/aserg/2014/2014_georgiatech_talk.pdf), Alex Orso's research group, GeorgiaTech.
 
-* [Modularidade 2.0: Modularização usando Dependências Semânticas e Evolutivas](), Palestra UFRGS.
+* [Modularidade 2.0: Modularização usando Dependências Semânticas e Evolutivas](https://github.com/aserg-ufmg/wiki/blob/master/talks/aserg/2014/2014_ufrgs.pdf), Palestra UFRGS.
 
-* [Arquitetura e Qualidade de Software](), Escola de Verão, DCC-UFMG.
+* [Arquitetura e Qualidade de Software](https://github.com/aserg-ufmg/wiki/blob/master/talks/aserg/2014/2014_escola_computacao.pdf), Escola de Verão, DCC-UFMG.
 
 
 ## 2012
 
-* [Ongoing Research Projects at ASERG](), DCC, UFMG, BR, Talk at DCC/UFLA.
+* [Ongoing Research Projects at ASERG](https://dl.dropbox.com/u/6578150/talks/2012_ufla.pdf), DCC, UFMG, BR, Talk at DCC/UFLA.
 
-* [Project Pequi - Ongoing Research on Bug Prediction](), Seminar at RMoD Team, Inria Lille.
+* [Project Pequi - Ongoing Research on Bug Prediction](https://github.com/aserg-ufmg/wiki/blob/master/talks/aserg/2012/2012_inria_bug_prediction.pdf), Seminar at RMoD Team, Inria Lille.
 
-* [Conformação e Recuperação de Arquiteturas de Software](), I Escola de Verão do DCC/UFMG.
+* [Conformação e Recuperação de Arquiteturas de Software](https://github.com/aserg-ufmg/wiki/blob/master/talks/aserg/2012/2012_ufmg_escola_verao.pdf), I Escola de Verão do DCC/UFMG.
