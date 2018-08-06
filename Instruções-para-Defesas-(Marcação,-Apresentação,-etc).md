@@ -1,9 +1,9 @@
 ## Marcação da defesa
 
-* Via sistema da pós: www.dcc.ufmg.br/pos
-* Informar Título do trabalho e orientador
+* Via sistema CIPÓ: https://cipo.dcc.ufmg.br/login
+* Informar título do trabalho e orientador
 * Informar data da defesa e horário (isso pode ser modificado posteriormente)
-* Informar o seguinte local: sala 2077
+* Informar o seguinte local: sala 6321
 * Informar dados completos de cada membro da banca.
 * Ordem de cadastro dos membros da banca: orientador; co-orientador; membros externos e membros internos
 * Nos campos resumo, se preocupar principalmente como o "Resumo para Cartaz" (no máximo 1000 caracteres). Os outros tipos de resumo são menos importantes (eles podem ser idênticos ao "Resumo para Cartaz")
@@ -38,15 +38,14 @@
 
 ## Momento da Defesa
 
-* Chegar 20 a 30 minutos mais cedo para instalar e testar tudo (micro, projetor etc).
-* Se sala 2077 fechada, pedir para abrir na sala 2017 (perto dos labs do 2o andar).
-* Se possível, usar um laptop próprio, em vez do micro que fica na sala 2077 (nunca se pode confiar nesses computadores de uso comum)
+* Chegar 20 a 30 minutos mais cedo para instalar e testar tudo (micro, projetor etc). O Marco tem a chave da sala 6321, caso precise.
+* Se possível, usar um laptop próprio, em vez do micro que fica na sala 6321 (nunca se pode confiar nesses computadores de uso comum)
 * Se usar laptop, não esquecer do carregador de bateria (e adaptador VGA, etc)
 * Se tiver membro via skype:
   * Mandar os slides para os membros da banca (antes da defesa). Assim, em caso de problema na câmara, eles podem acompanhar os slides.
-  * Usar dois laptops
-  * Laptop #1: para projetar os slides
-  * Laptop #2: para o skype, ligado ao cabo de rede (com fio) da sala 2077; ligar câmara e posicionar o laptop no centro da sala, com câmara voltada para a tela de projeção dos slides.
+  * Usar um laptop:
+    * Durante a apresentação desligue a câmera e compartilhe a tela com os membros.
+    * Após a apresentação encerre o compartilhamento de tela  e ligue a câmera. Tenha atenção para sempre estar na área de visualização da câmera durante a conversa com os membros.
 * Trazer impresso o texto da tese ou dissertação para a defesa.
 * Usar um  controle remoto para passar slides no Powerpoint (se não tiver, pode pegar emprestado com  Marco Túlio).
 * Normalmente, existe uma garrafa com água no canto da sala (a copeira do depto coloca lá, antes da defesa). Fique à vontade para pedir licença e tomar um pouco de água, se achar necessário.
