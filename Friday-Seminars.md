@@ -1,3 +1,54 @@
+## 2012/1st Semester (11 seminars)
+
+* 22/Jun - [http://dl.acm.org/citation.cfm?id=1167507 Undertanding the Shape of Java Software], by Baxter, Tempero, Noble et al, OOPSLA 2006.
+  * Presenter: Paloma
+  * [[Media:Paloma18052012.pdf | Slides]]
+
+* 05/Jun - SBQS Presentations (3a feira - sala 2029)
+  * Presenters:  Maffort, Paloma
+  * Slides: [[Media:PalomaSBQS2012Final.pdf | Paloma]], [[Media:20120605-Maffort.pdf | Maffort]]
+
+* 01/Jun - [[Media:WhereShouldBugsBeFixed_final_cute.pdf | Where Should the Bugs be Fixed? - More Accurate Information Retrieval-Based Bug Localization Based on Bug Reports]]. Jian Zhou, Hongyu Zhang, and David Lo, ICSE 2012.
+  * Presenter: Henrique
+  * [[Media:WhereShouldBugsBeFixed_slides.pdf | Slides ]]
+
+* 04/May - Visit of [http://ctp.di.fct.unl.pt/~ja/ Prof. Joao Araujo] (Universidade Nova de Lisboa) 
+  * Presenters: Maffort, Paloma, and Rogel
+  * Slides [[Media:apresentacao_20120504_maffort.pdf | Maffort]]
+  * Slides [[Media:Paloma04052012.pdf | Paloma]]  
+  * Slides [[Media:apresentacao_20120504_rogel_nextflow.pdf | Rógel]]
+
+* 27/Abr - [http://dl.acm.org/citation.cfm?id=1630266 Discovery of architectural layers and measurement of layering violations in source code], by Santonu Sarkar et al., The Journal of Systems and Software, 2009.
+  * Presenter: Cristiano
+  * [[Media:apresentacao_20120427_Maffort.pdf | Slides]]
+
+* 13/Abr - [http://doi.ieeecomputersociety.org/10.1109/TSE.2011.103 A systematic review of fault prediction performance in software engineering], by Tracy Hall et al., IEEE TSE 2011
+  * Presenter: César
+  * [[Media:Cesar_Seminario2.pdf | Slides]]
+
+* 30/Mar - Recommendation systems for API usage: an overview 
+  * Place: room 2014 (exceptionally)
+  * Presenter: João Eduardo
+  * [[Media:Apersentacao_20120330_Joao_rsse.pdf | Slides]]
+
+* 23/Mar - Business process modeling languages and tools: an overview; BugMaps: A Tool for the Visual Exploration and Analysis of Bugs
+  * Presenter: Rógel e César
+  * [[Media:Apresentacao_23032012_Cesar_BugMaps.pdf |Slides César]]
+  * [[Media:Apresentacao_20120323_Rogel.pdf | Slides Rógel]]
+
+* 16/Mar - CSMR presentations: Uncovering Causal Relationships between Software Metrics and Bugs; Recommending Refactorings to Reverse Software Architecture Erosion
+  * Presenter: César and Ricardo
+  * [[Media:Apresentacao_20120316_Cesar.pdf | Slides César]] - [[Media:Apresentacao_20120316_Terra.pdf | Slides Ricardo]]
+
+* 02/Mar - Geração Automática de um Grafo de Requisitos a partir do Código da Aplicação
+  * Presenter: Humberto Marques / Mirna (PUC Minas)
+  * [[Media:Apresentacao_20120302_Humberto.pdf | Slides Humberto]]
+  * [[Media:Apresentacao_20120302_Mirna.pdf | Slides Mirna]]
+
+* 03/Feb - Reunião de planejamento das atividades do semestre
+  * Presenter: Marco Túlio
+  * [[Media:20120203-mtov.pdf | Slides]]
+
 ## 2011/2nd Semester (12 seminars)
 
 * 16/Dec - Towards a quality model for assessing software maintainability (research status seminar). (Apresentador: Paloma; esse seminário será às 10:30)
