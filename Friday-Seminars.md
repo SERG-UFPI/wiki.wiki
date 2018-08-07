@@ -1,8 +1,8 @@
 ## 2011/2nd Semester (12 seminars)
 
 * 16/Dec - Towards a quality model for assessing software maintainability (research status seminar). (Apresentador: Paloma; esse seminário será às 10:30)
- * Presenter: Paloma
- * [[Media:ApresentaçãoPaloma16122011.pdf | Slides]]
+  * Presenter: Paloma
+  * [[Media:ApresentaçãoPaloma16122011.pdf | Slides]]
 
 * 09/Dec - [http://dl.acm.org/citation.cfm?id=2318149 Evaluating defect prediction approaches: a benchmark and an extensive comparison], by Marco D'Ambros, Michele Lanza, Romain Robbes, EMSE 2011.
  * Presenter: César
