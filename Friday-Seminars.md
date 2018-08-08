@@ -172,7 +172,7 @@
 
 * 07/03 - [[media:ease2014.pdf‎ | Automatic metric thresholds derivation for code smell detection]], by Fontana et al., EASE 2014
   * Presenter: Paloma
-  *  [[media:EASE-03072014.pdf | Slides]]
+  * [[media:EASE-03072014.pdf | Slides]]
 
 * 21/02 - [http://dx.doi.org/10.1109/ICSM.2013.39 The Evolution of Project Inter-dependencies in a Software Ecosystem: The Case of Apache]
   * Presenter: Rodrigo
