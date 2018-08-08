@@ -1,3 +1,114 @@
+## 2017/1
+
+* 23/06 -
+  * Presenter: Jailton
+  * Slides
+
+* 26/05 - Ensaio da ICSR e comentários da ICSE/MSR/OSS.
+  * Presenters: Leonardo Silva e Marco Tulio
+
+* 07/04 -[[media:ICSE_2017_paper_382.pdf‎ | Beyond API Signatures: Behavioral Backward Incompatibilities of Java Software Libraries]], Mostafa et al., ICSE 2017.
+  * Presenter: Gleison
+  * Slides ([[media:Seminario-07-04-2017.pdf‎ | pdf ]])
+
+* 03/04 - [http://dl.acm.org/citation.cfm?id=3097389‎  Classifying Developers into Core and Peripheral: An Empirical Study on Count and Network Metrics], Joblin et al., ICSE 2017.
+  * Presenter: Guilherme
+  * Slides ([[media:Guilherme_seminario2017.pdf | pdf ]])
+
+* 31/03 - Seminários de apresentação de trabalhos de IC
+  * Presenters: Paulo e Mariane
+
+* 17/03 - [http://222.252.30.203:8888/bitstream/123456789/10288/1/Software%20engineering%20IEEE.Vol.34.Iss.3.A.2.pdf Effective Software Merging in the Presence of Object-Oriented Refactorings], Danny Dig et al., TSE, v. 34, n. 3, 2008.
+  * Presenter: Danilo
+  * Slides ([[media:Seminar-2017-03-17-Danilo.pdf | pdf ]])
+
+* 10/03 - [http://www.amiangshu.com/papers/OTC-ICSE-2017.pdf Understanding the Impressions, Motivations, and Barriers of One Time Code Contributors to FLOSS Projects: A Survey], Amanda Lee et al., ICSE 2017.
+  * Presenter: Jailton
+  * Slides ([[media:Seminario-10-03-2017.pdf‎ | pdf ]])
+
+* 03/02 -
+  * Presenter: Mivian
+  * Slides
+
+* 27/01 - [http://10.1109/ICSM.2015.7332476 What are the Characteristics of High-Rated Apps? A Case Study on Free Android Applications], Meiyappan Nagappan et al., ICSME 2015.
+  * Presenter: Hudson
+  * Slides ([[media:seminario_hudson_jan2017.pdf |pdf]] | [https://docs.google.com/presentation/d/1_x1byAxFEpWlaiIf0sgqE8XHNkTEYisD5ic1VS1EV7g/edit?usp=sharing google docs])
+
+## 2016/2 (7 seminars)
+
+* 04/11 - [http://doi.org/10.1145/2983990.2984018 Purposes, Concepts, Misfits, and a Redesign of Git], Daniel Jackson et al., SPLASH 2016.
+  * Presenter: Joao Eduardo
+  * [[media:Seminario_aserg_04_11_2016_Joao.pdf|Slides]]
+
+* 21/10 - On the reaction to deprecation of 25,357 clients of 4+1 popular Java APIs, Romain Robbes et al., ICSME 2016.
+  * Presenter: Gleison
+  * [[media:ReactionDeprecated.pdf|Slides]]
+
+* 30/09 - [http://dx.doi.org/10.1109/SANER.2016.18 An Empirical Study on the Use of CSS Preprocessors], NIkolaos Tsantalis et al., SANER 2016.
+  * Presenter: Sergio
+  * [[media:Seminario_aserg_css_preprocessors.pdf|Slides]]
+
+* 16/09 - Ensaios CBSoft
+
+* 09/09 - [http://doi.ieeecomputersociety.org/10.1109/SANER.2016.68 More Common Than You Think: An In-depth Study of Casual Contributors], Gustavo Pinto et al., SANER 2016.
+  * Presenter: Jailton
+  * [[media:Seminario_9_9_2016_Jailton.pdf|Slides]]
+
+* 19/08 - [http://doi.org/10.1145/2950290.2950325 How to Break an API: Cost Negotiation and Community Values in Three Software Ecosystems], Christian Kästner et al., FSE 2016 
+  * Presenter: Laerte Xavier
+  * [[media:Seminario_Laerte.pdf| Slides]]
+
+* 12/08 - [http://dx.doi.org/10.1145/2884781.2884851 Quantifying and Mitigating Turnover-Induced Knowledge Loss: Case Studies of Chrome and a Project at Avaya], Peter Rigby et al., ICSE 2016.
+  * Presenter: Mivian
+  * Slides
+
+## 2016/1 (12 seminars)
+
+* 08/07 - [http://cs.au.dk/fileadmin/site_files/cs/Masters_and_diplomas/MortenPassowOdgaard.pdf JavaScript Type Inference Using Dynamic Analysis], Morten Passow Odgaard, Master Thesis 2014 
+  * Presenter: Leonardo Humberto
+  * [[media:JavaScript_Type_Inference_Using_Dynamic_Analysis.pdf| Slides]]
+
+* 01/07 - [http://link.springer.com/article/10.1007/s10664-016-9436-6 Why and how developers fork what from whom in GitHub] Jiang et. al., Empirical Software Engineering 2016
+  * Presenter: Hudson
+  * [[media:Why and how developers fork what from whom in GitHub.pdf| Slides]]
+
+* 10/06 - [http://dx.doi.org/10.1145/2884781.2884806 Overcoming Open Source Project Entry Barriers with a Portal for Newcomers], Steinmacher et al., ICSE 2016.
+  * Presenter: Henrique
+  * Slides: [[media:Henrique_Presentation_Steinmacher_ICSE-16.pdf‎‎| PDF]] | [[media:Henrique_Presentation_Steinmacher_ICSE-16.pptx‎‎| PPTX]]
+
+* 20/05 - [http://sites.google.com/site/metci20152/ Planejamento de surveys e questionários], Curso de Metodologia Científica, Jacques Sauve, UFCG.
+  * Presenter: Marco Tulio
+
+* 13/05 - Towards a Better Understanding of Variability Evolution, PhD thesis, Waterloo, 2015.
+  * Presenter: Leonardo Passos
+
+* 15/04 - [http://alexandria.tue.nl/repository/books/719849.pdf Eclipse API Usage: The Good and The Bad] Businge, John et al., SQM 2012
+  * Presenter: Gleison
+  * [[media:EclipseGoodBad.pdf‎| Slides]]
+
+* 08/04 - [http://mir.cs.illinois.edu/marinov/publications/DigETAL06RefactorCrawler.pdf Automated Detection of Refactorings in Evolving Components] Dig, Danny et al., ECOOP 2006
+  * Presenter: Danilo
+  * [[media:seminar-danilo-2016-1.pdf| Slides]]
+
+* 01/04 - [http://ccywch.github.io/chenchunyang.github.io/publication/analogical_libraries.pdf What is Spain's Paris? Mining Analogical Libraries in Q&A Discussions] Chunyang Chen et. al., SANER 2016
+  * Presenter: Jailton
+  * [[media:Reuniao_ASERG_01-04-2016.pdf| Slides]]
+
+* 16/03  - [http://homepages.dcc.ufmg.br/~mtov/pub/2015-scam.pdf Recording and Replaying System Specific, Source Code Transformations], SCAM 2015.
+  * Presenter: Gustavo Santos
+
+* 11/03 - [http://dx.doi.org/10.1145/2786805.2786870 Impact of developer turnover on quality in open-source software] Foucault et al., FSE 2015.
+  * Presenter: Guilherme Avelino
+  * [[media:turnover.pdf| Slides]]
+
+* 04/03 - [http://dx.doi.org/10.1145/1985793.1985860 Ownership, experience and defects: a fine-grained study of authorship] Prem Devanbu et al., ICSE 2011.
+  * Presenter: Mivian
+  * [[media:ASERG_04_03.pdf| Slides]]
+
+* 12/02 - Seminário de abertura do semestre
+  * Presenter: Marco Tulio
+  * [https://docs.google.com/presentation/d/1ih78pXtTlEIKFLB2vTjD-Cjz6M4ds-HeTtizz-5_8XQ/edit?usp=sharing Slides]
+
 ## 2015/2 (9 seminars)
 
 * 03/12 - [http://dx.doi.org/10.1145/2568225.2568302 Mining interprocedural, data-oriented usage patterns in JavaScript web applications] Nguyen et al., ICSE 2014.
