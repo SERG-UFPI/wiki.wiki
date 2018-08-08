@@ -159,7 +159,7 @@
   * Presenter: Rodrigo
   * [[media:ASERG_-_Power_Laws_in_Software.pdf‎ | Slides]]
 
-*  30/Apr - Agile software profiling, visualization, and experience with industry
+* 30/Apr - Agile software profiling, visualization, and experience with industry
   * Presenter: Alexandre Bergel (DCC/Univ. Chile)
 
 * 25/Apr - [http://doi.ieeecomputersociety.org/10.1109/TSE.2006.66 Discovering Architectures from Running Systems]
