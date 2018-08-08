@@ -1,3 +1,63 @@
+## 2013/1st Semester (14 seminars)
+
+* 05/Jul - Clustering Bug Reports (research status seminar)
+  * Presenter: Henrique
+  * [[Media:HenriqueRocha_ResearchStatusSeminar_presentation.pdf‎ | Slides]]
+  * [[Media:HenriqueRocha_ResearchStatusSeminar.pdf | Folhetos (2 slides por página)]]
+  * [[Media:HenriqueRochaPosterELASES.pdf | ELA-ES Poster]]
+
+* 05/Jul - [http://swerl.tudelft.nl/twiki/pub/Main/TechnicalReports/TUD-SERG-2011-031-a.pdf Quantifying the Encapsulation of Implemented Software Architectures], by Eric Bouwers, Arie van Deursen, Joost Visser
+  * Presenter: Danilo
+  * [[Media:Danilo-quantifying-encapsulation.pdf‎ | Slides]]
+
+* 21/Jun - Mining System Speciﬁc Rules from Change Patterns
+  * Presenter: Andre Hora (INRIA Lille)
+  * [[Media:andre21062013.pdf | Slides]]
+
+* 07/Jun - [http://people.ucalgary.ca/~sillito/work/fse2012.pdf Do Crosscutting Concerns Cause Modularity Problems?], by Robert J. Walker, Shreya Rawal, Jonathan Sillito
+  * Presenter: Luciana
+  * [[Media:SeminarioLuciana.pdf | Slides]]
+
+* 24/May - [http://dl.acm.org/citation.cfm?id=2451448 Modular specification and checking of structural dependencies], by Ralf Mitschke, Michael Eichberg, Mira Mezini, Alessandro Garcia and Isela Macia
+  * Presenter: Leonardo
+  * [[Media:leonardo24.05.2013.pdf | Slides]]
+
+* 26/Abr - Recommending move method refactorings (research status seminar)
+  * Presenter: Vitor
+  * [[Media:vitor26.04.2013.pdf | Slides]]
+
+* 19/Abr - [http://dl.acm.org/citation.cfm?id=2337316 Synthesizing API usage examples], by Raymond P. L. Buse and Westley Weimer.
+  * Presenter: Hudson
+  * [[Media:Hudson-19.04.13.pdf | Slides]]
+
+* 05/Abr - [http://homepages.dcc.ufmg.br/~mtov/pub/2013_seke_archlint.pdf Mining Architectural Patterns Using Association Rules], by Cristiano Maffort, Marco Tulio Valente,Andre Hora, Nicolas Anquetil, Jonata Menezes
+  * Presenter: Maffort
+  * [[Media:MiningArchitectural.pdf | Slides]]
+
+* 22/Mar - [http://dl.acm.org/citation.cfm?id=2119724 You can't control the unfamiliar: A study on the relations between aggregation techniques for software metrics], by Vasilescu, B.N., Serebrenik, A. & Brand, M.G.J. van den
+  * Presenter: Paloma
+  * [[Media:Paloma22032013.pdf | Slides]]
+
+* 01/Mar - [http://gsd.uwaterloo.ca/sites/default/files/rtp-lotufo-rafael-summarize-bug.pdf Modelling the 'Hurried' Bug Report Reading Process to Summarize Bug Reports], by Rafael Lotufo, Zeeshan Malik and Krzysztof Czarnecki.
+  * Presenter: Henrique
+  * [[Media:ModelingHurriedBugReports_slides.pdf | Slides]]
+
+*22/Feb - [http://dl.acm.org/citation.cfm?id=2372285 Method-level bug prediction], by Emanuel Giger and Marco D'Ambros and Martin Pinzger and Harald C Gall.
+  * Presenter: Cesar
+  * [[Media:2013_seminario_cesar.pdf | Slides]]
+
+* 15/Feb - Reunião de abertura e planejamento das atividades do semestre
+  * Presenter: Marco Túlio 
+  * [[Media:2013_seminario_abertura.pdf | Slides]]
+
+* 07/Feb - [http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=4752842&url=http%3A%2F%2Fieeexplore.ieee.org%2Fiel5%2F32%2F5061637%2F04752842.pdf%3Farnumber%3D4752842 Identification of Move Method Refactoring Opportunities], by Nikolaos Tsantalis and Alexander Chatzigeorgiou
+  * Presenters: Vitor Sales
+  * [[Media:MoveOpportunites.pdf | Slides]]
+
+* 01/Feb - Data mining and Information Retrieval Algorithms: Applications in Software Engineering
+  * Presenters: Hudson and Gustavo
+  * Slides: [[Media: Apresentacao_01.02.13_Hudson.pdf | Hudson]], [[Media: Apresentacao_01.02.13_Gustavo.pdf‎ | Gustavo]]
+
 ## 2012/2nd Semester (9 seminars) ===
 * 30/Nov - Uncovering The Shape of Java Software
   * Presenter: Paloma
