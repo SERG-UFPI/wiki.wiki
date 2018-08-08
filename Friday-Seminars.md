@@ -1,3 +1,241 @@
+## 2015/2 (9 seminars)
+
+* 03/12 - [http://dx.doi.org/10.1145/2568225.2568302 Mining interprocedural, data-oriented usage patterns in JavaScript web applications] Nguyen et al., ICSE 2014.
+  * Presenter: Leonardo Humberto
+  * [[media:Icse2014-JSMiner-slides-aserg.pdf‎| Slides]]
+
+* 27/11 - [http://dx.doi.org/10.1109/TSE.2014.2367027 The Impact of API Change- and Fault-Proneness on the User Ratings of Android Apps] Bavota, Gabriele, et al., TSE 2015
+  * Presenter: Gleison
+  * [[media:ImpactAPIChange.pdf| Slides]] 
+
+* 20/11 - [http://dx.doi.org/10.1145/2512207 Degree-of-knowledge: Modeling a developer's knowledge of code]. Fritz et al., ACM TOSEM 2014.
+  * Presenter: Guilherme Avelino
+  * [[media:degree_of_knowledge.pdf| Slides]]
+
+* 16/10 - [http://dl.acm.org/citation.cfm?id=1935826.1935925 The Tube over Time: Characterizing Popularity Growth of YouTube Videos]. Figueiredo et al., WSDM 2011
+  * Presenter: Hudson
+  * [[media:Apresentacao seminarios hudson.pdf | Slides]]
+
+* 09/10 - [http://dx.doi.org/10.1109/ICSM.2013.25 An Analysis of Machine Learning Algorithms for Condensing Reverse Engineered Class Diagrams]. Osman et al., ICSM 2013.
+  * Presenter: Tamara
+  * [[media:Machine_Learning_Algorithms_for_Condensing_Class_Diagrams.pdf‎ | Slides]]
+
+* 25/09 - [https://www.researchgate.net/publication/279196437_In_Dependencies_We_Trust_How_vulnerable_are_dependencies_in_software_modules In Dependencies We Trust: How vulnerable are dependencies in software modules?], Joseph Hejderup, MSc thesis,  Delft University, 2015.
+  * Presenter: Jailton
+  * Slides
+
+* 18/09 - [http://dx.doi.org/10.1109/ICSE.2015.55 Work Practices and Challenges in Pull-Based. Development: The Integrator's Perspective]. Georgios Gousios et al., ICSE 2015
+  * Presenter: Miguel
+  * [[media:Work_Practices_and_Challenges_in_Pull-Based_Development-_The_Integrator’s_Perspective.pdf‎ | Slides]]
+
+* 04/09 - [http://dx.doi.org/10.1109/ICSM.2008.4658077 Constructive Architecture Compliance Checking: An Experiment on Support by Live Feedback]. Jens Knodel, ICSM 2008.
+  * Presenter: Sandalo
+  * [[media:Apresentação-save-live.pdf | Slides]]
+
+* 14/08 - Seminário de abertura do semestre
+  * Presenter: Marco Tulio
+  * [[Seminario Abertura 2015/2 | Resumo dos assuntos discutidos]]
+
+## 2015/1st Semester (14 seminars)
+
+* 10/07 - [http://dl.acm.org/citation.cfm?doid=2597073.2597110 Mining questions about software energy consumption], Fernando Castor et al., MSR 2014
+  * Presenter: Leonardo Humberto
+  * [[media:MiningQuestions-CastorUFPE-MSR14.pdf | Slides]]
+
+* 03/07 -  [http://10.1109/ICSM.2015.7332476 What are the Characteristics of High-Rated Apps? A Case Study on Free Android Applications], Meiyappan Nagappan et al., ICSME 2015.
+  * Presenter: Hudson
+  * [[media:Hudson 2015 1.pdf| Slides]]
+
+* 26/06 - Research Status Seminar - Caracterização de Bugs (portuguese)
+  * Presenter: Henrique
+  * [[media:ResearchStatus_-_Caracterizao_de_Bugs.pdf | Slides]]
+
+* 12/06 - Profiling and Testing for the Next Century
+  * Presenter: Alexandre Bergel
+
+* 22/05 - DLint: Dynamically Checking Bad Coding Practices in JavaScript, ISSTA 2015.
+  * Presenter: Tamara
+  * [[media:Dlint.pdf | Slides]]
+
+* 15/05 - The Love/Hate Relationship with the C Preprocessor: An Interview Study. ECOOP 2015.
+  * Presenter: Rodrigo
+  * [[media:Ifdef_love_hate_rel_15_05_2015.pdf | Slides]]
+
+* 08/05 - [http://doi.ieeecomputersociety.org/10.1109/TSE.2014.2318734 An Empirical Study of Refactoring Challenges and Benefits at Microsoft], Thomas Zimmermann et al., IEEE TSE 2014.
+  * Presenter: Danilo
+  * [[media:refactoring-challenges-08-05-2015.pdf | Slides]]
+
+* 10/04 - [http://www.infosun.fim.uni-passau.de/publications/docs/JoMaAp+15.pdf From Developer Networks to Verified Communities: A Fine-Grained Approach], Sven Apel et al., ICSE 2015
+  * Presenter: Guilherme
+  * [[media:Presentation-10-04-15.pdf‎ | Slides]]
+
+* 27/03 - [http://salt.ece.ubc.ca/publications/frolin_icse15.html Detecting Inconsistencies in JavaScript MVC Applications], Ali Mesbah et al., ICSE 2015
+  * Presenter: Miguel
+  * [[media:Detecting_Inconsistencies_in_JavaScript.pdf | Slides]]
+
+* 23/03 (sala 2029, 14:00) - Research Status Seminar
+  * Presenter: Sândalo Bessa
+  * [[media:asml.pdf | Slides]]
+
+* 13/03 - [http://dx.doi.org/10.1109/TSE.2012.74 What Industry Needs from Architectural Languages: A Survey], Patricia Lago et al., IEEE TSE 2013.
+  * Presenter: Sândalo Bessa
+  * [[media:apresentação-survey.pdf | Slides]]
+
+* 20/02 - [http://dl.acm.org/citation.cfm?id=2486879 An Empirical Study on the Developers’ Perception of Software Coupling], Gabriele Bavota et al., ICSE 2013 
+  * Luciana
+  * [[media:ICSE'13.Coupling_slides_bavota.pdf | Slides]]
+
+* 06/02 - [http://dx.doi.org/10.1145/2393596.2393662 How do developers react to API deprecation?: the case of a smalltalk ecosystem], Romain Robbes et al., FSE 2012.
+  * Presenter: Andre Hora
+  * [[media:ecosystem.pdf | Slides]]
+
+* 30/01 - Seminário de abertura do semestre
+  * Presenter: Marco Tulio
+
+## 2014/2nd Semester (11 seminars)
+
+* 11/12 - [http://www.dcc.ufmg.br/~mtov/pub/2015_saner.pdf Does JavaScript Software Embrace Classes?], SANER 2015.
+  * Presenter: Leonardo Humberto
+  * [[media:JSClassFinder.pdf | Slides]]
+
+* 05/12 - [http://dx.doi.org/10.1145/2393596.2393662 How do developers react to API deprecation?: the case of a smalltalk ecosystem], Romain Robbes, FSE 2012.
+  * Presenter: Hudson
+  * [[media:Lungu-robbesapideprecation-121212033030-phpapp01.pdf | Slides]]
+
+* 14/11 - [http://dl.acm.org/citation.cfm?doid=2597073.2597074 The promises and perils of mining GitHub], Eirini Kalliamvakou, MSR 2014.
+  * Presenter: Guilherme
+  * [[media:Seminario_-_The_Promises_and_Perils_of_Mining_GitHub.pdf | Slides]]
+
+* 31/10 - [http://dl.acm.org/citation.cfm?doid=2568225.2568305 Software engineering at the speed of light: how developers stay current using twitter], Margaret-Anne Storey, ICSE 2014.
+  * Presenter: Izabela (UFCG)
+  * [[media:Seminário_Izabela_-_artigo_Twitter.pdf | Slides]]
+
+* 24/10 - [http://dl.acm.org/citation.cfm?doid=2661136.2661158 Getting to Flow in Software Development], Gail C. Murphy, Onward/Splash 2014.
+  * Presenter: Henrique
+  * [[media:GettingToFlowInSD.ppt | Slides]]
+
+* 10/10 - [http://gsd.uwaterloo.ca/sites/default/files/models06.pdf Framework-Specific Modeling Languages with Round-Trip Engineering], Krzysztof Czarnecki, Models 2006.
+  * Presenter: Sândalo Bessa 
+  * [[media:Apresentação FSML.pdf | Slides]]
+
+* 26/09 - Ensaios CBSoft
+  * Presenters: Danilo, Henrique, Luciana/Daniel, Guilherme, and Miguel.
+
+* 19/09 - An Empirical Study of Design Rules
+  * Presenter: Luciana
+  * [[media:Seminario_2-2014_Luciana.ppt | Slides]]
+
+* 22/08 - How to define a Javascript class?
+  * Presenter: Leornardo
+  * [[media:How_to_define_a_Javascript_class-2014.pdf | Slides]]
+
+* 08/08 - Seminário abertura do semestre  
+  * Presenter: Marco Túlio
+  * [[media:2014_2_seminario_abertura.pdf | Slides]]
+
+* 01/08 -  An Empirical Study of Client-Side JavaScript Bugs (ESEM 2013) / Understanding JavaScript Event-Based Interactions (ICSE 2014)
+  * Presenter: Leonardo
+  * [[media:icse14_clematis-esem13_presentation.zip | Slides]]
+
+## 2014/1st Semester (11 seminars)
+
+* 06/06 - Exemplos de estudos qualitativos em Engenharia de Software (dois papers ICSE)
+  * Presenter: Izabela Melo (UFCG)
+  * [[media:PesquisasQualitativas.pdf‎ | Slides]]
+
+* 06/06 - JavaScript
+  * Presenter: Tamara Mendes
+  * [[media:JavaScript.pdf | Slides]]
+
+* 30/05 - [[media:ASE13-HIST-Camera.pdf | Detecting bad smells in source code using change history information]] by Palomba, F., Bavota, G., Penta, M. D., Oliveto, R., de Lucia, A., and Poshyvanyk, D. , ASE 2013.
+  * Presenter: Luciana Lourdes
+  * [[media:badSmellSlides.pdf | Slides]]
+
+* 16/05 - Domain Driven Design (DDD)
+  * Presenter: Sândalo Bessa
+  * [[media:slides_ddd.pdf | Slides]]
+
+* 09/05 - [http://dl.acm.org/citation.cfm?id=1391986 Power laws in Software] by Louridas et al. ACM Transactions on Software Engineering and Methodology 2008
+  * Presenter: Rodrigo
+  * [[media:ASERG_-_Power_Laws_in_Software.pdf‎ | Slides]]
+
+*  30/Apr - Agile software profiling, visualization, and experience with industry
+  * Presenter: Alexandre Bergel (DCC/Univ. Chile)
+
+* 25/Apr - [http://doi.ieeecomputersociety.org/10.1109/TSE.2006.66 Discovering Architectures from Running Systems]
+  * Presenter: Leonardo Humberto
+  * [[media:DiscotectIEEE2006.pdf | Slides]]
+
+* 11/04 - [http://dx.doi.org/10.1145/1985793.1985808 Automatically Detecting and Describing High Level Actions within Methods]
+  * Presenter: Danilo
+  * [[media:2014-04-11-aserg-detect-and-describe-high-level-actions.pdf | Slides]]
+
+* 07/03 - [[media:ease2014.pdf‎ | Automatic metric thresholds derivation for code smell detection]], by Fontana et al., EASE 2014
+  * Presenter: Paloma
+  *  [[media:EASE-03072014.pdf | Slides]]
+
+* 21/02 - [http://dx.doi.org/10.1109/ICSM.2013.39 The Evolution of Project Inter-dependencies in a Software Ecosystem: The Case of Apache]
+  * Presenter: Rodrigo
+  * [[media:Seminar_ASERG_21-02-2014_Evolution_of_Software_Ecosystems.pdf‎ | Slides]]
+
+* 07/02 - Abertura do Semestre 
+  * Presenter: Marco Tulio
+  * [[media:2014_1_seminario_abertura.pdf | Slides]]
+
+## 2013/2nd Semester (13 seminars)
+
+* 13/Dec - [http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1463228 Mining version histories to guide software changes], Zeller and Zimmerman, IEEE TSE, 2005.
+  * Presenter: Luciana
+  * [[Media:Mining_Version_histories.ppt |Slides]]‎
+
+* 06/Dec - [http://www.ricardoterra.com.br/public_files/aula_english_writing_tips.pdf Latex and English Writing Tips] by Ricardo Terra
+
+* 29/Nov - Research Status Seminar - Related Work:
+  * Papers:
+  * [http://dl.acm.org/citation.cfm?id=1368151 An approach to detecting duplicate bug reports using natural language and execution information], Tao Xie et al., ICSE 2008. 
+  * [http://dl.acm.org/citation.cfm?id=1269017 How Long will it Take to Fix This Bug?], Weiss et al., MSR 2007. 
+  * [http://dl.acm.org/citation.cfm?id=1134336 Who should fix this bug?], Anvik et al., ICSE 2006.  
+  * Presenter: Henrique
+  * [[Media:ResearchStatusRelatedWork_Henrique20131129.pdf |Slides]]
+
+* 22/Nov - Delta Corpus Validation
+  * Coordinator: Luciana
+
+* 08/Nov - [http://dx.doi.org/10.1145/1143997.1144315 Search-based determination of refactorings for improving the class structure of object-oriented systems], by Olaf Seng et al., GECCO 2006
+  * Presenter: Vitor
+  * [[Media:searchbased-presentation.pdf | Slides]]
+
+* 01/Nov - [http://dx.doi.org/10.1016/j.jss.2011.05.016 Identification of Extract Method Refactoring Opportunities for the Decomposition of Methods], by N. Tsantalis and A. Chatzigeorgiou, JSS 2011.
+  * Presenter: Danilo
+  * [[Media:2013-11-01-extract-method.pdf | Slides]]
+
+* 25/Oct - [http://ieeexplore.ieee.org/lpdocs/epic03/wrapper.htm?arnumber=6405249 What makes a good code example?: A study of programming Q&A in StackOverflow], by Seyed Nasehi, Jonathan Sillito, Frank Maurer, and Chris Burns, ICSM 2012
+  * Presenter: Hudson
+  * [[Media:WhatMakesAGoodCodeExample-presentation.pdf | Slides]]
+
+* 20/Sep - Ensaio CBSoft Tools
+  * Presenter: Hudson, Vitor, Maffort, Cesar, Rogel
+
+* 13/Sep - [http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5645559 Software Re-Modularization Based on Structural and Semantic Metrics], by Gabriele Bavota, Andrea De Lucia, Andrian Marcus, Rocco Oliveto, WCRE 210.
+  * Presenter: Gustavo
+  * [[Media:Apresentacao_13.09.13.pdf | Slides]]
+
+* 06/Sep - [http://www.slideshare.net/alexorso/how-to-get-my-paper-accepted-at-top-software-engineering-conferences How to Get My Paper Accepted at Top Software Engineering Conferences], by Alex Orso and Sebastian Uchitel
+  * Presenter: Ricardo
+  * Slides
+
+* 30/Ago - Extração de valores de referência relativos para métricas de código fonte (ensaio da defesa Proposta de Tese)
+  * Presenter: Paloma Oliveira
+  * [[Media:ApresentaçãoPaloma2013.pdf | Slides]]
+
+* 23/Ago - [http://www.sciencedirect.com/science/article/pii/S0167642312001499 Package layers identification in the presence of cyclic dependencies], by Jannik Laval, Nicolas Anquetil, Usman Bhatti, Stéphane Ducasse, Science of Computer Programming 2013.
+  * Presenter: Cristiano Maffort
+  * [[Media:2013_2_maffort.pdf | Slides]]
+
+* 09/Ago - Reunião de Abertura e Planejamento do Semestre
+  * Presenter: Marco Tulio
+  * [[Media:2013_2_seminario_abertura.pdf | Slides]]
+
 ## 2013/1st Semester (14 seminars)
 
 * 05/Jul - Clustering Bug Reports (research status seminar)
@@ -42,7 +280,7 @@
   * Presenter: Henrique
   * [[Media:ModelingHurriedBugReports_slides.pdf | Slides]]
 
-*22/Feb - [http://dl.acm.org/citation.cfm?id=2372285 Method-level bug prediction], by Emanuel Giger and Marco D'Ambros and Martin Pinzger and Harald C Gall.
+* 22/Feb - [http://dl.acm.org/citation.cfm?id=2372285 Method-level bug prediction], by Emanuel Giger and Marco D'Ambros and Martin Pinzger and Harald C Gall.
   * Presenter: Cesar
   * [[Media:2013_seminario_cesar.pdf | Slides]]
 
