@@ -1,3 +1,42 @@
+## 2012/2nd Semester (9 seminars) ===
+* 30/Nov - Uncovering The Shape of Java Software
+  * Presenter: Paloma
+  * [[Media: Paloma30112012.pdf | Slides]]
+
+* 23/Nov (Room 2016) - [http://www.cc.gatech.edu/~vector/papers/CrowdDoc-GIT-CS-12-05.pdf Crowd documentation: Exploring the coverage and the dynamics of API discussions on Stack Overflow], by Chris Parnin, Christoph Treude, Lars Grammel, and Margaret-Anne Storey. Georgia Tech Technical Report.
+  * Presenter: João
+  * [[Media: Crowd-doc.pdf | Slides]]
+
+* 19/Oct - [http://people.cs.umass.edu/~brun/pubs/pubs/Muslu12oopsla.pdf Speculative Analysis of Integrated Development Environment Recommendations], by Kıvanç Muslu et al. OOPSLA 2012.
+  * Presenter: Ricardo
+  * [[Media:Muslu OOPSLA12 alpha.pdf | Slides]]
+
+* 28/Sep - [http://dl.acm.org/citation.cfm?id=2032506 Mining evolution of object usage], by Yana Mileva, Andrzej Wasylkowski and Andreas Zeller. ECOOP 2011.
+  * Presenter: Luciana
+  * [[Media:Mining-Evolution-of-Object-Usage(Luciana) 28.09.12.pdf | Slides]]
+
+* 21/Sep - Seminário de ensaio das apresentações do CBSoft Tools
+  * Presenter: Ricardo e João
+  * Slides
+  * Ricardo: [[Media:Cbsofttool2012theorypresentation-ricardo.terra.pdf | Theory]] & [[Media:Cbsofttool2012demonstration ricardo terra.pdf | Demonstration]] 
+  * João: [[Media:Slides-cbsofttools-joao.pdf | Theory]] & [[Media:Slides-demo-cbsofttools-joao.pdf | Demonstration]] 
+
+* 14/Sep - [http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5711013 Which Crashes Should I Fix First?: Predicting Top Crashes at an Early Stage to Prioritize Debugging Efforts], by Dongsun et al. IEEE Transactions on Software Engineering, 2011.
+  * Presenter: Henrique
+  * [[Media:WhichCrashesShouldIFixFirst_slides.pdf | Slides]]
+
+* 31/Aug - [http://ieeexplore.ieee.org/xpl/articleDetails.jsp?tp=&arnumber=6178875&contentType=Conference+Publications&searchField%3DSearch_All%26queryText%3DAutomated+Refactoring+Using+Design+Differencing Automated Refactoring Using Design Differencing], by Iman Hemati Moghadam and Mel Ó Cinnéide. CSMR 2012.
+  * Presenter: Vítor
+  * [[Media:Apresentacao_31.08.12.pdf | Slides]] 
+
+* 24/Aug - [http://dl.acm.org/citation.cfm?id=2337318 Temporal Analysis of API Usage Concepts], by Gias Uddin, Barthélémy Dagenais, and Martin P. Robillard. ICSE 2012.
+  * Presenter: Hudson
+  * [[Media:Apresentacao_24.08.12.pdf | Slides]]
+
+* 17/Aug - [http://www.sciencedirect.com/science/article/pii/S0950584906001820 Semantic clustering:Identifying topics in source code], by Kuhn, Ducasse, Gîrba. Information and Software Technology 2007. 
+  * Presenter: Gustavo Jansen
+  * [[Media:Apresentacao_17.08.12.pdf | Slides]]
+
 ## 2012/1st Semester (11 seminars)
 
 * 22/Jun - [http://dl.acm.org/citation.cfm?id=1167507 Undertanding the Shape of Java Software], by Baxter, Tempero, Noble et al, OOPSLA 2006.
