@@ -52,7 +52,7 @@
 >  [nome]
 >  DCC/UFMG
 
-## Momento da Defesa
+## Momento da defesa
 
 * Chegar 20 a 30 minutos mais cedo para instalar e testar tudo (computador, projetor, etc). O Marco tem a chave da sala 6321, caso precise.
 
@@ -82,7 +82,7 @@
 
 * Humildade sempre!
 
-## Após Defesa
+## Após a defesa
 
 * Atualizar Lattes
 
