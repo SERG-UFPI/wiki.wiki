@@ -30,27 +30,32 @@
 
 * Via e-mail, com o pdf em anexo, usando o template abaixo. Não precisa enviar cópia em papel (se o membro quiser, ele imprime na universidade dele).
 
->  To: [todos os membros da banca, inclusive orientador e co-orientador]
->  Subject: [Dissertação de Mestrado | Tese de Doutorado | Proposta de
->  Tese ] - [Titulo do trabalho]
->  
->  Prezados professores,
->  
->  Segue em anexo a minha [dissertação | tese | proposta de tese]:
->  
->  [Titulo do Trabalho]
->  [Aluno]
->  Data: xx/xx/xx
->  Horário: xx:xx
->  
->  Se possível, gostaria que confirmassem o recebimento desta mensagem.
->  
->  Desde já agradeço a participação na banca examinadora do meu trabalho.
->  
->  Atenciosamente,
->  
->  [nome]
->  DCC/UFMG
+```
+
+To: [todos os membros da banca, inclusive orientador e co-orientador]
+Subject: [Dissertação de Mestrado | Tese de Doutorado | Proposta de Tese ] - [Titulo do trabalho]
+
+Prezados professores,
+
+Segue em anexo a minha [dissertação | tese | proposta de tese]:
+
+[Título do Trabalho]
+[Aluno]
+Data: xx/xx/xx
+Horário: xx:xx
+  
+Se possível, gostaria que confirmassem o recebimento desta mensagem.
+
+Desde já agradeço a participação na banca examinadora do meu trabalho.
+
+Atenciosamente,
+
+[nome]
+DCC/UFMG
+
+```
+
+
 
 ## Momento da defesa
 
