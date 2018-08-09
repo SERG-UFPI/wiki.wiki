@@ -58,11 +58,11 @@
 
 * Se possível, usar um notebook próprio (nunca se pode confiar nesses computadores de uso comum). A sala 6321 não possui computador, você precisa verificar a disponibilidade de computadores com a TI do DCC, se precisar. 
 
-* Se usar notebook, não esquecer do carregador de bateria (e adaptador VGA, etc)
+* Se usar notebook, não esquecer do carregador de bateria, adaptador VGA, etc.
 
 * Se tiver membro via skype:
 
-  * Enviar os slides para os membros da banca (antes da defesa). Assim, em caso de problema na câmara, eles podem acompanhar os slides.
+  * Enviar os slides para os membros da banca (antes da defesa). Assim, em caso de problema na comunicação, eles podem acompanhar os slides.
 
   * Usar apenas um notebook:
 
@@ -88,16 +88,14 @@
 
 * Procurar Linda (na secretaria) para obter informações sobre: ficha catalográfica, "nada consta" da biblioteca, folha de aprovação, cópias impressas e encadernadas, etc.
 
-* Após fazer as correções do texto final, pedir o Marco para enviar um email para a Linda (na secretaria), solicitando a folha de aprovação.  O email com a folha de aprovação enviado pela Linda acompanha as instruções das próximas etapas para a entrega da versão final do texto.
+* Solicitar diploma, na secretaria do curso.
 
-* Solicitar diploma, na Secretaria do Curso.
-
-* Devolver chave do laboratório (quando não mais precisar dela).
+* Devolver a chave do laboratório (quando não mais precisar dela).
 
 ## Documento Final
 
 * Procurar atender ao máximo de recomendações da banca, principalmente as coisas mais fáceis de serem feitas e as questões menores de texto. Discutir com o Marco Túlio a viabilidade dos itens mais complicados e demorados.
 
-* Enviar o pdf final para o Marco Túlio (para colocar na página do aserg na web), exceto para propostas de tese.
+* Enviar o pdf final para o Marco Túlio (para colocar na página do Aserg na web), exceto para propostas de tese.
 
 * Fazer upload do pdf final e também dos slides na Wiki. 
