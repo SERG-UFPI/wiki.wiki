@@ -77,7 +77,7 @@ DCC/UFMG
 
 * Trazer impresso o texto da tese ou dissertação para a defesa.
 
-* Usar um  controle remoto para passar os slides (se não tiver, pode pegar emprestado com  Marco Tulio ou Aline).
+* Usar um  controle remoto para passar os slides (se não tiver, pode pegar emprestado com  Marco Tulio).
 
 * Normalmente, existe uma garrafa com água no canto da sala (a copeira do departamento coloca lá, antes da defesa). Fique à vontade para pedir licença e tomar um pouco de água, se achar necessário.
 
