@@ -410,45 +410,47 @@
 ## 2012/2nd Semester (9 seminars)
 * 30/Nov - Uncovering The Shape of Java Software
   * Presenter: Paloma
-  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/Paloma30112012.pdf) 
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_2/Paloma30112012.pdf) 
 
 * 23/Nov (Room 2016) - [http://www.cc.gatech.edu/~vector/papers/CrowdDoc-GIT-CS-12-05.pdf Crowd documentation: Exploring the coverage and the dynamics of API discussions on Stack Overflow], by Chris Parnin, Christoph Treude, Lars Grammel, and Margaret-Anne Storey. Georgia Tech Technical Report.
   * Presenter: João
-  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/Crowd-doc.pdf) 
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_2/Crowd-doc.pdf) 
 
-* 19/Oct - [http://people.cs.umass.edu/~brun/pubs/pubs/Muslu12oopsla.pdf Speculative Analysis of Integrated Development Environment Recommendations], by Kıvanç Muslu et al. OOPSLA 2012.
+* 19/Oct - [Speculative Analysis of Integrated Development Environment Recommendations](http://people.cs.umass.edu/~brun/pubs/pubs/Muslu12oopsla.pdf), by Kıvanç Muslu et al. OOPSLA 2012.
   * Presenter: Ricardo
-  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/Muslu OOPSLA12 alpha.pdf) 
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_2/Muslu_OOPSLA12_alpha.pdf) 
 
-* 28/Sep - [http://dl.acm.org/citation.cfm?id=2032506 Mining evolution of object usage], by Yana Mileva, Andrzej Wasylkowski and Andreas Zeller. ECOOP 2011.
+* 28/Sep - [Mining evolution of object usage](http://dl.acm.org/citation.cfm?id=2032506), by Yana Mileva, Andrzej Wasylkowski and Andreas Zeller. ECOOP 2011.
   * Presenter: Luciana
-  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/Mining-Evolution-of-Object-Usage(Luciana) 28.09.12.pdf) 
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_2/Mining-Evolution-of-Object-Usage-Luciana-280912.pdf) 
 
 * 21/Sep - Seminário de ensaio das apresentações do CBSoft Tools
   * Presenter: Ricardo e João
   * Slides 
-    * Ricardo: [Theory](Cbsofttool2012theorypresentation-ricardo.terra.pdf)]] & [Demonstration](Cbsofttool2012demonstration ricardo terra.pdf) 
-    * João: [Theory](Slides-cbsofttools-joao.pdf) & [Demonstration](Slides-demo-cbsofttools-joao.pdf)
 
-* 14/Sep - [http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5711013 Which Crashes Should I Fix First?: Predicting Top Crashes at an Early Stage to Prioritize Debugging Efforts], by Dongsun et al. IEEE Transactions on Software Engineering, 2011.
+    * Ricardo: [Theory](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_2/Cbsofttool2012theorypresentation-ricardo.terra.pdf) & [Demonstration](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_2/Cbsofttool2012demonstration_ricardo_terra.pdf) 
+
+    * João: [Theory](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_2/Slides-cbsofttools-joao.pdf) & [Demonstration](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_2/Slides-demo-cbsofttools-joao.pdf)
+
+* 14/Sep - [Which Crashes Should I Fix First?: Predicting Top Crashes at an Early Stage to Prioritize Debugging Efforts](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5711013), by Dongsun et al. IEEE Transactions on Software Engineering, 2011.
   * Presenter: Henrique
-  * [Slides](WhichCrashesShouldIFixFirst_slides.pdf)
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_2/WhichCrashesShouldIFixFirst_slides.pdf)
 
-* 31/Aug - [http://ieeexplore.ieee.org/xpl/articleDetails.jsp?tp=&arnumber=6178875&contentType=Conference+Publications&searchField%3DSearch_All%26queryText%3DAutomated+Refactoring+Using+Design+Differencing Automated Refactoring Using Design Differencing], by Iman Hemati Moghadam and Mel Ó Cinnéide. CSMR 2012.
+* 31/Aug - [Automated Refactoring Using Design Differencing](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?tp=&arnumber=6178875&contentType=Conference+Publications&searchField%3DSearch_All%26queryText%3DAutomated+Refactoring+Using+Design+Differencing), by Iman Hemati Moghadam and Mel Ó Cinnéide. CSMR 2012.
   * Presenter: Vítor
-  * [Slides](Apresentacao_31.08.12.pdf) 
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_2/Apresentacao_31.08.12.pdf) 
 
-* 24/Aug - [http://dl.acm.org/citation.cfm?id=2337318 Temporal Analysis of API Usage Concepts], by Gias Uddin, Barthélémy Dagenais, and Martin P. Robillard. ICSE 2012.
+* 24/Aug - [Temporal Analysis of API Usage Concepts](http://dl.acm.org/citation.cfm?id=2337318), by Gias Uddin, Barthélémy Dagenais, and Martin P. Robillard. ICSE 2012.
   * Presenter: Hudson
-  * [Slides](Apresentacao_24.08.12.pdf)
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_2/Apresentacao_24.08.12.pdf)
 
-* 17/Aug - [http://www.sciencedirect.com/science/article/pii/S0950584906001820 Semantic clustering:Identifying topics in source code], by Kuhn, Ducasse, Gîrba. Information and Software Technology 2007. 
+* 17/Aug - [Semantic clustering:Identifying topics in source code](http://www.sciencedirect.com/science/article/pii/S0950584906001820), by Kuhn, Ducasse, Gîrba. Information and Software Technology 2007. 
   * Presenter: Gustavo Jansen
-  * [Slides](Apresentacao_17.08.12.pdf)
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_2/Apresentacao_17.08.12.pdf)
 
 ## 2012/1st Semester (11 seminars)
 
-* 22/Jun - [http://dl.acm.org/citation.cfm?id=1167507 Undertanding the Shape of Java Software], by Baxter, Tempero, Noble et al, OOPSLA 2006.
+* 22/Jun - [Undertanding the Shape of Java Software](http://dl.acm.org/citation.cfm?id=1167507), by Baxter, Tempero, Noble et al, OOPSLA 2006.
   * Presenter: Paloma
   * [Slides](Paloma18052012.pdf)
 
@@ -460,7 +462,7 @@
   * Presenter: Henrique
   * [Slides](WhereShouldBugsBeFixed_slides.pdf)
 
-* 04/May - Visit of [http://ctp.di.fct.unl.pt/~ja/ Prof. Joao Araujo] (Universidade Nova de Lisboa) 
+* 04/May - Visit of [Prof. Joao Araujo](http://ctp.di.fct.unl.pt/~ja/) (Universidade Nova de Lisboa) 
   * Presenters: Maffort, Paloma, and Rogel
   * Slides [Maffort](apresentacao_20120504_maffort.pdf)
   * Slides [Paloma](Paloma04052012.pdf)  
