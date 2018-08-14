@@ -1,3 +1,21 @@
+## 2018/2
+
+## 2018/1
+
+* 26/06 - [Type Regression Testing to Detect Breaking Changes in Node.js Libraries](https://cs.au.dk/~amoeller/papers/noregrets/paper.pdf). Gianluca Mezzetti, Anders Møller, Martin Toldam Torp. ECOOP, 2018.
+  * Presenter: Aline Brito
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2018_1/seminario-29062018-detect-breaking-changes-nodejs.pdf)
+
+* 14/04 - [Understanding the Use of Lambda Expressions in Java](https://users.encs.concordia.ca/~nikolaos/publications/OOPSLA_2017.pdf). Davood Mazinanian, Ameya Ketkar, Nikolaos Tsantalis, Danny Dig. OOPSLA, 2017.
+  * Presenter: Aline Brito
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2018_1/seminario-14042018-understanding-lambda-expressions.pdf)
+
+## 2017/2
+
+* 25/08 - [Worse Than Spam: Issues In Sampling Software Developers](https://arxiv.org/pdf/1707.00838.pdf). Sebastian Baltes, Stephan Diehl. ESEM 2016.
+  * Presenter: Aline Brito
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2017_2/seminario-25082017-worse-than-spam.pdf)
+
 ## 2017/1
 
 * 23/06 -
