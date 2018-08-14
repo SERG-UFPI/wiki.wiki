@@ -412,7 +412,7 @@
   * Presenter: Paloma
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_2/Paloma30112012.pdf) 
 
-* 23/Nov (Room 2016) - [http://www.cc.gatech.edu/~vector/papers/CrowdDoc-GIT-CS-12-05.pdf Crowd documentation: Exploring the coverage and the dynamics of API discussions on Stack Overflow], by Chris Parnin, Christoph Treude, Lars Grammel, and Margaret-Anne Storey. Georgia Tech Technical Report.
+* 23/Nov (Room 2016) - [Crowd documentation: Exploring the coverage and the dynamics of API discussions on Stack Overflow](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.371.6263), by Chris Parnin, Christoph Treude, Lars Grammel, and Margaret-Anne Storey. Georgia Tech Technical Report.
   * Presenter: João
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_2/Crowd-doc.pdf) 
 
@@ -452,52 +452,52 @@
 
 * 22/Jun - [Undertanding the Shape of Java Software](http://dl.acm.org/citation.cfm?id=1167507), by Baxter, Tempero, Noble et al, OOPSLA 2006.
   * Presenter: Paloma
-  * [Slides](Paloma18052012.pdf)
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/Paloma18052012.pdf)
 
 * 05/Jun - SBQS Presentations (3a feira - sala 2029)
   * Presenters:  Maffort, Paloma
-  * Slides: [Paloma](PalomaSBQS2012Final.pdf), (Maffort)[20120605-Maffort.pdf]
+  * Slides: [Paloma](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/PalomaSBQS2012Final.pdf), (Maffort)[https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/20120605-Maffort.pdf]
 
 * 01/Jun - [[Media:WhereShouldBugsBeFixed_final_cute.pdf | Where Should the Bugs be Fixed? - More Accurate Information Retrieval-Based Bug Localization Based on Bug Reports]]. Jian Zhou, Hongyu Zhang, and David Lo, ICSE 2012.
   * Presenter: Henrique
-  * [Slides](WhereShouldBugsBeFixed_slides.pdf)
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/WhereShouldBugsBeFixed_slides.pdf)
 
 * 04/May - Visit of [Prof. Joao Araujo](http://ctp.di.fct.unl.pt/~ja/) (Universidade Nova de Lisboa) 
   * Presenters: Maffort, Paloma, and Rogel
-  * Slides [Maffort](apresentacao_20120504_maffort.pdf)
-  * Slides [Paloma](Paloma04052012.pdf)  
-  * Slides [Rógel](apresentacao_20120504_rogel_nextflow.pdf)
+  * Slides [Maffort](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/apresentacao_20120504_maffort.pdf)
+  * Slides [Paloma](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/Paloma04052012.pdf)  
+  * Slides [Rógel](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/apresentacao_20120504_rogel_nextflow.pdf)
 
 * 27/Abr - [http://dl.acm.org/citation.cfm?id=1630266 Discovery of architectural layers and measurement of layering violations in source code], by Santonu Sarkar et al., The Journal of Systems and Software, 2009.
   * Presenter: Cristiano
-  * [Slides](apresentacao_20120427_Maffort.pdf)
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/apresentacao_20120427_Maffort.pdf)
 
 * 13/Abr - [http://doi.ieeecomputersociety.org/10.1109/TSE.2011.103 A systematic review of fault prediction performance in software engineering], by Tracy Hall et al., IEEE TSE 2011
   * Presenter: César
-  * [Slides](Cesar_Seminario2.pdf)
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/Cesar_Seminario2.pdf)
 
 * 30/Mar - Recommendation systems for API usage: an overview 
   * Place: room 2014 (exceptionally)
   * Presenter: João Eduardo
-  * [Slides](Apersentacao_20120330_Joao_rsse.pdf)
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/Apersentacao_20120330_Joao_rsse.pdf)
 
 * 23/Mar - Business process modeling languages and tools: an overview; BugMaps: A Tool for the Visual Exploration and Analysis of Bugs
   * Presenter: Rógel e César
-  * [Slides César](Apresentacao_23032012_Cesar_BugMaps.pdf)
-  * [Slides Rógel](Apresentacao_20120323_Rogel.pdf)
+  * [Slides César](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/Apresentacao_23032012_Cesar_BugMaps.pdf)
+  * [Slides Rógel](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/Apresentacao_20120323_Rogel.pdf)
 
 * 16/Mar - CSMR presentations: Uncovering Causal Relationships between Software Metrics and Bugs; Recommending Refactorings to Reverse Software Architecture Erosion
   * Presenter: César and Ricardo
-  * [Slides César](Apresentacao_20120316_Cesar.pdf) - [Slides Ricardo](Apresentacao_20120316_Terra.pdf)
+  * [Slides César](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/Apresentacao_20120316_Cesar.pdf) - [Slides Ricardo](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/Apresentacao_20120316_Terra.pdf)
 
 * 02/Mar - Geração Automática de um Grafo de Requisitos a partir do Código da Aplicação
   * Presenter: Humberto Marques / Mirna (PUC Minas)
-  * [Slides Humberto](Apresentacao_20120302_Humberto.pdf)
-  * [Slides Mirna](Apresentacao_20120302_Mirna.pdf)
+  * [Slides Humberto](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/Apresentacao_20120302_Humberto.pdf)
+  * [Slides Mirna](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/Apresentacao_20120302_Mirna.pdf)
 
 * 03/Feb - Reunião de planejamento das atividades do semestre
   * Presenter: Marco Túlio
-  * [Slides](20120203-mtov.pdf)
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/20120203-mtov.pdf)
 
 ## 2011/2nd Semester (12 seminars)
 
