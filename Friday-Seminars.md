@@ -464,15 +464,15 @@
 
 * 04/May - Visit of [Prof. Joao Araujo](http://ctp.di.fct.unl.pt/~ja/) (Universidade Nova de Lisboa) 
   * Presenters: Maffort, Paloma, and Rogel
-  * Slides [Maffort](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/apresentacao_20120504_maffort.pdf)
+  * Slides [Maffort](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/Apresentacao_20120504_maffort.pdf)
   * Slides [Paloma](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/Paloma04052012.pdf)  
-  * Slides [Rógel](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/apresentacao_20120504_rogel_nextflow.pdf)
+  * Slides [Rógel](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/Apresentacao_20120504_rogel_nextflow.pdf)
 
-* 27/Abr - [http://dl.acm.org/citation.cfm?id=1630266 Discovery of architectural layers and measurement of layering violations in source code], by Santonu Sarkar et al., The Journal of Systems and Software, 2009.
+* 27/Abr - [Discovery of architectural layers and measurement of layering violations in source code](http://dl.acm.org/citation.cfm?id=1630266), by Santonu Sarkar et al., The Journal of Systems and Software, 2009.
   * Presenter: Cristiano
-  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/apresentacao_20120427_Maffort.pdf)
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/Apresentacao_20120427_Maffort.pdf)
 
-* 13/Abr - [http://doi.ieeecomputersociety.org/10.1109/TSE.2011.103 A systematic review of fault prediction performance in software engineering], by Tracy Hall et al., IEEE TSE 2011
+* 13/Abr - [A systematic review of fault prediction performance in software engineering](http://doi.ieeecomputersociety.org/10.1109/TSE.2011.103 ), by Tracy Hall et al., IEEE TSE 2011
   * Presenter: César
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/Cesar_Seminario2.pdf)
 
