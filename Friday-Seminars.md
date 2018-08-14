@@ -456,9 +456,9 @@
 
 * 05/Jun - SBQS Presentations (3a feira - sala 2029)
   * Presenters:  Maffort, Paloma
-  * Slides: [Paloma](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/PalomaSBQS2012Final.pdf), (Maffort)[https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/20120605-Maffort.pdf]
+  * Slides: [Paloma](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/PalomaSBQS2012Final.pdf), [Maffort](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/20120605-Maffort.pdf)
 
-* 01/Jun - [[Media:WhereShouldBugsBeFixed_final_cute.pdf | Where Should the Bugs be Fixed? - More Accurate Information Retrieval-Based Bug Localization Based on Bug Reports]]. Jian Zhou, Hongyu Zhang, and David Lo, ICSE 2012.
+* 01/Jun - [Where Should the Bugs be Fixed? - More Accurate Information Retrieval-Based Bug Localization Based on Bug Reports](https://ieeexplore.ieee.org/document/6227210/). Jian Zhou, Hongyu Zhang, and David Lo, ICSE 2012.
   * Presenter: Henrique
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2012_1/WhereShouldBugsBeFixed_slides.pdf)
 
