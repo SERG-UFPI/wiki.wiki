@@ -5,5 +5,6 @@ Para receber as notificações pelo Gmail deve-se adicionar o link à sua agenda
 
 Para adicionar a Agenda Aserg você pode utilizar a opção **Adicionar ao Google Agenda**, como mostra a figura abaixo.
 
+![Agenda ASERG](https://github.com/aserg-ufmg/wiki/blob/master/images/telaAgenda.png )
 
 Automaticamente os eventos da Agenda Aserg serão adicionados a sua agenda e você receberá notificações de eventos futuros.
