@@ -3,7 +3,7 @@ Os eventos do laboratório são divulgados no Google Agenda, disponível no link
 
 Para receber as notificações pelo Gmail deve-se adicionar o link à sua agenda pessoal Google.
 
-Para adicionar a Agenda Aserg você pode utilizar a opção Adicionar ao Google Agenda, como mostra a figura abaixo.
+Para adicionar a Agenda Aserg você pode utilizar a opção **Adicionar ao Google Agenda**, como mostra a figura abaixo.
 
 
 Automaticamente os eventos da Agenda Aserg serão adicionados a sua agenda e você receberá notificações de eventos futuros.
