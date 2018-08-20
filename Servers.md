@@ -19,3 +19,9 @@
     1. PHP 5.3.10-1ubuntu3.6 with Suhosin-Patch
     1. java version "1.6.0_45"
 * Additional disk: 2TB ( /media/additional_disk )
+
+* Usuários (root):
+
+  * Login: aserg - Senha: aserg5586
+
+  *  Login: icse - Senha: aserg5586
