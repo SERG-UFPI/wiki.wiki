@@ -2,7 +2,7 @@
 
 * [Weekly Achievements Report](https://github.com/aserg-ufmg/wiki/wiki/Weekly-Achievements-Report)
 * [[Seminars|Friday Seminars]]
-* [Agenda ASERG](https://github.com/aserg-ufmg/wiki/wiki/Agenda-ASERG)
+* [Google Calendar](https://github.com/aserg-ufmg/wiki/wiki/Agenda-ASERG)
 
 # Publications and Talks
 
