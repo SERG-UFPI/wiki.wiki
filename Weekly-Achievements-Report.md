@@ -18,3 +18,12 @@
 To submit the weekly reports, use this system:
 
 http://icse.labsoft.dcc.ufmg.br/weeklyreports 
+
+
+# Restarting the Service
+
+* Login into `icse.labsoft.dcc.ufmg.br` with a account with `sudo` permission
+* Check current status: `sudo service web2py-server status`
+* Stop the current service: `sudo service web2py-server stop`
+** If this not work, kill it manually using `sudo kill -9 <process_id>`
+* Start a new service: `sudo service web2py-server start`
