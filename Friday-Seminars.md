@@ -1,5 +1,9 @@
 ## 2018/2
 
+* 26/06 - [A mixed-method empirical study of Function-as-a-Service software development in industrial practice](https://doi.org/10.7287/peerj.preprints.27005v1). Philipp Leitner​, Erik Wittern, Josef Spillner, Waldemar Hummer.  PeerJ Preprints 6:e27005v1, 2018.
+  * Presenter: Gleison Brito
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2018_1/seminario-10082018-mixed-methods.pdf)
+
 ## 2018/1
 
 * 26/06 - [Type Regression Testing to Detect Breaking Changes in Node.js Libraries](https://cs.au.dk/~amoeller/papers/noregrets/paper.pdf). Gianluca Mezzetti, Anders Møller, Martin Toldam Torp. ECOOP, 2018.
