@@ -89,6 +89,8 @@ DCC/UFMG
 
 * Como é um momento formal, chame os membros da banca de professores: Prof. X, Profa Y etc. "Senhor" é desnecessário, pois os membros não são tão "velhos", na maioria das vezes. Assim, pode chamar de você. Mas não chame de X, mas sim de Prof. X.
 
+* Tente ser o mais objetivo possível nas respostas. Não fique falando duas vezes a mesma coisa (crie uma linha de raciocínio para a resposta e siga ela, sem repetições e "loops").
+
 * Humildade sempre! Não "brigue" ou discuta com a banca nunca ....
 
 ## Após a defesa
