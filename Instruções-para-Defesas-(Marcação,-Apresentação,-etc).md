@@ -87,7 +87,7 @@ DCC/UFMG
 
 * Em linhas gerais e a não ser que seja muito importante, tente não interromper a fala dos professores da banca, para fazer comentários etc. Deixe os membros falarem (é melhor assim ...) e o aluno só responde quando for explicitamemte questionado. (mas claro, você pode interromper se o membro da banca falar algo "errado", se ele confundiu algo muito básico etc).
 
-* Como é um momento formal, chame os membros da banca de professores: Prof. X, Profa Y etc. "Senhor" é desnecessário, pois os membros não são tão "velhos", na maioria das vezes. Assim, pode chamar de você. Mas não chame de X, mas sim de Prof. X.
+* Como é um momento formal, chame os membros da banca de professores: Prof. X, Profa Y etc. "Senhor" é desnecessário, pois os membros não são tão "velhos", na maioria das vezes. Assim, pode chamar de "você". Mas não chame de X, mas sim de Prof. X.
 
 * Tente ser o mais objetivo possível nas respostas. Não fique falando duas vezes a mesma coisa (crie uma linha de raciocínio para a resposta e siga ela, sem repetições e "loops").
 
