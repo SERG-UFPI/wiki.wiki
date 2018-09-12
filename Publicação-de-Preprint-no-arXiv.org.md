@@ -30,3 +30,13 @@ Após estar logado:
 9) Clicar em continue no canto inferior direito da página:
 
 [[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/continue.png]]
+
+10) Submissions files:
+
+10.1) Abrir o paper no overleaf e salvar o ZIP do projeto usando a opção "For submission (with .bbl)"
+
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/download_as_zip.png]]
+
+10.2) Clicar em escolher arquivo e escolher o ZIP do overleaf criado. Depois clicar em "Upload file".
+
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/add_files.png]]
