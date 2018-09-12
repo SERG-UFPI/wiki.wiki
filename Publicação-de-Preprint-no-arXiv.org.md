@@ -26,3 +26,7 @@ Após estar logado:
 8) Archive and Subject Class - Escolher as opções do exemplo da figura.
 
 [[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/archive_subject_class.png]]
+
+9) Clicar em continue no canto inferior direito da página:
+
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/continue.png]]
