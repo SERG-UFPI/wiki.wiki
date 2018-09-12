@@ -22,3 +22,7 @@ Após estar logado:
 7) Policy Statement - Marcar a caixa de seleção: "I agree to the above policies."
 
 [[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/policy_statement.png]]
+
+8) Archive and Subject Class - Escolher as opções do exemplo da figura.
+
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/archive_subject_class.png]]
