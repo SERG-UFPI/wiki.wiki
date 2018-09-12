@@ -60,3 +60,7 @@ Após estar logado:
 15) Clicar em "Save and Cntinue" no canto direito da página.
 
 [[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/save_and_continue.png]]
+
+16) Clicar no botão "Add".
+
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/preview.png]]
