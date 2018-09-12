@@ -9,7 +9,7 @@ Após estar logado:
 
 4) Verify Your Contact Information - Marcar a caixa de seleção: "I certify that the above information is correct." 
 
-[[https://github.com/aserg-ufmg/wiki/blob/master/images/Preprint/verify_contact_information.png]]
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/verify_contact_information.png]]
 
 5) Authorship - clicar na primeira opção: "I am submitting as an author of this article"
 
