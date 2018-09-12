@@ -56,3 +56,7 @@ Após estar logado:
 14) Metadata - preencher as informações do paper. Das informações opcionais, preencher apenas o campo "Comments". Como no exemplo a seguir:
 
 [[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/metadata.png]]
+
+15) Clicar em "Save and Cntinue" no canto direito da página.
+
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/save_and_continue.png]]
