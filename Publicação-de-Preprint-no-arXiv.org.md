@@ -3,4 +3,4 @@
 
 Após estar logado:
 3) Clicar em New Submission.
-  * [PPT](images/new_submission.jpg)
+  * [New Submission](images/new_submission.png)
