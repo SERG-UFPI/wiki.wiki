@@ -78,7 +78,7 @@ ggplot(dfchart, aes(category, value)) +
 
 A figura a seguir exibe o boxplot gerado:
 
-[[https://github.com/aserg-ufmg/wiki/blob/master/images/ExampleGraph.png]]
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/Preprint/ExampleGraph.png]]
 
 ### 2º Gerando o vioplot ###
 
