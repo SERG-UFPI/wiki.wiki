@@ -3,6 +3,6 @@
 
 Após estar logado:
 
-3) Clicar em New Submission.
+3) Clicar em Start New Submission.
 
 [[https://github.com/aserg-ufmg/wiki/blob/master/images/new_submission.png]]
