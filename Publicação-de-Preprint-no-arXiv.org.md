@@ -40,3 +40,11 @@ Após estar logado:
 10.2) Clicar em escolher arquivo e escolher o ZIP do overleaf criado. Depois clicar em "Upload file".
 
 [[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/add_files.png]]
+
+11) Clicar em "Continue: Process Files" no canto direito da página.
+
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/continue_process_files.png]]
+
+12) Submission Processing - Clicar no botão "View" e verificar se está tudo ok.
+
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/submission_processing.png]]
