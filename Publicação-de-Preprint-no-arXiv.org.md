@@ -6,3 +6,11 @@ Após estar logado:
 3) Clicar em Start New Submission.
 
 [[https://github.com/aserg-ufmg/wiki/blob/master/images/new_submission.png]]
+
+4) Marcar a caixa de seleção: "I certify that the above information is correct." 
+
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/verify_contact_information.png]]
+
+5) Authorship - clicar na primeira opção: "I am submitting as an author of this article"
+
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/authorship.png]]
