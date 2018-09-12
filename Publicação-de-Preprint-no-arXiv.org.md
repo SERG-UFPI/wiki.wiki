@@ -64,3 +64,7 @@ Após estar logado:
 16) Clicar no botão "Add".
 
 [[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/preview.png]]
+
+17) Clicar no botão "View Article" e verificar se está tudo ok. Estando tudo certo, clicar em "Submit".
+
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/submit.png]]
