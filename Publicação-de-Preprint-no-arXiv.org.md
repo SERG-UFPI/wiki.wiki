@@ -17,8 +17,8 @@ Após estar logado:
 
 6) License Statement - escolher a primeira opção (exclusivamente)
 
-[[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/license_statemente.png]]
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/license_statement.png]]
 
 7) Policy Statement - Marcar a caixa de seleção: "I agree to the above policies."
 
-[[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/policy_statemente.png]]
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/policy_statement.png]]
