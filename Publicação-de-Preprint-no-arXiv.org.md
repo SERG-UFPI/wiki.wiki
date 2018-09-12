@@ -5,4 +5,4 @@ Após estar logado:
 
 3) Clicar em New Submission.
 
-![alt text](images/new_submission.png)
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/new_submission.png]]
