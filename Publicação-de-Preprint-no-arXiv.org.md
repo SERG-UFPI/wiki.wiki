@@ -3,4 +3,4 @@
 
 Após estar logado:
 3) Clicar em New Submission.
-  * [New Submission](images/new_submission.png)
+![alt text](images/new_submission.png)
