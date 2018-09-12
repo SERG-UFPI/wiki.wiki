@@ -48,3 +48,11 @@ Após estar logado:
 12) Submission Processing - Clicar no botão "View" e verificar se está tudo ok.
 
 [[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/submission_processing.png]]
+
+13) Clicar em "Continue" no canto direito da tela.
+
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/continue.png]]
+
+14) Metadata - preencher as informações do paper. Das informações opcionais, preencher apenas o campo "Comments". Como no exemplo a seguir:
+
+[[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/metadata.png]]
