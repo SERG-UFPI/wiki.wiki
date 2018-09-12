@@ -68,3 +68,5 @@ Após estar logado:
 17) Clicar no botão "View Article" e verificar se está tudo ok. Estando tudo certo, clicar em "Submit".
 
 [[https://github.com/aserg-ufmg/wiki/blob/master/images/preprint/submit.png]]
+
+18) E-mail de confirmação: primeiro você receberá um e-mail confirmando a submissão. Dentro de 24h enviarão outro e-mail com o link da publicação do paper no arXiv.org.
