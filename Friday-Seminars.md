@@ -29,7 +29,7 @@
 * 26/05 - Ensaio da ICSR e comentários da ICSE/MSR/OSS.
   * Presenters: Leonardo Silva e Marco Tulio
 
-* 07/04 -[Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ICSE_2017_paper_382.pdf‎ | Beyond API Signatures: Behavioral Backward Incompatibilities of Java Software Libraries]], Mostafa et al., ICSE 2017.
+* 07/04 -[Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ICSE_2017_paper_382.pdf‎) | Beyond API Signatures: Behavioral Backward Incompatibilities of Java Software Libraries]], Mostafa et al., ICSE 2017.
   * Presenter: Gleison
   * Slides ([Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Seminario-07-04-2017.pdf‎)
 
@@ -280,7 +280,7 @@
   * Presenter: Tamara Mendes
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/JavaScript.pdf)
 
-* 30/05 - [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ASE13-HIST-Camera.pdf | Detecting bad smells in source code using change history information]] by Palomba, F., Bavota, G., Penta, M. D., Oliveto, R., de Lucia, A., and Poshyvanyk, D. , ASE 2013.
+* 30/05 - [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ASE13-HIST-Camera.pdf) | Detecting bad smells in source code using change history information]] by Palomba, F., Bavota, G., Penta, M. D., Oliveto, R., de Lucia, A., and Poshyvanyk, D. , ASE 2013.
   * Presenter: Luciana Lourdes
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/badSmellSlides.pdf)
 
@@ -303,7 +303,7 @@
   * Presenter: Danilo
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/2014-04-11-aserg-detect-and-describe-high-level-actions.pdf)
 
-* 07/03 - [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ease2014.pdf‎ | Automatic metric thresholds derivation for code smell detection]], by Fontana et al., EASE 2014
+* 07/03 - [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ease2014.pdf)‎ | Automatic metric thresholds derivation for code smell detection]], by Fontana et al., EASE 2014
   * Presenter: Paloma
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/EASE-03072014.pdf)
 
@@ -555,7 +555,7 @@
   * Presenter: Luciana
   * Slides
 
-* 26/Sep - [http://www.sig.eu/blobs/Research/Scientific%20publication/SQM2010-StandardizedCodeQuality.pdf | Standardized code quality benchmarking for improving software maintainability], by Baggen et al., Software Quality Journal, 2011. 
+* 26/Sep - [http://www.sig.eu/blobs/Research/Scientific%20publication/SQM2010-StandardizedCodeQuality.pdf) | Standardized code quality benchmarking for improving software maintainability], by Baggen et al., Software Quality Journal, 2011. 
   * Presenter:  Paloma
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2011_2/ApresentaçãoPaloma26092011.pdf)
 
