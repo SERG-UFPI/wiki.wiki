@@ -54,7 +54,7 @@
 
 * 27/01 - [http://10.1109/ICSM.2015.7332476 What are the Characteristics of High-Rated Apps? A Case Study on Free Android Applications], Meiyappan Nagappan et al., ICSME 2015.
   * Presenter: Hudson
-  * Slides ([Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/seminario_hudson_jan2017.pdf |pdf]] | [https://docs.google.com/presentation/d/1_x1byAxFEpWlaiIf0sgqE8XHNkTEYisD5ic1VS1EV7g/edit?usp=sharing google docs])
+  * Slides ([Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/seminario_hudson_jan2017.pdf) | (https://docs.google.com/presentation/d/1_x1byAxFEpWlaiIf0sgqE8XHNkTEYisD5ic1VS1EV7g/edit?usp=sharing google docs)
 
 ## 2016/2 (7 seminars)
 
@@ -96,7 +96,7 @@
 
 * 10/06 - [http://dx.doi.org/10.1145/2884781.2884806 Overcoming Open Source Project Entry Barriers with a Portal for Newcomers], Steinmacher et al., ICSE 2016.
   * Presenter: Henrique
-  * Slides: [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Henrique_Presentation_Steinmacher_ICSE-16.pdf‎‎| PDF]] | [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Henrique_Presentation_Steinmacher_ICSE-16.pptx‎‎| PPTX]]
+  * Slides: [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Henrique_Presentation_Steinmacher_ICSE-16.pdf‎‎) | [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Henrique_Presentation_Steinmacher_ICSE-16.pptx‎‎)
 
 * 20/05 - [http://sites.google.com/site/metci20152/ Planejamento de surveys e questionários], Curso de Metodologia Científica, Jacques Sauve, UFCG.
   * Presenter: Marco Tulio
@@ -375,8 +375,8 @@
 * 05/Jul - Clustering Bug Reports (research status seminar)
   * Presenter: Henrique
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/HenriqueRocha_ResearchStatusSeminar_presentation.pdf‎)
-  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/HenriqueRocha_ResearchStatusSeminar.pdf | Folhetos (2 slides por página)]]
-  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/HenriqueRochaPosterELASES.pdf | ELA-ES Poster]]
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/HenriqueRocha_ResearchStatusSeminar.pdf)
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/HenriqueRochaPosterELASES.pdf)
 
 * 05/Jul - [http://swerl.tudelft.nl/twiki/pub/Main/TechnicalReports/TUD-SERG-2011-031-a.pdf Quantifying the Encapsulation of Implemented Software Architectures], by Eric Bouwers, Arie van Deursen, Joost Visser
   * Presenter: Danilo
@@ -428,7 +428,7 @@
 
 * 01/Feb - Data mining and Information Retrieval Algorithms: Applications in Software Engineering
   * Presenters: Hudson and Gustavo
-  * Slides: [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ Apresentacao_01.02.13_Hudson.pdf | Hudson]], [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ Apresentacao_01.02.13_Gustavo.pdf‎ | Gustavo]]
+  * Slides: [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ Apresentacao_01.02.13_Hudson.pdf), [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ Apresentacao_01.02.13_Gustavo.pdf‎)
 
 ## 2012/2nd Semester (9 seminars)
 * 30/Nov - Uncovering The Shape of Java Software
