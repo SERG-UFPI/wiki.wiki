@@ -31,34 +31,34 @@
 
 * 07/04 -[Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ICSE_2017_paper_382.pdf‎) | Beyond API Signatures: Behavioral Backward Incompatibilities of Java Software Libraries]], Mostafa et al., ICSE 2017.
   * Presenter: Gleison
-  * Slides ([Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Seminario-07-04-2017.pdf‎)
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Seminario-07-04-2017.pdf‎)
 
-* 03/04 - [http://dl.acm.org/citation.cfm?id=3097389‎  Classifying Developers into Core and Peripheral: An Empirical Study on Count and Network Metrics], Joblin et al., ICSE 2017.
+* 03/04 - (http://dl.acm.org/citation.cfm?id=3097389)‎  Classifying Developers into Core and Peripheral: An Empirical Study on Count and Network Metrics], Joblin et al., ICSE 2017.
   * Presenter: Guilherme
-  * Slides ([Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Guilherme_seminario2017.pdf)
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Guilherme_seminario2017.pdf)
 
 * 31/03 - Seminários de apresentação de trabalhos de IC
   * Presenters: Paulo e Mariane
 
-* 17/03 - [http://222.252.30.203:8888/bitstream/123456789/10288/1/Software%20engineering%20IEEE.Vol.34.Iss.3.A.2.pdf Effective Software Merging in the Presence of Object-Oriented Refactorings], Danny Dig et al., TSE, v. 34, n. 3, 2008.
+* 17/03 - (http://222.252.30.203:8888/bitstream/123456789/10288/1/Software%20engineering%20IEEE.Vol.34.Iss.3.A.2.pdf) Effective Software Merging in the Presence of Object-Oriented Refactorings], Danny Dig et al., TSE, v. 34, n. 3, 2008.
   * Presenter: Danilo
-  * Slides ([Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Seminar-2017-03-17-Danilo.pdf)
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Seminar-2017-03-17-Danilo.pdf)
 
-* 10/03 - [http://www.amiangshu.com/papers/OTC-ICSE-2017.pdf Understanding the Impressions, Motivations, and Barriers of One Time Code Contributors to FLOSS Projects: A Survey], Amanda Lee et al., ICSE 2017.
+* 10/03 - (http://www.amiangshu.com/papers/OTC-ICSE-2017.pdf) Understanding the Impressions, Motivations, and Barriers of One Time Code Contributors to FLOSS Projects: A Survey], Amanda Lee et al., ICSE 2017.
   * Presenter: Jailton
-  * Slides ([Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Seminario-10-03-2017.pdf‎)
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Seminario-10-03-2017.pdf‎)
 
 * 03/02 -
   * Presenter: Mivian
   * Slides
 
-* 27/01 - [http://10.1109/ICSM.2015.7332476 What are the Characteristics of High-Rated Apps? A Case Study on Free Android Applications], Meiyappan Nagappan et al., ICSME 2015.
+* 27/01 - (http://10.1109/ICSM.2015.7332476) What are the Characteristics of High-Rated Apps? A Case Study on Free Android Applications], Meiyappan Nagappan et al., ICSME 2015.
   * Presenter: Hudson
-  * Slides ([Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/seminario_hudson_jan2017.pdf) | (https://docs.google.com/presentation/d/1_x1byAxFEpWlaiIf0sgqE8XHNkTEYisD5ic1VS1EV7g/edit?usp=sharing google docs)
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/seminario_hudson_jan2017.pdf) | (https://docs.google.com/presentation/d/1_x1byAxFEpWlaiIf0sgqE8XHNkTEYisD5ic1VS1EV7g/edit?usp=sharing google docs)
 
 ## 2016/2 (7 seminars)
 
-* 04/11 - [http://doi.org/10.1145/2983990.2984018 Purposes, Concepts, Misfits, and a Redesign of Git], Daniel Jackson et al., SPLASH 2016.
+* 04/11 - (http://doi.org/10.1145/2983990.2984018) Purposes, Concepts, Misfits, and a Redesign of Git], Daniel Jackson et al., SPLASH 2016.
   * Presenter: Joao Eduardo
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Seminario_aserg_04_11_2016_Joao.pdf)
 
@@ -66,102 +66,102 @@
   * Presenter: Gleison
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ReactionDeprecated.pdf)
 
-* 30/09 - [http://dx.doi.org/10.1109/SANER.2016.18 An Empirical Study on the Use of CSS Preprocessors], NIkolaos Tsantalis et al., SANER 2016.
+* 30/09 - (http://dx.doi.org/10.1109/SANER.2016.18) An Empirical Study on the Use of CSS Preprocessors], NIkolaos Tsantalis et al., SANER 2016.
   * Presenter: Sergio
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Seminario_aserg_css_preprocessors.pdf)
 
 * 16/09 - Ensaios CBSoft
 
-* 09/09 - [http://doi.ieeecomputersociety.org/10.1109/SANER.2016.68 More Common Than You Think: An In-depth Study of Casual Contributors], Gustavo Pinto et al., SANER 2016.
+* 09/09 - (http://doi.ieeecomputersociety.org/10.1109/SANER.2016.68) More Common Than You Think: An In-depth Study of Casual Contributors], Gustavo Pinto et al., SANER 2016.
   * Presenter: Jailton
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Seminario_9_9_2016_Jailton.pdf)
 
-* 19/08 - [http://doi.org/10.1145/2950290.2950325 How to Break an API: Cost Negotiation and Community Values in Three Software Ecosystems], Christian Kästner et al., FSE 2016 
+* 19/08 - (http://doi.org/10.1145/2950290.2950325) How to Break an API: Cost Negotiation and Community Values in Three Software Ecosystems], Christian Kästner et al., FSE 2016 
   * Presenter: Laerte Xavier
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Seminario_Laerte.pdf)
 
-* 12/08 - [http://dx.doi.org/10.1145/2884781.2884851 Quantifying and Mitigating Turnover-Induced Knowledge Loss: Case Studies of Chrome and a Project at Avaya], Peter Rigby et al., ICSE 2016.
+* 12/08 - (http://dx.doi.org/10.1145/2884781.2884851) Quantifying and Mitigating Turnover-Induced Knowledge Loss: Case Studies of Chrome and a Project at Avaya], Peter Rigby et al., ICSE 2016.
   * Presenter: Mivian
   * Slides
 
 ## 2016/1 (12 seminars)
 
-* 08/07 - [http://cs.au.dk/fileadmin/site_files/cs/Masters_and_diplomas/MortenPassowOdgaard.pdf JavaScript Type Inference Using Dynamic Analysis], Morten Passow Odgaard, Master Thesis 2014 
+* 08/07 - (http://cs.au.dk/fileadmin/site_files/cs/Masters_and_diplomas/MortenPassowOdgaard.pdf) JavaScript Type Inference Using Dynamic Analysis], Morten Passow Odgaard, Master Thesis 2014 
   * Presenter: Leonardo Humberto
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/JavaScript_Type_Inference_Using_Dynamic_Analysis.pdf)
 
-* 01/07 - [http://link.springer.com/article/10.1007/s10664-016-9436-6 Why and how developers fork what from whom in GitHub] Jiang et. al., Empirical Software Engineering 2016
+* 01/07 - (http://link.springer.com/article/10.1007/s10664-016-9436-6) Why and how developers fork what from whom in GitHub] Jiang et. al., Empirical Software Engineering 2016
   * Presenter: Hudson
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Why and how developers fork what from whom in GitHub.pdf)
 
-* 10/06 - [http://dx.doi.org/10.1145/2884781.2884806 Overcoming Open Source Project Entry Barriers with a Portal for Newcomers], Steinmacher et al., ICSE 2016.
+* 10/06 - (http://dx.doi.org/10.1145/2884781.2884806) Overcoming Open Source Project Entry Barriers with a Portal for Newcomers], Steinmacher et al., ICSE 2016.
   * Presenter: Henrique
   * Slides: [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Henrique_Presentation_Steinmacher_ICSE-16.pdf‎‎) | [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Henrique_Presentation_Steinmacher_ICSE-16.pptx‎‎)
 
-* 20/05 - [http://sites.google.com/site/metci20152/ Planejamento de surveys e questionários], Curso de Metodologia Científica, Jacques Sauve, UFCG.
+* 20/05 - (http://sites.google.com/site/metci20152/) Planejamento de surveys e questionários], Curso de Metodologia Científica, Jacques Sauve, UFCG.
   * Presenter: Marco Tulio
 
 * 13/05 - Towards a Better Understanding of Variability Evolution, PhD thesis, Waterloo, 2015.
   * Presenter: Leonardo Passos
 
-* 15/04 - [http://alexandria.tue.nl/repository/books/719849.pdf Eclipse API Usage: The Good and The Bad] Businge, John et al., SQM 2012
+* 15/04 - (http://alexandria.tue.nl/repository/books/719849.pdf) Eclipse API Usage: The Good and The Bad] Businge, John et al., SQM 2012
   * Presenter: Gleison
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/EclipseGoodBad.pdf‎)
 
-* 08/04 - [http://mir.cs.illinois.edu/marinov/publications/DigETAL06RefactorCrawler.pdf Automated Detection of Refactorings in Evolving Components] Dig, Danny et al., ECOOP 2006
+* 08/04 - (http://mir.cs.illinois.edu/marinov/publications/DigETAL06RefactorCrawler.pdf) Automated Detection of Refactorings in Evolving Components] Dig, Danny et al., ECOOP 2006
   * Presenter: Danilo
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/seminar-danilo-2016-1.pdf)
 
-* 01/04 - [http://ccywch.github.io/chenchunyang.github.io/publication/analogical_libraries.pdf What is Spain's Paris? Mining Analogical Libraries in Q&A Discussions] Chunyang Chen et. al., SANER 2016
+* 01/04 - (http://ccywch.github.io/chenchunyang.github.io/publication/analogical_libraries.pdf) What is Spain's Paris? Mining Analogical Libraries in Q&A Discussions] Chunyang Chen et. al., SANER 2016
   * Presenter: Jailton
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Reuniao_ASERG_01-04-2016.pdf)
 
-* 16/03  - [http://homepages.dcc.ufmg.br/~mtov/pub/2015-scam.pdf Recording and Replaying System Specific, Source Code Transformations], SCAM 2015.
+* 16/03  - (http://homepages.dcc.ufmg.br/~mtov/pub/2015-scam.pdf) Recording and Replaying System Specific, Source Code Transformations], SCAM 2015.
   * Presenter: Gustavo Santos
 
-* 11/03 - [http://dx.doi.org/10.1145/2786805.2786870 Impact of developer turnover on quality in open-source software] Foucault et al., FSE 2015.
+* 11/03 - (http://dx.doi.org/10.1145/2786805.2786870) Impact of developer turnover on quality in open-source software] Foucault et al., FSE 2015.
   * Presenter: Guilherme Avelino
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/turnover.pdf)
 
-* 04/03 - [http://dx.doi.org/10.1145/1985793.1985860 Ownership, experience and defects: a fine-grained study of authorship] Prem Devanbu et al., ICSE 2011.
+* 04/03 - (http://dx.doi.org/10.1145/1985793.1985860) Ownership, experience and defects: a fine-grained study of authorship] Prem Devanbu et al., ICSE 2011.
   * Presenter: Mivian
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ASERG_04_03.pdf)
 
 * 12/02 - Seminário de abertura do semestre
   * Presenter: Marco Tulio
-  * [https://docs.google.com/presentation/d/1ih78pXtTlEIKFLB2vTjD-Cjz6M4ds-HeTtizz-5_8XQ/edit?usp=sharing Slides]
+  * [Slides](https://docs.google.com/presentation/d/1ih78pXtTlEIKFLB2vTjD-Cjz6M4ds-HeTtizz-5_8XQ/edit?usp=sharing Slides)
 
 ## 2015/2 (9 seminars)
 
-* 03/12 - [http://dx.doi.org/10.1145/2568225.2568302 Mining interprocedural, data-oriented usage patterns in JavaScript web applications] Nguyen et al., ICSE 2014.
+* 03/12 - (http://dx.doi.org/10.1145/2568225.2568302) Mining interprocedural, data-oriented usage patterns in JavaScript web applications] Nguyen et al., ICSE 2014.
   * Presenter: Leonardo Humberto
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Icse2014-JSMiner-slides-aserg.pdf‎)
 
-* 27/11 - [http://dx.doi.org/10.1109/TSE.2014.2367027 The Impact of API Change- and Fault-Proneness on the User Ratings of Android Apps] Bavota, Gabriele, et al., TSE 2015
+* 27/11 - (http://dx.doi.org/10.1109/TSE.2014.2367027) The Impact of API Change- and Fault-Proneness on the User Ratings of Android Apps] Bavota, Gabriele, et al., TSE 2015
   * Presenter: Gleison
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ImpactAPIChange.pdf) 
 
-* 20/11 - [http://dx.doi.org/10.1145/2512207 Degree-of-knowledge: Modeling a developer's knowledge of code]. Fritz et al., ACM TOSEM 2014.
+* 20/11 - (http://dx.doi.org/10.1145/2512207) Degree-of-knowledge: Modeling a developer's knowledge of code]. Fritz et al., ACM TOSEM 2014.
   * Presenter: Guilherme Avelino
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/degree_of_knowledge.pdf)
 
-* 16/10 - [http://dl.acm.org/citation.cfm?id=1935826.1935925 The Tube over Time: Characterizing Popularity Growth of YouTube Videos]. Figueiredo et al., WSDM 2011
+* 16/10 - (http://dl.acm.org/citation.cfm?id=1935826.1935925) The Tube over Time: Characterizing Popularity Growth of YouTube Videos]. Figueiredo et al., WSDM 2011
   * Presenter: Hudson
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Apresentacao seminarios hudson.pdf)
 
-* 09/10 - [http://dx.doi.org/10.1109/ICSM.2013.25 An Analysis of Machine Learning Algorithms for Condensing Reverse Engineered Class Diagrams]. Osman et al., ICSM 2013.
+* 09/10 - (http://dx.doi.org/10.1109/ICSM.2013.25) An Analysis of Machine Learning Algorithms for Condensing Reverse Engineered Class Diagrams]. Osman et al., ICSM 2013.
   * Presenter: Tamara
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Machine_Learning_Algorithms_for_Condensing_Class_Diagrams.pdf‎)
 
-* 25/09 - [https://www.researchgate.net/publication/279196437_In_Dependencies_We_Trust_How_vulnerable_are_dependencies_in_software_modules In Dependencies We Trust: How vulnerable are dependencies in software modules?], Joseph Hejderup, MSc thesis,  Delft University, 2015.
+* 25/09 - (https://www.researchgate.net/publication/279196437_In_Dependencies_We_Trust_How_vulnerable_are_dependencies_in_software_modules In Dependencies We Trust: How vulnerable are dependencies in software modules?], Joseph Hejderup, MSc thesis,  Delft University, 2015.
   * Presenter: Jailton
   * Slides
 
-* 18/09 - [http://dx.doi.org/10.1109/ICSE.2015.55 Work Practices and Challenges in Pull-Based. Development: The Integrator's Perspective]. Georgios Gousios et al., ICSE 2015
+* 18/09 - (http://dx.doi.org/10.1109/ICSE.2015.55) Work Practices and Challenges in Pull-Based. Development: The Integrator's Perspective. Georgios Gousios et al., ICSE 2015
   * Presenter: Miguel
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Work_Practices_and_Challenges_in_Pull-Based_Development-_The_Integrator’s_Perspective.pdf‎)
 
-* 04/09 - [http://dx.doi.org/10.1109/ICSM.2008.4658077 Constructive Architecture Compliance Checking: An Experiment on Support by Live Feedback]. Jens Knodel, ICSM 2008.
+* 04/09 - (http://dx.doi.org/10.1109/ICSM.2008.4658077) Constructive Architecture Compliance Checking: An Experiment on Support by Live Feedback]. Jens Knodel, ICSM 2008.
   * Presenter: Sandalo
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Apresentação-save-live.pdf)
 
@@ -171,11 +171,11 @@
 
 ## 2015/1st Semester (14 seminars)
 
-* 10/07 - [http://dl.acm.org/citation.cfm?doid=2597073.2597110 Mining questions about software energy consumption], Fernando Castor et al., MSR 2014
+* 10/07 - (http://dl.acm.org/citation.cfm?doid=2597073.2597110) Mining questions about software energy consumption], Fernando Castor et al., MSR 2014
   * Presenter: Leonardo Humberto
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/MiningQuestions-CastorUFPE-MSR14.pdf)
 
-* 03/07 -  [http://10.1109/ICSM.2015.7332476 What are the Characteristics of High-Rated Apps? A Case Study on Free Android Applications], Meiyappan Nagappan et al., ICSME 2015.
+* 03/07 -  (http://10.1109/ICSM.2015.7332476) What are the Characteristics of High-Rated Apps? A Case Study on Free Android Applications], Meiyappan Nagappan et al., ICSME 2015.
   * Presenter: Hudson
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Hudson 2015 1.pdf)
 
@@ -194,15 +194,15 @@
   * Presenter: Rodrigo
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Ifdef_love_hate_rel_15_05_2015.pdf)
 
-* 08/05 - [http://doi.ieeecomputersociety.org/10.1109/TSE.2014.2318734 An Empirical Study of Refactoring Challenges and Benefits at Microsoft], Thomas Zimmermann et al., IEEE TSE 2014.
+* 08/05 - (http://doi.ieeecomputersociety.org/10.1109/TSE.2014.2318734) An Empirical Study of Refactoring Challenges and Benefits at Microsoft], Thomas Zimmermann et al., IEEE TSE 2014.
   * Presenter: Danilo
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/refactoring-challenges-08-05-2015.pdf)
 
-* 10/04 - [http://www.infosun.fim.uni-passau.de/publications/docs/JoMaAp+15.pdf From Developer Networks to Verified Communities: A Fine-Grained Approach], Sven Apel et al., ICSE 2015
+* 10/04 - (http://www.infosun.fim.uni-passau.de/publications/docs/JoMaAp+15.pdf) From Developer Networks to Verified Communities: A Fine-Grained Approach], Sven Apel et al., ICSE 2015
   * Presenter: Guilherme
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Presentation-10-04-15.pdf‎)
 
-* 27/03 - [http://salt.ece.ubc.ca/publications/frolin_icse15.html Detecting Inconsistencies in JavaScript MVC Applications], Ali Mesbah et al., ICSE 2015
+* 27/03 - (http://salt.ece.ubc.ca/publications/frolin_icse15.html) Detecting Inconsistencies in JavaScript MVC Applications], Ali Mesbah et al., ICSE 2015
   * Presenter: Miguel
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Detecting_Inconsistencies_in_JavaScript.pdf)
 
@@ -210,15 +210,15 @@
   * Presenter: Sândalo Bessa
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/asml.pdf)
 
-* 13/03 - [http://dx.doi.org/10.1109/TSE.2012.74 What Industry Needs from Architectural Languages: A Survey], Patricia Lago et al., IEEE TSE 2013.
+* 13/03 - (http://dx.doi.org/10.1109/TSE.2012.74) What Industry Needs from Architectural Languages: A Survey], Patricia Lago et al., IEEE TSE 2013.
   * Presenter: Sândalo Bessa
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/apresentação-survey.pdf)
 
-* 20/02 - [http://dl.acm.org/citation.cfm?id=2486879 An Empirical Study on the Developers’ Perception of Software Coupling], Gabriele Bavota et al., ICSE 2013 
+* 20/02 - (http://dl.acm.org/citation.cfm?id=2486879) An Empirical Study on the Developers’ Perception of Software Coupling], Gabriele Bavota et al., ICSE 2013 
   * Luciana
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ICSE'13.Coupling_slides_bavota.pdf)
 
-* 06/02 - [http://dx.doi.org/10.1145/2393596.2393662 How do developers react to API deprecation?: the case of a smalltalk ecosystem], Romain Robbes et al., FSE 2012.
+* 06/02 - (http://dx.doi.org/10.1145/2393596.2393662) How do developers react to API deprecation?: the case of a smalltalk ecosystem], Romain Robbes et al., FSE 2012.
   * Presenter: Andre Hora
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ecosystem.pdf)
 
@@ -227,27 +227,27 @@
 
 ## 2014/2nd Semester (11 seminars)
 
-* 11/12 - [http://www.dcc.ufmg.br/~mtov/pub/2015_saner.pdf Does JavaScript Software Embrace Classes?], SANER 2015.
+* 11/12 - (http://www.dcc.ufmg.br/~mtov/pub/2015_saner.pdf) Does JavaScript Software Embrace Classes?], SANER 2015.
   * Presenter: Leonardo Humberto
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/JSClassFinder.pdf)
 
-* 05/12 - [http://dx.doi.org/10.1145/2393596.2393662 How do developers react to API deprecation?: the case of a smalltalk ecosystem], Romain Robbes, FSE 2012.
+* 05/12 - (http://dx.doi.org/10.1145/2393596.2393662) How do developers react to API deprecation?: the case of a smalltalk ecosystem], Romain Robbes, FSE 2012.
   * Presenter: Hudson
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Lungu-robbesapideprecation-121212033030-phpapp01.pdf)
 
-* 14/11 - [http://dl.acm.org/citation.cfm?doid=2597073.2597074 The promises and perils of mining GitHub], Eirini Kalliamvakou, MSR 2014.
+* 14/11 - (http://dl.acm.org/citation.cfm?doid=2597073.2597074) The promises and perils of mining GitHub], Eirini Kalliamvakou, MSR 2014.
   * Presenter: Guilherme
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Seminario_-_The_Promises_and_Perils_of_Mining_GitHub.pdf)
 
-* 31/10 - [http://dl.acm.org/citation.cfm?doid=2568225.2568305 Software engineering at the speed of light: how developers stay current using twitter], Margaret-Anne Storey, ICSE 2014.
+* 31/10 - (http://dl.acm.org/citation.cfm?doid=2568225.2568305) Software engineering at the speed of light: how developers stay current using twitter], Margaret-Anne Storey, ICSE 2014.
   * Presenter: Izabela (UFCG)
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Seminário_Izabela_-_artigo_Twitter.pdf)
 
-* 24/10 - [http://dl.acm.org/citation.cfm?doid=2661136.2661158 Getting to Flow in Software Development], Gail C. Murphy, Onward/Splash 2014.
+* 24/10 - (http://dl.acm.org/citation.cfm?doid=2661136.2661158) Getting to Flow in Software Development], Gail C. Murphy, Onward/Splash 2014.
   * Presenter: Henrique
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/GettingToFlowInSD.ppt)
 
-* 10/10 - [http://gsd.uwaterloo.ca/sites/default/files/models06.pdf Framework-Specific Modeling Languages with Round-Trip Engineering], Krzysztof Czarnecki, Models 2006.
+* 10/10 - (http://gsd.uwaterloo.ca/sites/default/files/models06.pdf) Framework-Specific Modeling Languages with Round-Trip Engineering], Krzysztof Czarnecki, Models 2006.
   * Presenter: Sândalo Bessa 
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Apresentação FSML.pdf)
 
@@ -288,18 +288,18 @@
   * Presenter: Sândalo Bessa
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/slides_ddd.pdf)
 
-* 09/05 - [http://dl.acm.org/citation.cfm?id=1391986 Power laws in Software] by Louridas et al. ACM Transactions on Software Engineering and Methodology 2008
+* 09/05 - (http://dl.acm.org/citation.cfm?id=1391986) Power laws in Software] by Louridas et al. ACM Transactions on Software Engineering and Methodology 2008
   * Presenter: Rodrigo
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ASERG_-_Power_Laws_in_Software.pdf‎)
 
 * 30/Apr - Agile software profiling, visualization, and experience with industry
   * Presenter: Alexandre Bergel (DCC/Univ. Chile)
 
-* 25/Apr - [http://doi.ieeecomputersociety.org/10.1109/TSE.2006.66 Discovering Architectures from Running Systems]
+* 25/Apr - (http://doi.ieeecomputersociety.org/10.1109/TSE.2006.66) Discovering Architectures from Running Systems]
   * Presenter: Leonardo Humberto
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/DiscotectIEEE2006.pdf)
 
-* 11/04 - [http://dx.doi.org/10.1145/1985793.1985808 Automatically Detecting and Describing High Level Actions within Methods]
+* 11/04 - (http://dx.doi.org/10.1145/1985793.1985808) Automatically Detecting and Describing High Level Actions within Methods]
   * Presenter: Danilo
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/2014-04-11-aserg-detect-and-describe-high-level-actions.pdf)
 
@@ -307,7 +307,7 @@
   * Presenter: Paloma
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/EASE-03072014.pdf)
 
-* 21/02 - [http://dx.doi.org/10.1109/ICSM.2013.39 The Evolution of Project Inter-dependencies in a Software Ecosystem: The Case of Apache]
+* 21/02 - (http://dx.doi.org/10.1109/ICSM.2013.39) The Evolution of Project Inter-dependencies in a Software Ecosystem: The Case of Apache]
   * Presenter: Rodrigo
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Seminar_ASERG_21-02-2014_Evolution_of_Software_Ecosystems.pdf‎)
 
@@ -317,43 +317,43 @@
 
 ## 2013/2nd Semester (13 seminars)
 
-* 13/Dec - [http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1463228 Mining version histories to guide software changes], Zeller and Zimmerman, IEEE TSE, 2005.
+* 13/Dec - (http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1463228) Mining version histories to guide software changes], Zeller and Zimmerman, IEEE TSE, 2005.
   * Presenter: Luciana
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Mining_Version_histories.ppt )‎
 
-* 06/Dec - [http://www.ricardoterra.com.br/public_files/aula_english_writing_tips.pdf Latex and English Writing Tips] by Ricardo Terra
+* 06/Dec - (http://www.ricardoterra.com.br/public_files/aula_english_writing_tips.pdf) Latex and English Writing Tips] by Ricardo Terra
 
 * 29/Nov - Research Status Seminar - Related Work:
   * Papers:
-  * [http://dl.acm.org/citation.cfm?id=1368151 An approach to detecting duplicate bug reports using natural language and execution information], Tao Xie et al., ICSE 2008. 
-  * [http://dl.acm.org/citation.cfm?id=1269017 How Long will it Take to Fix This Bug?], Weiss et al., MSR 2007. 
-  * [http://dl.acm.org/citation.cfm?id=1134336 Who should fix this bug?], Anvik et al., ICSE 2006.  
+  * (http://dl.acm.org/citation.cfm?id=1368151) An approach to detecting duplicate bug reports using natural language and execution information], Tao Xie et al., ICSE 2008. 
+  * (http://dl.acm.org/citation.cfm?id=1269017) How Long will it Take to Fix This Bug?], Weiss et al., MSR 2007. 
+  * (http://dl.acm.org/citation.cfm?id=1134336) Who should fix this bug?], Anvik et al., ICSE 2006.  
   * Presenter: Henrique
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ResearchStatusRelatedWork_Henrique20131129.pdf )
 
 * 22/Nov - Delta Corpus Validation
   * Coordinator: Luciana
 
-* 08/Nov - [http://dx.doi.org/10.1145/1143997.1144315 Search-based determination of refactorings for improving the class structure of object-oriented systems], by Olaf Seng et al., GECCO 2006
+* 08/Nov - (http://dx.doi.org/10.1145/1143997.1144315) Search-based determination of refactorings for improving the class structure of object-oriented systems], by Olaf Seng et al., GECCO 2006
   * Presenter: Vitor
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/searchbased-presentation.pdf)
 
-* 01/Nov - [http://dx.doi.org/10.1016/j.jss.2011.05.016 Identification of Extract Method Refactoring Opportunities for the Decomposition of Methods], by N. Tsantalis and A. Chatzigeorgiou, JSS 2011.
+* 01/Nov - (http://dx.doi.org/10.1016/j.jss.2011.05.016) Identification of Extract Method Refactoring Opportunities for the Decomposition of Methods], by N. Tsantalis and A. Chatzigeorgiou, JSS 2011.
   * Presenter: Danilo
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/2013-11-01-extract-method.pdf)
 
-* 25/Oct - [http://ieeexplore.ieee.org/lpdocs/epic03/wrapper.htm?arnumber=6405249 What makes a good code example?: A study of programming Q&A in StackOverflow], by Seyed Nasehi, Jonathan Sillito, Frank Maurer, and Chris Burns, ICSM 2012
+* 25/Oct - (http://ieeexplore.ieee.org/lpdocs/epic03/wrapper.htm?arnumber=6405249) What makes a good code example?: A study of programming Q&A in StackOverflow], by Seyed Nasehi, Jonathan Sillito, Frank Maurer, and Chris Burns, ICSM 2012
   * Presenter: Hudson
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/WhatMakesAGoodCodeExample-presentation.pdf)
 
 * 20/Sep - Ensaio CBSoft Tools
   * Presenter: Hudson, Vitor, Maffort, Cesar, Rogel
 
-* 13/Sep - [http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5645559 Software Re-Modularization Based on Structural and Semantic Metrics], by Gabriele Bavota, Andrea De Lucia, Andrian Marcus, Rocco Oliveto, WCRE 210.
+* 13/Sep - (http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5645559) Software Re-Modularization Based on Structural and Semantic Metrics], by Gabriele Bavota, Andrea De Lucia, Andrian Marcus, Rocco Oliveto, WCRE 210.
   * Presenter: Gustavo
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Apresentacao_13.09.13.pdf)
 
-* 06/Sep - [http://www.slideshare.net/alexorso/how-to-get-my-paper-accepted-at-top-software-engineering-conferences How to Get My Paper Accepted at Top Software Engineering Conferences], by Alex Orso and Sebastian Uchitel
+* 06/Sep - (http://www.slideshare.net/alexorso/how-to-get-my-paper-accepted-at-top-software-engineering-conferences) How to Get My Paper Accepted at Top Software Engineering Conferences], by Alex Orso and Sebastian Uchitel
   * Presenter: Ricardo
   * Slides
 
@@ -361,7 +361,7 @@
   * Presenter: Paloma Oliveira
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ApresentaçãoPaloma2013.pdf)
 
-* 23/Ago - [http://www.sciencedirect.com/science/article/pii/S0167642312001499 Package layers identification in the presence of cyclic dependencies], by Jannik Laval, Nicolas Anquetil, Usman Bhatti, Stéphane Ducasse, Science of Computer Programming 2013.
+* 23/Ago - (http://www.sciencedirect.com/science/article/pii/S0167642312001499) Package layers identification in the presence of cyclic dependencies], by Jannik Laval, Nicolas Anquetil, Usman Bhatti, Stéphane Ducasse, Science of Computer Programming 2013.
   * Presenter: Cristiano Maffort
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/2013_2_maffort.pdf)
 
@@ -378,7 +378,7 @@
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/HenriqueRocha_ResearchStatusSeminar.pdf)
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/HenriqueRochaPosterELASES.pdf)
 
-* 05/Jul - [http://swerl.tudelft.nl/twiki/pub/Main/TechnicalReports/TUD-SERG-2011-031-a.pdf Quantifying the Encapsulation of Implemented Software Architectures], by Eric Bouwers, Arie van Deursen, Joost Visser
+* 05/Jul - (http://swerl.tudelft.nl/twiki/pub/Main/TechnicalReports/TUD-SERG-2011-031-a.pdf) Quantifying the Encapsulation of Implemented Software Architectures], by Eric Bouwers, Arie van Deursen, Joost Visser
   * Presenter: Danilo
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Danilo-quantifying-encapsulation.pdf‎)
 
@@ -386,11 +386,11 @@
   * Presenter: Andre Hora (INRIA Lille)
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/andre21062013.pdf)
 
-* 07/Jun - [http://people.ucalgary.ca/~sillito/work/fse2012.pdf Do Crosscutting Concerns Cause Modularity Problems?], by Robert J. Walker, Shreya Rawal, Jonathan Sillito
+* 07/Jun - (http://people.ucalgary.ca/~sillito/work/fse2012.pdf) Do Crosscutting Concerns Cause Modularity Problems?], by Robert J. Walker, Shreya Rawal, Jonathan Sillito
   * Presenter: Luciana
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/SeminarioLuciana.pdf)
 
-* 24/May - [http://dl.acm.org/citation.cfm?id=2451448 Modular specification and checking of structural dependencies], by Ralf Mitschke, Michael Eichberg, Mira Mezini, Alessandro Garcia and Isela Macia
+* 24/May - (http://dl.acm.org/citation.cfm?id=2451448) Modular specification and checking of structural dependencies], by Ralf Mitschke, Michael Eichberg, Mira Mezini, Alessandro Garcia and Isela Macia
   * Presenter: Leonardo
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/leonardo24.05.2013.pdf)
 
@@ -398,23 +398,23 @@
   * Presenter: Vitor
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/vitor26.04.2013.pdf)
 
-* 19/Abr - [http://dl.acm.org/citation.cfm?id=2337316 Synthesizing API usage examples], by Raymond P. L. Buse and Westley Weimer.
+* 19/Abr - (http://dl.acm.org/citation.cfm?id=2337316) Synthesizing API usage examples], by Raymond P. L. Buse and Westley Weimer.
   * Presenter: Hudson
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Hudson-19.04.13.pdf)
 
-* 05/Abr - [http://homepages.dcc.ufmg.br/~mtov/pub/2013_seke_archlint.pdf Mining Architectural Patterns Using Association Rules], by Cristiano Maffort, Marco Tulio Valente,Andre Hora, Nicolas Anquetil, Jonata Menezes
+* 05/Abr - (http://homepages.dcc.ufmg.br/~mtov/pub/2013_seke_archlint.pdf) Mining Architectural Patterns Using Association Rules], by Cristiano Maffort, Marco Tulio Valente,Andre Hora, Nicolas Anquetil, Jonata Menezes
   * Presenter: Maffort
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/MiningArchitectural.pdf)
 
-* 22/Mar - [http://dl.acm.org/citation.cfm?id=2119724 You can't control the unfamiliar: A study on the relations between aggregation techniques for software metrics], by Vasilescu, B.N., Serebrenik, A. & Brand, M.G.J. van den
+* 22/Mar - (http://dl.acm.org/citation.cfm?id=2119724) You can't control the unfamiliar: A study on the relations between aggregation techniques for software metrics], by Vasilescu, B.N., Serebrenik, A. & Brand, M.G.J. van den
   * Presenter: Paloma
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/Paloma22032013.pdf)
 
-* 01/Mar - [http://gsd.uwaterloo.ca/sites/default/files/rtp-lotufo-rafael-summarize-bug.pdf Modelling the 'Hurried' Bug Report Reading Process to Summarize Bug Reports], by Rafael Lotufo, Zeeshan Malik and Krzysztof Czarnecki.
+* 01/Mar - (http://gsd.uwaterloo.ca/sites/default/files/rtp-lotufo-rafael-summarize-bug.pdf) Modelling the 'Hurried' Bug Report Reading Process to Summarize Bug Reports], by Rafael Lotufo, Zeeshan Malik and Krzysztof Czarnecki.
   * Presenter: Henrique
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ModelingHurriedBugReports_slides.pdf)
 
-* 22/Feb - [http://dl.acm.org/citation.cfm?id=2372285 Method-level bug prediction], by Emanuel Giger and Marco D'Ambros and Martin Pinzger and Harald C Gall.
+* 22/Feb - (http://dl.acm.org/citation.cfm?id=2372285 Method-level bug prediction), by Emanuel Giger and Marco D'Ambros and Martin Pinzger and Harald C Gall.
   * Presenter: Cesar
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/2013_seminario_cesar.pdf)
 
@@ -422,13 +422,13 @@
   * Presenter: Marco Túlio 
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/2013_seminario_abertura.pdf)
 
-* 07/Feb - [http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=4752842&url=http%3A%2F%2Fieeexplore.ieee.org%2Fiel5%2F32%2F5061637%2F04752842.pdf%3Farnumber%3D4752842 Identification of Move Method Refactoring Opportunities], by Nikolaos Tsantalis and Alexander Chatzigeorgiou
+* 07/Feb - (http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=4752842&url=http%3A%2F%2Fieeexplore.ieee.org%2Fiel5%2F32%2F5061637%2F04752842.pdf%3Farnumber%3D4752842) Identification of Move Method Refactoring Opportunities], by Nikolaos Tsantalis and Alexander Chatzigeorgiou
   * Presenters: Vitor Sales
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/MoveOpportunites.pdf)
 
 * 01/Feb - Data mining and Information Retrieval Algorithms: Applications in Software Engineering
   * Presenters: Hudson and Gustavo
-  * Slides: [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ Apresentacao_01.02.13_Hudson.pdf), [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ Apresentacao_01.02.13_Gustavo.pdf‎)
+  * Slides: [Hudson](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ Apresentacao_01.02.13_Hudson.pdf), [Gustavo](https://github.com/aserg-ufmg/wiki/blob/master/seminars/xxxx_x/ Apresentacao_01.02.13_Gustavo.pdf‎)
 
 ## 2012/2nd Semester (9 seminars)
 * 30/Nov - Uncovering The Shape of Java Software
@@ -528,15 +528,15 @@
   * Presenter: Paloma
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2011_2/ApresentaçãoPaloma16122011.pdf)
 
-* 09/Dec - [http://dl.acm.org/citation.cfm?id=2318149 Evaluating defect prediction approaches: a benchmark and an extensive comparison], by Marco D'Ambros, Michele Lanza, Romain Robbes, EMSE 2011.
+* 09/Dec - (http://dl.acm.org/citation.cfm?id=2318149) Evaluating defect prediction approaches: a benchmark and an extensive comparison], by Marco D'Ambros, Michele Lanza, Romain Robbes, EMSE 2011.
   * Presenter: César
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2011_2/Seminario1.ppt.pdf)
 
-* 02/Dec - [http://dl.acm.org/citation.cfm?id=2032506 Mining evolution of object usage], by Andreas Zeller et al., ECOOP 2011.
+* 02/Dec - (http://dl.acm.org/citation.cfm?id=2032506) Mining evolution of object usage], by Andreas Zeller et al., ECOOP 2011.
   * Presenter: Maffort
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2011_2/MiningEvolutionofObjectUsage.pdf)
 
-* 18/Nov - [http://www.dsba.unisannio.it/Members/ceccarelli/bibliography/pdfs/ICSM-2010.pdf Using multivariate time series and association rules to detect logical change coupling: an empirical study], by Gerardo Canfora et al., ICSM 2010.
+* 18/Nov - (http://www.dsba.unisannio.it/Members/ceccarelli/bibliography/pdfs/ICSM-2010.pdf) Using multivariate time series and association rules to detect logical change coupling: an empirical study], by Gerardo Canfora et al., ICSM 2010.
   * Presenter: Henrique
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2011_2/ApresentacaoSeminario_Canfora_LogicalCoupling.pdf)
 
@@ -547,7 +547,7 @@
   * Presenter: Ricardo
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2011_2/20111021_terra.pdf)
 
-* 07/Oct - [http://dx.doi.org/10.1109/TSE.2006.117 Approximate structural context matching: an approach to recommend relevant examples], by Gail Murphy et al., IEEE TSE 2006.
+* 07/Oct - (http://dx.doi.org/10.1109/TSE.2006.117) Approximate structural context matching: an approach to recommend relevant examples], by Gail Murphy et al., IEEE TSE 2006.
   * Presenter: João Eduardo
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2011_2/Strathcona-slides.pdf)
 
@@ -555,7 +555,7 @@
   * Presenter: Luciana
   * Slides
 
-* 26/Sep - [http://www.sig.eu/blobs/Research/Scientific%20publication/SQM2010-StandardizedCodeQuality.pdf) | Standardized code quality benchmarking for improving software maintainability], by Baggen et al., Software Quality Journal, 2011. 
+* 26/Sep - (http://www.sig.eu/blobs/Research/Scientific%20publication/SQM2010-StandardizedCodeQuality.pdf) | Standardized code quality benchmarking for improving software maintainability], by Baggen et al., Software Quality Journal, 2011. 
   * Presenter:  Paloma
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2011_2/ApresentaçãoPaloma26092011.pdf)
 
@@ -563,7 +563,7 @@
   * Presenter:  Rógel
   * Slides
 
-* 09/Sep -  [http://dl.acm.org/citation.cfm?id=1831723 Learning from 6,000 projects: lightweight cross-project anomaly detection], by Andreas Zeller et al., ISSTA 2010. 
+* 09/Sep -  (http://dl.acm.org/citation.cfm?id=1831723) Learning from 6,000 projects: lightweight cross-project anomaly detection], by Andreas Zeller et al., ISSTA 2010. 
   * Presenter: Maffort
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2011_2/LearningFrom6000Projects.pdf)
 
