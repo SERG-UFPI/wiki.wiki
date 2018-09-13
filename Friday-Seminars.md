@@ -533,7 +533,6 @@
 
 * 02/Dec - [http://dl.acm.org/citation.cfm?id=2032506 Mining evolution of object usage], by Andreas Zeller et al., ECOOP 2011.
   * Presenter: Maffort
-  * [[media:MiningEvolutionofObjectUsage.pdf | Slides]]
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2011_2/MiningEvolutionofObjectUsage.pdf)
 
 * 18/Nov - [http://www.dsba.unisannio.it/Members/ceccarelli/bibliography/pdfs/ICSM-2010.pdf Using multivariate time series and association rules to detect logical change coupling: an empirical study], by Gerardo Canfora et al., ICSM 2010.
