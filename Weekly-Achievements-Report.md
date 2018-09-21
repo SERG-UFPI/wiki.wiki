@@ -25,5 +25,6 @@ http://icse.labsoft.dcc.ufmg.br/weeklyreports
 - Login into `icse.labsoft.dcc.ufmg.br` with a account with `sudo` permission
 - Check current status: `sudo service web2py-server status`
 - Stop the current service: `sudo service web2py-server stop`
+  - Get process id: `ps aux | grep web2py-server`
   - Alternatively, kill manually using `sudo kill -9 <process_id>`
 - Start a new service: `sudo service web2py-server start`
