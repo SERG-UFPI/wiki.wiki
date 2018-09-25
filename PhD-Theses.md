@@ -1,5 +1,10 @@
 # Doctoral Theses
 
+* Hudson Borges: Characterizing and Predicting the Popularity of GitHub Projects, 2018.
+  * [Manuscript](https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_documents/manuscript/thesis_defense_HudsonBorges.pdf) 
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/phd_thesis_documents/slides/thesis_defense_HudsonBorges.pdf)
+
+
 * Guilherme Avelino: Identifying Key Developers in Software Projects using Code Authorship Metrics, 2018.
   * [Manuscript](https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/manuscript/Tese.pdf) 
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/phd_theses_documents/slides/Thesis_presentation_guilherme.pdf)
