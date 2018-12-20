@@ -64,7 +64,14 @@ Macros que costumamos usar (copiar para o .tex, antes de \begin{document}):
 * É possível converter todas as fontes de um PDF para embedded usando o comando abaixo no linux: (requer o pacote ghostscript, funciona também no Windows usando cygwin ou uma máquina virtual)
 <pre>gs -q -dNOPAUSE -dBATCH -dPDFSETTINGS=/prepress -sDEVICE=pdfwrite -sOutputFile=output.pdf input.pdf</pre>
 * Uma alternativa (apenas para OS X):  "You can open the .pdf file using Preview, and do a print as file, as a new .pdf file. And you should get the fonts."
-* É possível cortar as as marges extras de um gráfico diretamente usando "trim" no "\includegraphics" da seguinte forma:
+* Outra alternativa: Evince (para Ubuntu; na verdade, essa é a alternativa que funcionou em 2018/2019):
+** O programa é nativo no Ubuntu, esse é o link para download:  https://wiki.gnome.org/Apps/Evince/Downloads
+** Instruções:
+*** Abrir o arquivo (pdf) no Evince.
+*** Selecionar a opção para imprimir para arquivo: "Arquivo" >> "Imprimir" >> "Imprimir para arquivo" (Figura 1).
+*** Na tela exibida, acessar a aba "Configurar página". Em seguida, selecionar a opção "Carta Americana" ou "US latter", em "Tamanho do papel" (Figura 2).
+*** Imprimir.
+* É possível cortar as as margens extras de um gráfico diretamente usando "trim" no "\includegraphics" da seguinte forma:
 <pre>\includegraphics[trim={0 Xcm 0 Xcm}, width=\textwidth]{arquivo.pdf}</pre>
 
 # Imagens
