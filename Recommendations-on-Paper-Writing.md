@@ -71,7 +71,7 @@ Macros que costumamos usar (copiar para o .tex, antes de \begin{document}):
 
 * Importante: Não usar nenhuma fonte "não-incorporada" (embedded), como Helvetica. Caso contrário, o pdf não passa no validador de pdf da IEEE.
 * Para verificar se todas as fontes estão embedded: Adobe Acrobat -> File -> Propriedades -> Fontes -> "Codificação: Incorporado" (para todas fontes)
-* Programa que "embute" fontes: Evince (para Ubuntu; essa é a alternativa que funcionou em 2018/2019). O programa é nativo no Ubuntu, esse é o link para download:  https://wiki.gnome.org/Apps/Evince/Downloads. 
+* **Programa que "embute" fontes**: Evince (para Ubuntu; essa é a alternativa que funcionou em 2018/2019). O programa é nativo no Ubuntu, esse é o link para download:  https://wiki.gnome.org/Apps/Evince/Downloads. 
     * Abrir o arquivo (pdf) no Evince.
     * Selecionar a opção para imprimir para arquivo: "Arquivo" >> "Imprimir" >> "Imprimir para arquivo" (Figura 1).
     * Na tela exibida, acessar a aba "Configurar página". Em seguida, selecionar a opção "Carta Americana" ou "US latter", em "Tamanho do papel" (Figura 2).
