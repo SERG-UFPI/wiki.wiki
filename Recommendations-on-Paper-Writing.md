@@ -67,7 +67,7 @@ Macros que costumamos usar (copiar para o .tex, antes de \begin{document}):
 * Ao contrário de gráficos, imagens (por exemplo, um screenshot) podem ser em PNG, preferencialmente em uma resolução bem alta, para faciltar zoom.
 
 
-# Preparação da Versão Camera-ready (Problema com Embedded Fonts):
+# PVersão Camera-ready (Problema com Embedded Fonts):
 
 * Importante: Não usar nenhuma fonte "não-incorporada" (embedded), como Helvetica. Caso contrário, o pdf não passa no validador de pdf da IEEE.
 * Para verificar se todas as fontes estão embedded: Adobe Acrobat -> File -> Propriedades -> Fontes -> "Codificação: Incorporado" (para todas fontes)
