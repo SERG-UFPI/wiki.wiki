@@ -77,7 +77,7 @@ Macros que costumamos usar (copiar para o .tex, antes de \begin{document}):
     * Na tela exibida, acessar a aba "Configurar página". Em seguida, selecionar a opção "Carta Americana" ou "US latter", em "Tamanho do papel" (Figura 2).
     * Imprimir.
 * Outras alternativas:
-    * Uma alternativa (apenas para OS X; mas não funcionou em 2018/2019):  "You can open the .pdf file using Preview, and do a print as file, as a new .pdf file. And you should get the fonts."
+    * Preview (Mac OS X; mas não funcionou em 2018/2019):  "You can open the .pdf file using Preview, and do a print as file, as a new .pdf file. And you should get the fonts."
     * É possível converter todas as fontes de um PDF para embedded usando o comando abaixo no linux: (requer o pacote ghostscript, funciona também no Windows usando cygwin ou uma máquina virtual)
 <pre>gs -q -dNOPAUSE -dBATCH -dPDFSETTINGS=/prepress -sDEVICE=pdfwrite -sOutputFile=output.pdf input.pdf</pre>
     
