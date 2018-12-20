@@ -59,22 +59,27 @@ Macros que costumamos usar (copiar para o .tex, antes de \begin{document}):
 
 * Todos os gráficos em PDF (pois é um formato vetorial, que facilita zoom).
 * Preferencialmente, gerar os gráficos usando o R.
-* Importante: Não usar nenhuma fonte "não-incorporada" (embedded), como Helvetica. Caso contrário, o pdf não passa no validador de pdf da IEEE.
-* Para verificar se todas as fontes estão embedded: Adobe Acrobat -> File -> Propriedades -> Fontes -> "Codificação: Incorporado" (para todas fontes)
-* É possível converter todas as fontes de um PDF para embedded usando o comando abaixo no linux: (requer o pacote ghostscript, funciona também no Windows usando cygwin ou uma máquina virtual)
-<pre>gs -q -dNOPAUSE -dBATCH -dPDFSETTINGS=/prepress -sDEVICE=pdfwrite -sOutputFile=output.pdf input.pdf</pre>
-* Uma alternativa (apenas para OS X):  "You can open the .pdf file using Preview, and do a print as file, as a new .pdf file. And you should get the fonts."
-* Outra alternativa: Evince (para Ubuntu; na verdade, essa é a alternativa que funcionou em 2018/2019). O programa é nativo no Ubuntu, esse é o link para download:  https://wiki.gnome.org/Apps/Evince/Downloads. Instruções:
-    * Abrir o arquivo (pdf) no Evince.
-    * Selecionar a opção para imprimir para arquivo: "Arquivo" >> "Imprimir" >> "Imprimir para arquivo" (Figura 1).
-    * Na tela exibida, acessar a aba "Configurar página". Em seguida, selecionar a opção "Carta Americana" ou "US latter", em "Tamanho do papel" (Figura 2).
-    * Imprimir.
 * É possível cortar as as margens extras de um gráfico diretamente usando "trim" no "\includegraphics" da seguinte forma:
 <pre>\includegraphics[trim={0 Xcm 0 Xcm}, width=\textwidth]{arquivo.pdf}</pre>
 
 # Imagens
 
 * Ao contrário de gráficos, imagens (por exemplo, um screenshot) podem ser em PNG, preferencialmente em uma resolução bem alta, para faciltar zoom.
+
+
+# Preparação da Versão Camera-ready (Problema com Embedded Fonts):
+
+* Importante: Não usar nenhuma fonte "não-incorporada" (embedded), como Helvetica. Caso contrário, o pdf não passa no validador de pdf da IEEE.
+* Para verificar se todas as fontes estão embedded: Adobe Acrobat -> File -> Propriedades -> Fontes -> "Codificação: Incorporado" (para todas fontes)
+* Outra alternativa: Evince (para Ubuntu; na verdade, essa é a alternativa que funcionou em 2018/2019). O programa é nativo no Ubuntu, esse é o link para download:  https://wiki.gnome.org/Apps/Evince/Downloads. Instruções:
+    * Abrir o arquivo (pdf) no Evince.
+    * Selecionar a opção para imprimir para arquivo: "Arquivo" >> "Imprimir" >> "Imprimir para arquivo" (Figura 1).
+    * Na tela exibida, acessar a aba "Configurar página". Em seguida, selecionar a opção "Carta Americana" ou "US latter", em "Tamanho do papel" (Figura 2).
+    * Imprimir.
+* Outras alternativas:
+    * É possível converter todas as fontes de um PDF para embedded usando o comando abaixo no linux: (requer o pacote ghostscript, funciona também no Windows usando cygwin ou uma máquina virtual)
+<pre>gs -q -dNOPAUSE -dBATCH -dPDFSETTINGS=/prepress -sDEVICE=pdfwrite -sOutputFile=output.pdf input.pdf</pre>
+    * Uma alternativa (apenas para OS X):  "You can open the .pdf file using Preview, and do a print as file, as a new .pdf file. And you should get the fonts."
 
 # BibTeX 
 
