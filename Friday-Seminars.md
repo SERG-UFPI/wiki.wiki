@@ -1,3 +1,11 @@
+## 2019/1
+
+* 29/03 - [Are Refactorings to Blame? An Empirical Study of Refactorings in Merge Conflicts
+](https://users.encs.concordia.ca/home/n/nikolaos/publications/SANER_2019.pdf). Mehran Mahmoudi, Sarah Nadi, Nikolaos Tsantalis. SANER, 2019.
+  * Presenter: Aline Brito
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2019_1/seminario-29032019-are-refactoring-blame.pdf)
+
+
 ## 2018/2
 
 * 26/06 - [A mixed-method empirical study of Function-as-a-Service software development in industrial practice](https://doi.org/10.7287/peerj.preprints.27005v1). Philipp Leitner​, Erik Wittern, Josef Spillner, Waldemar Hummer.  PeerJ Preprints 6:e27005v1, 2018.
