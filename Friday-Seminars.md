@@ -1,7 +1,6 @@
 ## 2019/1
 
-* 29/03 - [Are Refactorings to Blame? An Empirical Study of Refactorings in Merge Conflicts
-](https://users.encs.concordia.ca/home/n/nikolaos/publications/SANER_2019.pdf). Mehran Mahmoudi, Sarah Nadi, Nikolaos Tsantalis. SANER, 2019.
+* 29/03 - [Are Refactorings to Blame? An Empirical Study of Refactorings in Merge Conflicts](https://users.encs.concordia.ca/home/n/nikolaos/publications/SANER_2019.pdf). Mehran Mahmoudi, Sarah Nadi, Nikolaos Tsantalis. SANER, 2019.
   * Presenter: Aline Brito
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2019_1/seminario-29032019-are-refactoring-blame.pdf)
 
