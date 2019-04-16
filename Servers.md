@@ -7,6 +7,9 @@
 * Application server: Apache Tomcat/7.0.26
 * Wiki server: [http://java.llp.dcc.ufmg.br/mediawiki/index.php?title=Special:Version Mediawiki Version]
 
+* Users (root):
+  * Login: java - Password: 87bGN5RUcxJY
+
 # `icse` server
 
 * Hardware: Servidor SmartBuy ProLiant HP DL360e Gen8 Xeon Six-Core E5-2430 (2.20GHz/1066MHz/15MB), 1 TB SATA RAID0, 64 GB RAM, 32GB SWAP RAID0.
@@ -20,8 +23,6 @@
     1. java version "1.6.0_45"
 * Additional disk: 2TB ( /media/additional_disk )
 
-* Usuários (root):
-
-  * Login: aserg - Senha: aserg5586
-
-  *  Login: icse - Senha: aserg5586
+* Users (root):
+  * Login: aserg - Password: aserg5586
+  * Login: icse - Password: aserg5586
