@@ -1,6 +1,6 @@
 ## 2019/1
 
-* 03/05 - [Web Feature Deprecation: A Case Study for Chrome](https://www.sysnet.ucsd.edu/~voelker/pubs/deprecation-icse19.pdf)
+* 03/05 - [Web Feature Deprecation: A Case Study for Chrome](https://www.sysnet.ucsd.edu/~voelker/pubs/deprecation-icse19.pdf). Ariana Mirian, Nikunj Bhagat, Caitlin Sadowski, Adrienne Porter Felt, Stefan Savage, Geoffrey M. Voelker. ICSE, 2019.
   * Presenter: Fábio Ferreira
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2019_1/web-feature-deprecation-a-case-study.pdf)
 
