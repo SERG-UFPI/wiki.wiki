@@ -16,6 +16,11 @@
   * Presenter: Laerte Xavier 
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2019_1/ci-delivery-time-msr.pdf)
 
+* 08/03 - [Why Do Episodic Volunteers Stay in FLOSS Communities?]
+(https://dirkriehle.com/wp-content/uploads/2019/01/Preprint.pdf). Ann Barcomb, Klaas-Jan Stol, Dirk Riehle and Brian Fitzgerald. ICSE, 2019.
+  * Presenter: Jailton Coelho 
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2019_1/Seminario08-03-2019-Jailton.pdf)
+
 ## 2018/2
 
 * 26/10 - [Ecosystem-Level Determinants of Sustained
