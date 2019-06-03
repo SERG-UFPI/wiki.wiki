@@ -18,6 +18,12 @@
 
 ## 2018/2
 
+* 26/10 - [Ecosystem-Level Determinants of Sustained
+Activity in Open-Source Projects: A Case
+Study of the PyPI Ecosystem](https://cmustrudel.github.io/papers/fse18sustainability.pdf). Marat Valiev, Bogdan Vasilescu, James Herbsleb, 2018.
+  * Presenter: Jailton Coelho
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2018_2/Seminario 26-10-2018-Jailton.pdf)
+
 * 26/06 - [A mixed-method empirical study of Function-as-a-Service software development in industrial practice](https://doi.org/10.7287/peerj.preprints.27005v1). Philipp Leitner​, Erik Wittern, Josef Spillner, Waldemar Hummer.  PeerJ Preprints 6:e27005v1, 2018.
   * Presenter: Gleison Brito
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2018_1/seminario-10082018-mixed-methods.pdf)
