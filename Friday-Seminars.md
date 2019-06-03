@@ -8,6 +8,10 @@
   * Presenter: Aline Brito
   * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2019_1/seminario-29032019-are-refactoring-blame.pdf)
 
+* 15/03 - [Studying the Impact of Adopting Continuous Integration on the Delivery Time of Pull Requests](https://danielcalencar.github.io/papers/Joao_MSR18.pdf). João Helis Bernardo, Daniel Alencar da Costa, Uirá Kulesza. MSR, 2018.
+  * Presenter: Laerte Xavier 
+  * [Slides](seminars/ci-delivery-time-msr.pdf)
+
 ## 2018/2
 
 * 26/06 - [A mixed-method empirical study of Function-as-a-Service software development in industrial practice](https://doi.org/10.7287/peerj.preprints.27005v1). Philipp Leitner​, Erik Wittern, Josef Spillner, Waldemar Hummer.  PeerJ Preprints 6:e27005v1, 2018.
