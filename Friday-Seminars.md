@@ -2,7 +2,7 @@
 
 * 03/05 - [Web Feature Deprecation: A Case Study for Chrome](https://www.sysnet.ucsd.edu/~voelker/pubs/deprecation-icse19.pdf)
   * Presenter: Fábio Ferreira
-  * [Slides](seminars/web-feature-deprecation-a-case-study.pdf)
+  * [Slides](seminars/2019_1/web-feature-deprecation-a-case-study.pdf)
 
 * 12/04 - [How Practitioners Perceive Coding Proficiency](https://xin-xia.github.io/publication/icse191.pdf)
   * Presenter: João Eduardo Montandon
