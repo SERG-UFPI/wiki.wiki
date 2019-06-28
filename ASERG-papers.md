@@ -13,3 +13,10 @@ Neste documento você irá encontrar um índice os principais papers do grupo in
 * API Evolution, Breaking Changes, Tools in SE: [Aline Brito, SANER Tool Track 2018](https://homepages.dcc.ufmg.br/~mtov/pub/2018-saner-apidiff.pdf)
 
 * API Evolution, Breaking Changes, API Usage, API Stability in SE: [Laerte Xavier, SANER 2017](https://homepages.dcc.ufmg.br/~mtov/pub/2017-saner-breaking-apis.pdf)
+
+
+### Popularity
+
+* Software Popularity, GitHub Stars: [Hudson Borges, JSS 2019](https://homepages.dcc.ufmg.br/~mtov/pub/2018-jss-github-stars.pdf).
+* Popularity Prediction: [Hudson Borges, 2016] (https://arxiv.org/pdf/1607.04342.pdf)
+
