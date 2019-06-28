@@ -2,5 +2,16 @@
 
 Neste documento você irá encontrar um índice os principais papers do grupo indexados por tópicos de pesquisa. O objetivo é motivar e facilitar as citações de outros trabalhos do grupo em si.
 
+### Developers Expertise
+
 * Developers Expertise and Profiles, Hiring, Machine Learning in SE: [Joao Eduardo, MSR 2019](https://homepages.dcc.ufmg.br/~mtov/pub/2019-msr.pdf).
-* API Documentation, source code examples: [João Eduardo, WCRE 2013](http://www.dcc.ufmg.br/~mtov/pub/2013_wcre_apiminer.pdf)
+
+### APIs
+
+* API Documentation, source code examples: [João Eduardo, WCRE 2013](http://www.dcc.ufmg.br/~mtov/pub/2013_wcre_apiminer.pdf).
+
+* API Evolution, Breaking Changes, Firehouse Interview in SE: [Aline Brito, SANER 2018](https://homepages.dcc.ufmg.br/~mtov/pub/2018-saner.pdf).
+
+* API Evolution, Breaking Changes, Tools in SE: [Aline Brito, SANER Tool Track 2018](https://homepages.dcc.ufmg.br/~mtov/pub/2018-saner-apidiff.pdf)
+
+* API Evolution, Breaking Changes, API Usage, API Stability in SE: [Laerte Xavier, SANER 2017](https://homepages.dcc.ufmg.br/~mtov/pub/2017-saner-breaking-apis.pdf)
