@@ -1,5 +1,3 @@
-# ASERG Papers
-
 Neste documento você irá encontrar um índice os principais papers do grupo indexados por tópicos de pesquisa. O objetivo é motivar e facilitar as citações de outros trabalhos do grupo em si.
 
 ### Developers Expertise
