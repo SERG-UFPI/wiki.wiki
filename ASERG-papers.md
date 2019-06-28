@@ -20,3 +20,10 @@ Neste documento você irá encontrar um índice os principais papers do grupo in
 * Software Popularity, GitHub Stars: [Hudson Borges, JSS 2019](https://homepages.dcc.ufmg.br/~mtov/pub/2018-jss-github-stars.pdf).
 * Popularity Prediction: [Hudson Borges, 2016](https://arxiv.org/pdf/1607.04342.pdf).
 
+### Code Authorship / Code Experts
+* Measuring and analyzing code authorship in 1 + 118 open source projects: [Guilherme Avelino SCP 2019](https://www.sciencedirect.com/science/article/pii/S0167642318300388).
+* Who Can Maintain this Code? Assessing the Effectiveness of Repository-Mining Techniques for Identifying Software Maintainers: [Guilherme Avelino IEEE Software 2018](http://www.dcc.ufmg.br/~mtov/pub/2018-ieeesw.pdf).
+
+### Truck Factor / Core Developers / Knowledge Concentration
+* On the abandonment and survival of open source projects: An empirical investigation. : [Guilherme Avelino ESEM 2019](http://www.dcc.ufmg.br/~mtov/pub/2019-esem-guilherme.pdf).
+* A Novel Approach for Estimating Truck Factors: [Guilherme Avelino ICPC 2016](http://www.dcc.ufmg.br/~mtov/pub/2016-icpc.pdf).
