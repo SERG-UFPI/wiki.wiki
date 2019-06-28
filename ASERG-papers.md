@@ -27,6 +27,7 @@ Neste documento você irá encontrar um índice os principais papers do grupo in
 ### Truck Factor / Core Developers / Knowledge Concentration
 * On the abandonment and survival of open source projects: An empirical investigation. : [Guilherme Avelino ESEM 2019](http://www.dcc.ufmg.br/~mtov/pub/2019-esem-guilherme.pdf).
 * A Novel Approach for Estimating Truck Factors: [Guilherme Avelino ICPC 2016](http://www.dcc.ufmg.br/~mtov/pub/2016-icpc.pdf).
+* Why We Engage in FLOSS: Answers from Core Developers: [Jailton Coelho CHASE 2018](http://www.dcc.ufmg.br/~mtov/pub/2018-chase.pdf).
 
 ### Risks of using OSS projects 
 * Why Modern Open Source Projects Fail: [Jailton Coelho FSE 2017](http://www.dcc.ufmg.br/~mtov/pub/2017-fse.pdf).
