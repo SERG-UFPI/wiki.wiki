@@ -18,5 +18,5 @@ Neste documento você irá encontrar um índice os principais papers do grupo in
 ### Popularity
 
 * Software Popularity, GitHub Stars: [Hudson Borges, JSS 2019](https://homepages.dcc.ufmg.br/~mtov/pub/2018-jss-github-stars.pdf).
-* Popularity Prediction: [Hudson Borges, 2016] (https://arxiv.org/pdf/1607.04342.pdf)
+* Popularity Prediction: [Hudson Borges, 2016](https://arxiv.org/pdf/1607.04342.pdf).
 
