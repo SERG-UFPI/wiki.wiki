@@ -32,4 +32,4 @@ Neste documento você irá encontrar um índice os principais papers do grupo in
 ### Risks of using OSS projects 
 * Why Modern Open Source Projects Fail: [Jailton Coelho FSE 2017](http://www.dcc.ufmg.br/~mtov/pub/2017-fse.pdf).
 
-* Identifying Unmaintained Projects in GitHub: [Jailton Coelho ESEM 2017](http://www.dcc.ufmg.br/~mtov/pub/2018-esem.pdf).
+* Identifying Unmaintained Projects in GitHub: [Jailton Coelho ESEM 2018](http://www.dcc.ufmg.br/~mtov/pub/2018-esem.pdf).
