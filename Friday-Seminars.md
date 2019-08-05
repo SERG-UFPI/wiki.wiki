@@ -1,3 +1,9 @@
+## 2019/2
+
+* 02/08 - [Hiring is Broken: What Do Developers Say About Technical Interviews?](https://www.dropbox.com/s/kw24us3ovilcyef/interviews-HN.pdf?dl=0). Mahnaz Behroozi, Chris Parnin, Titus Barik. IEEE Symposium on Visual Languages and Human Centric Computing, 2019.
+  * Presenter: Fábio Ferreira
+  * [Slides](https://github.com/aserg-ufmg/wiki/blob/master/seminars/2019_2/Hiring-is-Broken-What-Do-Developers-Say-About-Technical-Interviews.pdf)
+
 ## 2019/1
 
 * 05/07 - [A Quantitative Study on Characteristics and Effect of Batch Refactoring on Code Smells](http://www-di.inf.puc-rio.br/~kalinowski/publications/BibianoFOGKFOOC19.pdf). Bibiano, A. C.; Fernandes, E.; Tenório, D.; Garcia, A ; Kalinowski, M.; Fonseca, B.; Oliveira, R.; Oliveira, A.; Cedrim, D. ESEM, 2019.
