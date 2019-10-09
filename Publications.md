@@ -6,7 +6,7 @@
 
 # 2018
 
-* Guilherme Avelino, Leonardo Passos, Fabio Petrillo, Marco Tulio Valente. Who Can Maintain this Code? Assessing the Effectiveness of Repository-Mining Techniques for Identifying Software Maintainers. IEEE Software, pages 1-15, 2018.  [Acesse](https://github.com/SERG-UFPI/wiki/blob/master/docs/papers/IEEE_Software_2018.pdf) 
+* Guilherme Avelino, Leonardo Passos, Fabio Petrillo, Marco Tulio Valente. Who Can Maintain this Code? Assessing the Effectiveness of Repository-Mining Techniques for Identifying Software Maintainers. IEEE Software, pages 1-15, 2018.  [Acesse](https://github.com/SERG-UFPI/wiki/blob/master/docs/papers/IEEE_software_2018.pdf) 
 
 # 2017
 
