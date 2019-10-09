@@ -50,6 +50,7 @@
 * [[Useful sentences]]
 * [[Publicação de Preprint no arXiv.org]]
 * [Recommendations on Portuguese Writing](https://github.com/aserg-ufmg/wiki/wiki/Paper-Writing-in-Portuguese)
+* [Example of a Table in Latex](https://github.com/aserg-ufmg/wiki/wiki/Table-in-Latex)
 * [Rebuttals](https://github.com/aserg-ufmg/wiki/wiki/Rebuttals)
 
 # Software Tools 

@@ -1,5 +1,9 @@
 # Doctoral Theses
 
+* Jailton Coelho: Identifying and Characterizing Unmaintained Projects in GitHub, 2019.
+  * [Manuscript](https://github.com/aserg-ufmg/wiki/raw/master/phd_thesis_documents/manuscript/Thesis-Jailton.pdf) 
+  * [Slides](https://github.com/aserg-ufmg/wiki/raw/master/phd_thesis_documents/slides/ThesisPresentation-Jailton.pdf)
+
 * Hudson Borges: Characterizing and Predicting the Popularity of GitHub Projects, 2018.
   * [Manuscript](https://github.com/aserg-ufmg/wiki/raw/master/phd_thesis_documents/manuscript/thesis_defense_HudsonBorges.pdf) 
   * [Slides](https://github.com/aserg-ufmg/wiki/raw/master/phd_thesis_documents/slides/thesis_defense_HudsonBorges.pdf)
