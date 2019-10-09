@@ -4,13 +4,7 @@
 
 If you need to present a paper, use the following template:
 
-* [PPT](templates/modelo-ppt.ppt)
-
-![alt text](templates/preview-ppt.png)
-
-* [Latex](templates/modelo-latex.zip)
-
-![alt text](templates/preview-latex.png)
+**TODO ...**
 
 ## Mail to authors requesting a paper
 
@@ -30,7 +24,7 @@ Thus, I would like to know if you can send to me a copy of this paper.
 Best regards,
 --
 [your-name]
-[Ph.D.|M.Sc.] Student in Computer Science at UFMG
+[Ph.D.|M.Sc.] Student in Computer Science at UFPI
 
 ```
 
