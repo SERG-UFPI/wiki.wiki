@@ -8,7 +8,7 @@
 
 # Publications and Talks
 
-* [Publications](http://aserg.labsoft.dcc.ufmg.br/pubs)
+* [[Publications|Publications]]
 <!-- * [[Talks|Talks]] -->
 <!-- * [Posters](https://github.com/serg-ufpi/wiki/wiki/Posters) --> 
 * [Citação de papers do SERG-UFPI](https://github.com/serg-ufpi/wiki/wiki/ASERG-papers)
