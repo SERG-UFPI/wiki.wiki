@@ -1,15 +1,17 @@
+<!--*
 # Events and Tasks 
 
 * [Weekly Achievements Report](https://github.com/serg-ufpi/wiki/wiki/Weekly-Achievements-Report)
-<!--* [[Seminars|Friday Seminars]] -->
-<!--* [Agenda aserg-ufmg no Google Calendar](https://github.com/serg-ufpi/wiki/wiki/Agenda-ASERG) -->
+* [[Seminars|Friday Seminars]] -->
+* [Agenda aserg-ufmg no Google Calendar](https://github.com/serg-ufpi/wiki/wiki/Agenda-ASERG) -->
+-->
 
 # Publications and Talks
 
 * [Publications](http://aserg.labsoft.dcc.ufmg.br/pubs)
 <!-- * [[Talks|Talks]] -->
 <!-- * [Posters](https://github.com/serg-ufpi/wiki/wiki/Posters) --> 
-* [Citação de papers do ASERG](https://github.com/serg-ufpi/wiki/wiki/ASERG-papers)
+* [Citação de papers do SERG-UFPI](https://github.com/serg-ufpi/wiki/wiki/ASERG-papers)
 
 
 # PhD and Master Documents 
