@@ -1,8 +1,8 @@
-<!--*
+<!--
 # Events and Tasks 
 
 * [Weekly Achievements Report](https://github.com/serg-ufpi/wiki/wiki/Weekly-Achievements-Report)
-* [[Seminars|Friday Seminars]] -->
+* [[Seminars|Friday Seminars]] 
 * [Agenda aserg-ufmg no Google Calendar](https://github.com/serg-ufpi/wiki/wiki/Agenda-ASERG) 
 -->
 
