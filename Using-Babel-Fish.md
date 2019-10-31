@@ -5,7 +5,7 @@ Babelfish é um serviço de parse de qualquer arquivo independentemente da lingu
 O Babelfish funciona em Linux, MacOS e Windows. Utilizamos uma máquina linux para instalar o servidor Babelfish localmente, caso queira utilizar windows, só funciona com a versão Windows 10 PRO.
 
 ## Instalar o Docker 
-O uso do Docker é opcional para Linux, mas não deixar de ser recomendado utilizá-lo. Utilizamos o Docker para executar o Babelfish localmente. Segue um tutorial de como instalar o Docker em ambiente Linux. Segue o link https://www.digitalocean.com/community/tutorials/como-instalar-e-utilizar-o-docker-primeiros-passos-pt
+O uso do Docker é opcional para Linux, mas não deixar de ser recomendado utilizá-lo. Utilizamos o Docker para executar o Babelfish localmente. Segue um tutorial de como instalar o Docker em ambiente Linux. Segue o link https://docs.docker.com/install/linux/docker-ce/ubuntu/
 
 ## Instalar o servidor do Babelfish localmente
 Com o Docker instalado, o próximo tutorial será de como instalar o servidor babelfirsh e os drivers necessários. Segue o link  https://doc.bblf.sh/using-babelfish/getting-started.html
