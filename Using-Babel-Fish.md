@@ -8,7 +8,7 @@ O Babelfish funciona em Linux, MacOS e Windows. Utilizamos uma máquina linux pa
 O uso do Docker é opcional para Linux, mas não deixar de ser recomendado utilizá-lo. Utilizamos o Docker para executar o Babelfish localmente. Segue um tutorial de como instalar o Docker em ambiente Linux. Segue o link https://docs.docker.com/install/linux/docker-ce/ubuntu/
 
 ## Instalar o servidor do Babelfish localmente
-Com o Docker instalado, o próximo tutorial será de como instalar o servidor babelfirsh e os drivers necessários. Segue o link  https://doc.bblf.sh/using-babelfish/getting-started.html
+Com o Docker instalado, o próximo tutorial será de como instalar o servidor babelfirsh e os drivers necessários. Segue o link  https://doc.bblf.sh/using-babelfish/getting-started.html, https://github.com/bblfsh/python-client
 
 
 ## Código do cliente python
