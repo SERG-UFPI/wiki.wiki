@@ -84,6 +84,8 @@ Macros que costumamos usar (copiar para o .tex, antes de \begin{document}):
 
 # BibTeX 
 
+* Sugestão prática: usem o ([Bibtex Normalizer](https://hsborges.github.io/bibtex-normalizer)) para auxiliar na construção adequada de seu arquivo .bib 
+
 Um arquivo BibTeX organizado é fundamental! Normalmente, copiamos a entrada BibTeX  de uma biblioteca digital (exemplo: DBLP). No entanto, cada biblioteca tem seu padrão próprio de formatação das referências (e alguns desses padrões são bem estranhos e feios). Então se você simplesmente copiar esses arquivos, sem nenhuma edição e padronização, o resultado final é um "mosaico"de referências sem padrão único, com cada referência formatada de um jeito.
 
 O recomendável então é "padronizar" manualmente todas as referências BibTeX, conforme as recomendações abaixo:
