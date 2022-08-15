@@ -11,3 +11,7 @@ Neste documento você irá encontrar um índice os principais papers do grupo in
 
 ### Tests evolution
 * Uma Análise da Co-Evolução de Teste em Projetos de Software no GitHub: [Charles Miranda VEM 2022](link p/ pdf).
+
+
+### Software Repository Health
+* HealthyEnv: Uma ferramenta para auxílio na avaliação da saúde de repositórios de software :  [Diego Winter SBES 2022](link p/ pdf).
