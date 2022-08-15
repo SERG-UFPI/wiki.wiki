@@ -38,6 +38,7 @@
 * ASE: International Conference on Automated Software Engineering 
 * ICSME: International Conference on Software Maintenance and Evolution
 * MSR: Mining Software Repositories 
+* ESEM: Empirical Software Engineering and Measurement
 
 **Tier 3**
 * ICPC: International Conference on Program Comprehension
