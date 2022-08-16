@@ -1,3 +1,7 @@
+# 2022
+
+* Diego Winter, Guilherme Avelino, Charles Miranda. HealthyEnv: a tool to assist in health assessment of software repositories. XXXVI Brazilian Symposium on Software Engineering (SBES), 2022. [Acesse](https://github.com/SERG-UFPI/wiki/blob/master/docs/papers/SBES_2022.pdf)
+
 # 2019
 
 * Guilherme Avelino, Eleni Constantinou, Marco Tulio Valente, Alexander Serebrenik. On the abandonment and survival of open source projects: An empirical investigation. In 13th International Symposium on Empirical Software Engineering and Measurement (ESEM), pages 1-11, 2019. [Acesse](https://arxiv.org/abs/1906.08058) 
