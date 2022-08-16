@@ -14,4 +14,4 @@ Neste documento você irá encontrar um índice os principais papers do grupo in
 
 
 ### Software Repository Health
-* HealthyEnv: Uma ferramenta para auxílio na avaliação da saúde de repositórios de software :  [Diego Winter SBES 2022](link p/ pdf).
+* HealthyEnv: Uma ferramenta para auxílio na avaliação da saúde de repositórios de software : [Diego Winter SBES 2022](https://github.com/SERG-UFPI/wiki/blob/master/docs/papers/SBES_2022.pdf).
