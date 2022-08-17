@@ -13,4 +13,4 @@
 * Normalmente, um congresso tem a "trilha principal", onde são apresentados os principais trabalhos; mas outras trilhas também podem ser interessantes (ferramentas, short papers, industry papers, posters, workshops, etc).
 * As palestras dos "keynote speakers" são normalmente o ponto alto de qualquer congresso.
 * Exemplo de "comportamento" ruim: ficar com o laptop aberto nas apresentações, lendo mails, facebook etc. Deixe para fazer isso nos intervalos, coffe-breaks, à noite etc. Você não está sendo financiado para ler mails a quilômetros de casa.
-* Outro ponto importante é que você é uma espécie de "cartão de visitas" do aserg em um evento; a transmissão de uma boa imagem pontua não só na conta pessoal, mas também na conta do grupo.
+* Outro ponto importante é que você é uma espécie de "cartão de visitas" do seu grupo de pesquisa em um evento; a transmissão de uma boa imagem pontua não só na conta pessoal, mas também na conta do grupo.
