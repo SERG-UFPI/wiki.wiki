@@ -10,7 +10,7 @@ Neste documento você irá encontrar um índice os principais papers do grupo in
 * A Novel Approach for Estimating Truck Factors: [Guilherme Avelino ICPC 2016](http://www.dcc.ufmg.br/~mtov/pub/2016-icpc.pdf).
 
 ### Tests evolution
-* Uma Análise da Co-Evolução de Teste em Projetos de Software no GitHub: [Charles Miranda VEM 2022](link p/ pdf).
+* Uma Análise da Co-Evolução de Teste em Projetos de Software no GitHub: [Charles Miranda VEM 2021](https://sol.sbc.org.br/index.php/vem/article/view/17215).
 
 
 ### Software Repository Health
