@@ -2,6 +2,10 @@
 
 * Diego Winter, Guilherme Avelino, Charles Miranda. HealthyEnv: a tool to assist in health assessment of software repositories. XXXVI Brazilian Symposium on Software Engineering (SBES), 2022. [Acesse](https://github.com/SERG-UFPI/wiki/blob/master/docs/papers/SBES_2022.pdf)
 
+# 2021
+
+* Charles Miranda, Guilherme Avelino, Pedro Santos Neto, Victor da Silva. Uma Análise da Co-Evolução de Teste em Projetos de Software no GitHub. Anais do IX Workshop de Visualização, Evolução e Manutenção de Software (VEM), p. 36-40, 2021. [Acesse](https://sol.sbc.org.br/index.php/vem/article/view/17215) 
+
 # 2019
 
 * Guilherme Avelino, Eleni Constantinou, Marco Tulio Valente, Alexander Serebrenik. On the abandonment and survival of open source projects: An empirical investigation. In 13th International Symposium on Empirical Software Engineering and Measurement (ESEM), pages 1-11, 2019. [Acesse](https://arxiv.org/abs/1906.08058) 
