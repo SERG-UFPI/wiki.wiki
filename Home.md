@@ -65,11 +65,12 @@ TODO
 * [[Using GitHub API]]
 * [[Using Babel Fish]]
 
-<!--
+
 # Lab Infrastructure
 
 * [[Servers|Servers]]
 * [[Desktops|Desktop]]
+<!--
 * [[Other Hardware|OtherHardware]]  
 * [[Network|Network Info and Config]]  
 * [[Backup|Backup]]  
