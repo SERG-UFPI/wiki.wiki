@@ -1,12 +1,14 @@
 ## Controle de Acesso ao Laboratório
 
-| Nº | Nome    | Data de Cadastro |
-|----|---------|------------------|
-| 03 | Jelson  | 23/06/2026 |
-| 10 | Diogo   | 23/06/2026 |
-| 11 | Enzo    | 23/06/2026 |
-| 12 | Kayke   | 23/06/2026 |
-| 13 | Mathews | 23/06/2026 |
+| Nº | Nome    | Data de Cadastro | Responsável | Projeto|
+|----|---------|------------------|------------|---------|
+| 03 | Jelson  | 23/06/2026 | Guilherme Avelino | Mestrado |
+| 10 | Diogo   | 23/06/2026 | Guilherme Avelino | Graduação |
+| 11 | Enzo    | 23/06/2026 | Guilherme Avelino | Graduação |
+| 12 | Kayke   | 23/06/2026 | Guilherme Avelino | Graduação |
+| 13 | Mathews | 23/06/2026 | Guilherme Avelino | Mestrado |
+| 14 | Otavio  | 23/06/2026 | Guilherme Avelino | Doutorado |
+| 15 | Maria   | 23/06/2026 | Guilherme Avelino | Funcionário(a) Administração|
 
 ### Observações
 - O número corresponde ao identificador de acesso ao laboratório.
