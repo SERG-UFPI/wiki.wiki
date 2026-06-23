@@ -70,6 +70,7 @@ TODO
 
 * [[Servers|Servers]]
 * [[Desktops|Desktop]]
+* [[Controle de Acesso ao Laboratório]]
 <!--
 * [[Other Hardware|OtherHardware]]  
 * [[Network|Network Info and Config]]  
