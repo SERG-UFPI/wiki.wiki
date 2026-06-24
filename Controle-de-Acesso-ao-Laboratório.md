@@ -9,6 +9,7 @@
 | 13 | Mathews | 23/06/2026 | Guilherme Avelino | Mestrado |
 | 14 | Otavio  | 23/06/2026 | Guilherme Avelino | Doutorado |
 | 15 | Maria   | 23/06/2026 | Guilherme Avelino | Funcionário(a) Administração|
+| 16 | -----   | 23/06/2026 | Guilherme Avelino | Funcionário(a) Administração|
 
 ### Observações
 - O número corresponde ao identificador de acesso ao laboratório.
