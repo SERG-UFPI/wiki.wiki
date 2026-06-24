@@ -3,6 +3,7 @@
 | Nº | Nome    | Data de Cadastro | Responsável | Projeto|
 |----|---------|------------------|------------|---------|
 | 03 | Jelson  | 23/06/2026 | Guilherme Avelino | Mestrado |
+| 04 | Diego   | 24/06/2026 | Guilherme Avelino | Mestrado |
 | 10 | Diogo   | 23/06/2026 | Guilherme Avelino | Graduação |
 | 11 | Enzo    | 23/06/2026 | Guilherme Avelino | Graduação |
 | 12 | Kayke   | 23/06/2026 | Guilherme Avelino | Graduação |
