@@ -11,6 +11,7 @@
 | 14 | Otavio  | 23/06/2026 | Guilherme Avelino | Doutorado |
 | 15 | Maria   | 23/06/2026 | Guilherme Avelino | Funcionário(a) Administração|
 | 16 | -----   | 23/06/2026 | Guilherme Avelino | Funcionário(a) Administração|
+| 18 | Rian    | 25/06/2026 | Pedro Alcantara | Mestrado|
 
 ### Observações
 - O número corresponde ao identificador de acesso ao laboratório.
