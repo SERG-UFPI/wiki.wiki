@@ -12,7 +12,9 @@
 | 15 | Maria   | 23/06/2026 | Guilherme Avelino | Funcionário(a) Administração|
 | 16 | -----   | 23/06/2026 | Guilherme Avelino | Funcionário(a) Administração|
 | 18 | Rian    | 25/06/2026 | Pedro Alcantara | Mestrado|
-| 23 24 25 | Natalino    | 03/08/2026 | Guilherme Avelino | Doutorado|
+| 23 24 25 | Natalino    | 03/07/2026 | Guilherme Avelino | Doutorado|
+| 26 || 12/08/2026 | Guilherme Avelino | Iniciação Científica|
+| 27 | PEDRO DE ALCANTARA | 12/08/2026 | --  | --   |
 
 ### Observações
 - O número corresponde ao identificador de acesso ao laboratório.
