@@ -15,7 +15,7 @@
 | 23 24 25 | Natalino    | 03/07/2026 | Guilherme Avelino | Doutorado|
 | 26 | Camile | 12/08/2026 | Guilherme Avelino | Iniciação Científica|
 | 27 28 29 | PEDRO DE ALCANTARA | 12/08/2026 | --  | --   |
-| 30 31 |Geovana | 12/08/2026| Pedro Alcantara | Iniciação Científica |
+| 30 31 |Geovana | 18/08/2026| Pedro Alcantara | Iniciação Científica |
 
 ### Observações
 - O número corresponde ao identificador de acesso ao laboratório.
