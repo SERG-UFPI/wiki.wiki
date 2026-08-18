@@ -14,7 +14,8 @@
 | 18 | Rian    | 25/06/2026 | Pedro Alcantara | Mestrado|
 | 23 24 25 | Natalino    | 03/07/2026 | Guilherme Avelino | Doutorado|
 | 26 | Camile | 12/08/2026 | Guilherme Avelino | Iniciação Científica|
-| 27 | PEDRO DE ALCANTARA | 12/08/2026 | --  | --   |
+| 27 28 29 | PEDRO DE ALCANTARA | 12/08/2026 | --  | --   |
+| 30 31 |Geovana | 12/08/2026| Pedro Alcantara | Iniciação Científica |
 
 ### Observações
 - O número corresponde ao identificador de acesso ao laboratório.
